@@ -1,0 +1,214 @@
+#import "@preview/bookly:5.3.0": *
+#import "variables.typ": *
+
+= Introdução
+
+== O que é RPG?
+
+EM DESENVOLVIMENTO
+
+ Você está escrevendo sozinho a história do jogo ao invés de deixar os jogadores escreverem. Então, na sua visão, eles não estão fazendo o óbvio (seguir a sua história) e você está os punindo por isso involuntariamente. Às vezes você aprendeu assim, mas não é a única forma de jogar RPG.
+
+Eu entendo que muitos GMs querem contar uma história. Mas, acredite, o hobby fica melhor quando todos coletivamente escrevem a história. Abra mão do controle. Deixe os jogadores escreverem a história também. Você, como GM, dá um enredo (um "esqueleto" sob o qual a história irá surgir), cria a base de um mundo e tenta seguir as regras para que o mundo faça sentido. Mas o mundo também evolui, você só fez a base. Povoar o mundo é papel de todos os participantes. Deixe os jogadores terem um papel nas regras e construção do mundo, deixe eles participarem da dinâmica de evolução do mundo. Muitos GM não entendem o porquê os jogadores não criam vínculos com NPCs... mas não se perguntam se os jogadores tiveram algum papel na criação ou desenvolvimento desse NPC. Deixe-os criar também!
+
+Normalmente, jogos que envolvem investigação (ou até de combate!) acabam com uma coisa que eu acho odioso: obscuração. Você esconde informações dos jogadores com medo de que isso afete a decisão e o comportamento das personagens. Nessa situação, você está confundindo e tirando a agência dos jogadores para forçar que eles interpretem as personagens de alguma maneira específica e, portanto, linearizando e monopolizando a história. Obscuração é ruim. Não ajuda nada, não dá tensão que alguns imaginam... Ao contrário, dá frustração.
+
+Já cansei de ver GM que pensou em uma situação X e que a solução para ela é passar em uma rolagem da perícia Y. E aí pede rolagem passiva. Outra coisa que eu acho odiodo. Exemplo: há inimigos escondidos atrás das árvores, o GM não fala nada, mas pede para todos fazerem uma rolagem de Percepção ou algo similar. Ninguém sabe nem o motivo, só são mandados rolar um dado da perícia Percepção. Falhando, são surpreendidos com uma emboscada. Surpresa!
+
+Só que não. Assim que o GM falou de rolar Percepção, todo mundo já sabe que é algo comp emboscada ou armadilha. E aí todo personagem sabe que no grupo precisa de alguém com Percepção alto, porque sempre vai ter essa barreira de uma rolagem de Percepção. Zero surpresa.
+
+Agora, veja a alternativa: o GM descreve "um silêncio súbito enervante tomar conta do ambiente e sombras parecem se mexer por trás das árvores. Uma emboscada sendo armada sem vocês perceberem. O que vocês querem fazer?". Algum personagem pode, claro, dizer que quer usar Percepção, mas... Outro personagem tem uma perícia de Batalha ou Sobrevivência e pede para rolar essa perícia. O conhecimento de batalha (ou de sobrevivência) mostra os rastros e evidências de que se trata de uma emboscada. Os jogadores tinham a informação e usaram essa informação para, através das perícias e elementos narrativos disponíveis, passar a informação para as personagens.
+
+Não teve rolagem passiva. Toda informação foi dada. Os jogadores usaram isso para escrever a história do encontro. Ainda abriu possibilidades: talvez, usando a perícia de Batalha, o jogador ainda obteve um excelente sucesso e diz que a personagem lembrou de uma batalha antiga em Crèvi, onde o famoso general Póleon percebeu uma emboscada e fez a manobra Tesoura Invertida, contra-emboscando os adversários. Agora além dos personagens saberem da emboscada, talvez tenham até um bônus na primeira rodada do conflito. E de graça ainda teve adição pro Lore do seu mundo, que você pode usar e desenvolver depois. Isso não te parece mais legal, coletivamente, do que exigir rolagem passiva de Percepção?
+
+Minhas dicas:
+
++ Enredo é um esqueleto. Ele deve ser mínimo, servir como base no qual o seu grupo escreverá coletivamente a história. Evite maximalismo, ou seja, especificar tudo de modo que a única solução ou caminho seja o que você quer, porque senão vira a sua história e o hobby se torna uma versão low tech de jogos de computador.
+
++ Obscuração é má prática. Os jogadores devem ter acesso à informação porque eles não vão conseguir escrever a história bem se eles não sabem o que está acontecendo, então você acabará barrando tentativas e idéias que seriam divertidas e épicas de se explorar.
+
++ Confie nos seus jogadores. Se você não confiar nos jogadores, por exemplo, de que eles sabem distinguir entre o que o jogador sabe e o que a personagem sabe, então talvez você precise conversar com os jogadores e realinhar as coisas.
+
++ Deixe os personagens serem agentes ativos no mundo. Favoreça rolagens ativas ao invés de passivas, deixe os jogadores criarem e tomarem iniciativa no desenvolvimento do mundo.
+
+
+== Notas da Edição
+
+/ #sym.die.one: Savage Worlds Edição Aventura - Livro Básico
+/ #sym.die.two: Savage Worlds Edição Aventura - Compêndio de Fantasia
+/ #sym.die.three: Savage Worlds Edição Aventura - Compêndio de Horror
+/ #sym.die.four: Savage Worlds Edição Aventura - Compêndio de Ficção-Científica
+/ #sym.die.five: Savage Worlds Adventure Edition - Interface Zero 3 Player's Guide
+/ #sym.die.six: Savage Worlds Adventure Edition - Tome and Prayers
+
+
+#narrativa[Informações ou descrições de aspectos narrativos da ambientação são colocados sempre dentro de um quadro. Dentro destes quadros *não* há exposição de regra ou mecânica de jogo. Fora destes quadros ou caixas como as abaixo, toda informação deve ser de mecânica ou sistema de jogo.]
+
+#narrativa-box(none, [Quadros deste tipo dão informação narrativa extra sobre a ambientação.])
+
+#exemplo-box(none, [Quadros deste tipo dão um exemplo de de uso de alguma regra em uma partida.])
+
+#tip-box[Quadros desse tipo dão uma dica sobre o uso de alguma regra.]
+
+#warning-box[Quadros desse tipo avisam para o leitor ter cuidado com certa interpretação de uma regra.]
+
+
+== Premissa
+
+As mitologias eram reais neste Universo. A Crise da Idade do Bronze ocorreu após um colapso criar uma Fronteira entre o Universo e o Imaterial, uma dimensão caótica que deixa de permear e passa a existir entre Universos. Desde então, a energia do Imaterial que era usada por seres conscientes para criar fenômenos extra-físicos ("mágicos") praticamente cessou de existir no Universo e as suas marcas de existência foram quase totalmente apagadas por uma força denominada _Logos_. Sem a conexão com o Imaterial, o Material se impõe e reorganiza para manter o nexo causal por meio do _Logos_, reordenando o mundo fisicamente tanto no passado quanto no presente e futuro, exceto por pequenas perturbações e flutuações que ainda vazam pela Fronteira para a realidade.
+
+No entanto, em 2151 um acidente envolvendo uma tecnologia experimental de teletransporte cria um rasgo na Fronteira batizado de Cisão, uma fratura no próprio tecido da realidade que se manifesta como uma rachadura bidimensional luminosa roxa e vibrante que cruza o planeta formando uma Coroa sobre a superfície terrestre. Do outro lado da Cisão, inacessível para qualquer entidade feita de matéria, está o Imaterial. Em questão de picosegudos, o Universo é inundado pelas energias caóticas e elas passam a lutar ferozmente contra o _Logos_. Milhares de eventos extra-físicos são detectados por cientistas ao redor do mundo e, por alguns dias, a atividade do Imaterial chaquoalha a Terra, muitas vezes literalmente, até o momento em que o Material alcança um balanço de forças com o Imaterial.
+
+Por si só, a volta o Imaterial em uma manifestação extra-física no mundo já é algo catastrófico, possivelmente com efeitos tão profundos quanto a própria Crise da Idade do Bronze. Instabilidade social, política, religiosa, econômica e tecnológica se espalham como uma chama em palha seca nos 20 anos seguintes. E ainda assim, a maior fonte de ansiedade das pessoas comuns é com as vozes que passaram a ser ouvidas desde o incidente, inicialmente com frequência e intensidade inversamente proporcionais à distância com relação à Cisão. As vozes falam do Imaterial, se comunicam diretamente com a mente dos seres sencientes e as suas mensagens são crípticas, às vezes proféticas, muitas convocando, chamando ou incitando à ações que parecem arbitrárias, gerando a dúvida de quem ou o quê está para além da Cisão. Anjos ou demônios? E quem dentre os seres do nosso mundo estão dispostos a serem seus agentes?
+
+O ano é de 2171. Você é um dos que ouviu uma voz do Imaterial, mas cometeu o crime de conseguir responder. Um psiônico. Em alguns outros lugares, talvez você tivesse acesso a uma vida de serventia. Provavelmente também não aceitaria, mas sonhar com essa alternativa não é mais uma opção. Aqui é o Rio de Janeiro. Uma cidade cortada pela Cisão em regiões de controle da União Evangélica Latina e de controle das corporações na Cidade Livre do Rio de Janeiro. Para ambos, o livre-arbítrio é a base fundamental de suas crenças, então não há crime maior do que ser um corrompedor de mentes. Só te restam as sombras e as vozes que habitam nela. Bem-vindo ao Paraíso.
+
+
+== Material<def:material>
+
+=== Clima
+
+No fim da primeira metade do século XXI, ocorreu a Morte. O evento começou com a troca nuclear entre Índia e Paquistão. Em alguns dias, mais de 150 milhões de pessoas foram mortas pelas 250 armas nucleares conjuntamente lançadas pelos dois rivais. Quando a fumaça baixou, nenhum dos dois existia mais enquanto Estado e o número de mortos não pararia de aumentar por algumas décadas.
+
+Nos meses que se seguiram, a temperatura média global despencou 3 graus Celsius. Após décadas de combate ao aquecimento global, a queda na temperatura foi vista como um possível lado positivo da maior barbárie da nossa História. No entanto, rapidamente percebeu-se o impacto na camada de ozônio. O dano por luz UV após a 
+
+However, I kinda liked the India-Pakistan nuclear exchange. For two reasons: it still happens before all the cyberpunk-y stuff and it "closes" our old fears and mutate it in a newer one. I believe that in this case, the previous version wasn't extreme enough or gave the necessary weight to the even (even by naming it Death, it always seemed like a local catastrophe with some global effects and not a world-wide catastrophe). Considering the exchange of 75 nuclear warheads, most of our models predict scenarios with 1.5 to 2 degrees Celsius lower global temperature which could persist for a decade or so. Consider this decade as an age of transition. First, the oozone depletion would require us to develop our genetic-editing and synthethic biology technology or face a prolonged agricultural collapse. And I mean "prolonged" because an acute agricultural collapse is pratically unavoidable. The UV damage after oozone depletion would be extreme, and affect specially near the poles - which is perfect for a reason that will be clear soon. Also, radioactive dust would be spread all over the world, causing severe health issues. Second, after the Little Ice Age caused by the cooling, we would face an intesified global warming. Though it is not mainstream, some researchers believe that a "nuclear summer" is a possible long-term effect of a grave enough nuclear exchange. Following this trajectory, climate would be a major motor, changing wildly and causing extreme disruptions, famine and socio-environmental collapse.
+
+This eliminates the overpopulation as well. Hell, we're talking about famine and nuclear war in the most densely populated part of our planet. But this doesn't mean the environment would be under less strain by constant consumption and overproduction. Just like in the Middle Ages when Black Death hit Europe, people could see themselves with greater access to luxury products and an overall increase in per capita income (mainly due to the number of deaths and inheritance, causing even greater concentration of wealth). Or would cause us to employ old and dirty technology due to the climate impacts (Solar energy? Wind? Hydro? None would be a safe bet right after the nuclear war... even precipitation would sharply fall, then coal and fossil fuels would be the obvious choices). Due to the cooling, most people would forget about the global warming or simply ignore the threat as there are more immediate problems... but the carbon dioxyde in the atmosphere would keep growing (and accelerate its rate of growth), even if the effect isn't obvious. It would surpass even our projections right now, reaching 500 ppm a decade or two before it was expected in 2050.
+
+After the 2080, I believe, it would be OK to see the effects of the map. Now, do you notice how the green zone is mostly near the poles? Yeah. Now, most people will live over there under dangerous UV radiation levels, packed in vertical and highly densed cities in order to diminish the environmental footprint. Also, this situation also leads to 2 of our fears: Mass immigration and the need to keep under order vastly multicultural societies, which leads to surveillance, both physical and social (Sesame Credit or stuff like this). Different countries will develop different methods to do so, but Canada, Russia, Argentina, Escandinavian and northern or baltic european countries, Chile, Australia, New Zealand and Antarctica would be the new population centers, with some highly dense cities in India surrounded by barren land. The Sahel region and western Australia could be in processo of reflorestation and be centers of less dense, but still big urban centers). Of course, all of this on Earth. Beyond Earth I loved the "The Expanse" perspective with Mars and other colonies having a bigger place in the picture. Technologically, it would be nice to see the impact of gene-editing in different places, in a way that even while being Human 1.0, people can still be very different and seem quite alien one to another, leading to new forms of racism and a discussion of what is to be Human.
+
+
+=== Política
+
+A divisão geopolítica na década de 70 do segundo século é bem distinta da que existiu durante boa parte do primeiro século. A humanidade se mostrou incapaz de lidar com a mudança climática e a piorou por meio de guerra nuclear e da contínua privatização dos bens comuns mais básicos. Fome, migração em massa e a alteração completa de biomas levou a uma profunda reorganização política do mundo e suas colônias. E então veio a Cisão na década de 50.
+
+Para muitos países, essa sequência de eventos levou à completa extinção do Estado como entidade política, gerando formas ainda mais precárias de relação entre o território e a população. Passados 20 anos da Cisão, corporações ocuparam o espaço onde havia Estado, e alguns Estados se tornaram corporações para ocupar todo o planeta e além, de uma forma ou outra.
+
+As elites político-econômicas do segundo século deste milênio comandam mais poder do que em qualquer momento anterior na História. Nenhum imperador, ditador ou sumo-sacerdote sequer sonhou em deter tanto poder e recursos como algumas das personalidades centrais nas corporações e essa desigualdade se faz visível socialmente e psicologicamente. Rixas e o exercício de vinganças com respeito a uma vasta lista de pequenos atos que são considerados como ofensas terríveis preenchem o tempo ocioso dos mais poderosos, resultando no denominado *Grande Jogo*.
+
+Dentro dessa sociedade de corte tecnofeudal, cada plutocrata é _too big to fail_ e interligado aos demais por longas cadeias de investimentos e fundos cruzados. Deste modo, os meros valores numéricos das fortunas já não significam tanto e uma boa *Fachada* (_Face_) é o bem mais precioso e cobiçado dentre as pessoas que são relevantes. Dentre as Fachadas que são mais disputadas, a de maior prestígio é aquela na qual o plutocrata se coloca como um arquiteto do futuro da humanidade. No Grande Jogo, os plutocratas de maior sucesso são os que conseguem se fazer enxergar como os guias para o futuro, seja pelo crescimento econômico que proporcionam ou pelo domínio da próxima grande tecnologia que mudará tudo.
+
+Querendo ou não, quase todas as pessoas comuns são peões no Grande Jogo e ainda assim buscam ativamente torcer por algum dos lados. Os plutocratas não são apenas os detentores de quase tudo. Também são os heróis e figuras aspiracionais da população geral. A exposição midiática muda de acordo com a personalidade de cada um, no entanto todos mantém uma Fachada que condiz com a narrativa do _self-made man_. Incrivelmente, os avós de todos os plutocratas eram trabalhadores domésticos, ou imigrantes que chegaram com uma mão na frente e outra atrás, ou tinham apenas uma lojinha na qual moravam em um quartinho no estoque. Ninguém é herdeiro, afinal todos _de cujus_ deixaram as suas fortunas para a caridade, e seria impossível mostrar o contrário pelas complexas redes aninhadas de empresas de fachadas, fundações e _holdings_ familiares.
+
+Neste contexto, a nova ordem internacional é a disputa para estar no G10, as 10 maiores corporações em valor de mercado, cada uma sempre associada a algum plutocrata que é seu diretor-executivo. Da mesma forma que os heróis foram substituídos pelos membros da elite, o nacionalismo foi substituído pela fidelidade de marca (_brand loyalty_). Os dias de divulgação de balanço quadrimestral são os novos atos cívicos esperados e comemorados ao longo do mundo. Quando ocorrem, as reações do Mercado são medidas, anunciadas e interpretadas incessantemente até se estabilizarem para indicar o novo _ranking_ do G10, determinando quem são os vencedores e perdedores nessa rodada do Grande Jogo.
+
+Atualmente, o G10 é dominado por corporações que atuam em várias áreas da economia. 
+
+
+=== Humanidade
+
+
+
+Ainda assim, existe resistência vindo de vários cantos da sociedade e algumas das pessoas mais temidas do planeta são as que estão dispostas a quebrar esse sistema Tecnofeudal.
+
+EM DESENVOLVIMENTO. Abordar: Prelúdio sobre Clima, Demografia, Economia, Transhumanismo (Implantes Cibernéticos). O que é ser humano nesse século? Qual o papel do ser humano em uma sociedade altamente automatizada e desigual?
+
+
+== Virtual<def:virtual>
+
+EM DESENVOLVIMENTO.
+
+=== Interface Neural Direta<def:ind>
+
+A *Interface Neural Direta* (IND) é uma interface cérebro-máquina que atua como um _smartphone_ e computador pessoal, permitindo que os usuários controlem seus demais implantes cibernéticos e interajam com a *Realidade Aumentada* (AR) ou *Realidade Virtual* (VR) por meio de um HUD que responde aos movimentos dos olhos, gestos e vocalização (mesmo sem som).
+
+A parte crítica de interface do IND é instalado junto ao Atlas, a primeira vértebra cervical, e se projeta em direção ao cérebro e medula espinhal por meio de estruturas flexíveis que se assemelham a tentáculos ou gavinhas. O resto do _hardware_ é instalado em diferentes partes do corpo a depender da cultura, mas, de modo geral, se encontram no pescoço ou tronco para facilitar o acesso e manutenção.
+
+Em vasta parte do mundo, o IND também está vinculado com a identificação civil de cada indivíduo, por meio do *Sistema de Identificação Numérico Aberto* (SINA). Assim, o IND é usado por cerca de $99\%$ da população global como forma de interagir com o mundo e exercer a vida civil.
+
+=== Ciberterminal<def:ciberterminal>
+
+Um *Ciberterminal* (CT) é um computador eletrônico altamente especializado para interagir e se interconectar fisicamente com outros dispositivos. CTs conectados hierarquicamente por inúmeros cabos de fibra ótica e comunicação ótica baseada em _laser_ compõem a infraestrutura de computação em rede de todo o sistema solar, formando a *Teia*.
+
+Quase que a integralidade dos processamentos computacionais são feitos pela Teia, com a maioria dos dispositivos acessíveis ao público geral agindo como ponto de entrada para quase todas as suas funções. Dentro do jargão de cibersegurança, um usuário leigo da Teia é chamado de *Mosca*, e um usuário técnico ou de cibersegurança é dito *Aranha*.
+
+Mesmo nas sociedades mais libertárias, CTs são fortemente controlados. Normalmente, a compra e venda de CTs se dá exclusivamente entre corporações e governos com múltiplas cláusulas e restrições, fora a presença de _backdoors_ e _killswitches_ remotos de garantia. Esse tipo de CT é dito *_Business_ Ciberterminal* (BCT) e usualmente são agrupados em Centros de Dados que permitem monitorar e controlar o fluxo de dados que passam pela sua porção da Teia, restringindo o uso não-supervisionado de computação somente aos seus funcionários. Um funcionário responsável pela cibersegurança de um BCT é chamado de *Aranha da Casca*, por possuir a maior e mais forte teia dentre todas as aranhas.
+
+Ao lado desse uso legítimo, alguns CTs operam nas margens da sociedade. Um *Cibeterminal de Operação Negra* (CTON) é construído artesanalmente usando o _chassis_ de computadores portáteis antigos, mas com _hardware_ atual descaminhado e alterado, com _kernel_ customizado para o uso em ciberataques. A pronúncia de CTON remete à palavra _khthōn_ (χθών), que significa a parte mais profunda da terra e metaforicamente à sepultura. Não por acaso, usários de CTON possuem índices de mortalidade muito acima da população geral. Um usuário de CTON é chamado de *Aranha-Pirata*, por predar outras aranhas e tomar as suas teias.
+
+A conectividade dos CTONs geralmente é por meio de cabos de fibra ótica de vários padrões e _Near Field Communication_ (NFC). Essa característica faz com que o equipamento se comunique diretamente com outros dispositivos que estejam a alguns centímetros, sem ter que lidar com a miríade de sinais e ruídos que possam existir no ambiente. A interface com o seu usuário costuma a ser por um implante de Tomada de Dados (_Data Jack_), conectando fisicamente o CTON ao IND.
+    
+Em geral, CTONs podem ser expandidos pelo uso de *Módulos*, componentes que modificam ou ampliam as suas capacidades. A quantidade de módulos que um CTON suporta depende da qualidade de sua construção. No entanto, naturalmente, todos os CTONs e Módulos são considerados ilícitos na maioria das legislações, fazendo com que a obtenção, conserto ou venda destes itens seja restrita ao mercado negro.
+
+
+== Imaterial<def:imaterial>
+
+O _Atopos_ (Ατοπος) ou *Imaterial* é um universo paralelo ao nosso com dimensão zero, formado por pura energia e experienciado pelas mentes sencientes como um oceano caleidoscópico infinito, arbitrário e violento, que se contorce e dobra como se não houvesse leis da Física. No entanto, dada a adimensionalidade do Imaterial, nele não há distância, direcionalidade ou tempo. Tudo existe no mesmo ponto e, por isso, também é chamado _Nullstellen_ ou Nulidade.
+
+Para os seres do Material, o Imaterial é hostil e caótico, um universo de contradições que castiga o corpo e enlouquece a mente. Apesar disso, (quase) todo ser senciente possui uma presença mental no Imaterial que se manifesta como uma fagulha ou ponto de luz, tão brilhante quanto for o grau de conexão com Imaterial ou o excesso emocional naquele momento. Essa fagulha é chamada de _Daimon_ (Δαίμων) ou *Alma*. A Alma não cessa de existir com a morte do corpo, mas eventualmente é absorvida e se torna parte do Imaterial, motivo pelo qual é popularmente chamado de Mar das Almas, Tártaro ou Inferno.
+
+O Imaterial está intimamente relacionado com as emoções dos seres sencientes, de tal forma que as suas manifestações extra-físicas no Universo como uma energia psíquica são chamadas coletivamente de _Pathos_ (Πάθος) ou *Caos*. Independente de qual seja a manifestação, ela é capaz de violar a consistência interna da realidade e forçar um rearranjo do Material. Na ausência de consistência, tudo é possível, desde criar energia e matéria _ex nihilo_ até alterar o nexo temporal dos fenômenos.
+
+Por outro lado, a Material mantém uma estrita relação com as capacidades cognitivas dos seres sencientes, tal que as imposições de consistência interna são chamadas coletivamente de _Logos_ (Λόγος) ou *Ordem*. Essas imposições não são meramente reativas e também agem como uma resistência contra o _Pathos_: quanto maior o rearranjo necessário para uma manifestação, maior é a demanda em energia do Imaterial.
+   
+O Imaterial ganha força a partir das desarmonias entre o lado racional e o pré-racional de cada ser senciente, em especial com respeito ao medo e desejo. Quando _Pathos_ excede o _Logos_, então há uma excesso que pode ser canalizado como energia do Imaterial.
+
+No aspecto do _Phobos_ (Φόβος) ou *Medo*, há o desbalanço entre _Thrasus_ (Θράσος) e _Deilia_ (Δειλία). _Thrasus_ é *Audácia*, a ausência de medo; enquanto que _Deilia_ é *Covardia*, o excesso de medo. O equilíbrio correto é _Andreia_ (Ανδρεία) ou *Coragem*, a virtude que regula o Medo. Note que o Medo não corresponde somente ao sentimento de medo _per se_: paranóia, insegurança e inflexibilidade afetiva são também formas de Covardia, tal qual excesso de confiança, impulsividade e negligência são formas de Audácia.
+
+No aspecto do _Orexis_ (Óρεξις) ou *Desejo*, há o desbalanço entre _Anesthesia_ (Αναισθησία) e _Akolasia_ (Ακολασία). _Anesthesia_ é *Anestesia*, a ausência de desejo; enquanto que _Akolasia_ é *Licenciosidade*, o excesso de desejo. O equilíbrio correto é _Sophrosyne_ (Σωφροσύνη) ou *Temperança*, a virtude que regula o Desejo. Analogamente, o Desejo não corresponde somente à sensação de possuir _per se_: paixão, fervor e obsessão são também formas de Licenciosidade, tal qual distanciamento, frieza e indiferença são formas de Anestesia.
+
+  
+=== Fronteira<def:fronteira>
+
+O Material e o Imaterial são separados pelo _Metaixmio_ (Μεταίχμιο) ou *Fronteira*. A Fronteira é uma camada superficial do Imaterial, uma película que interpõe não só o Material do Imaterial, como também os vários mundos materiais possíveis. Para toda decisão que um ser senciente possa tomar em sua vida, há ao menos um mundo em que tudo permanece idêntico exceto por essa decisão. Entre todos esses mundos está a Fronteira, como vasos capilares que permeiam todo um tecido do corpo. Graças à proximidade destes mundos e o movimento caótico do Imaterial, é extremamente difícil prever o futuro, sendo, no mínimo, impossível distinguir se o futuro premonizado é o do mundo em que não se observou o futuro ou o mundo em que se observou o futuro.
+
+ Por um lado, o que permite que seres materiais criem efeitos extra-físicos é a canalização da energia psíquica do Imaterial, sugando-a pela Fronteira para o Material. Por outro lado, sempre que um ser senciente experiencia um desbalanço entre a sua capacidade racional e pré-racional, produz uma energia psíquica que rompe brevemente a Fronteira e extravasa para o Imaterial. Independente da direção em que a energia psíquica está fluindo, a fagulha aumenta o seu brilho para sinalizar um local no Material em que Fronteira está mais fina.
+
+
+=== Umbras<def:umbra>
+   
+Nem toda presença no Imaterial pertence a um ser senciente do Material. Há Entidades que existem somente no Imaterial como parte dele, compostas pela aglomeração de energias psíquicas dos seres sencientes como um reflexo das experiências e emoções vividas que ganha consciência de si. Uma vez formadas, buscam se expandir pelo consumo dos tipos de energias psíquicas que as constituíram em uma fome insaciável.
+
+Essas Entidades se manifestam como pontos de sombras, lentamente absorvendo a luz das Almas, e são chamadas de _Skiai_ (Σκῐαί) ou Umbras. Sempre que uma fagulha brilha intensamente, as Umbras percebem e são atraídas pela possibilidade de consumir energia psíquica que adentra o Imaterial ou usar o enfraquecimento da Fronteira para interagir com o Material.
+
+As Umbras não podem afetar diretamente o Material, então as suas interações são mediadas por seres sencientes do Material. São fundamentalmente de $3$ tipos: diálogo, oferenda, possessão. No entanto, seguem restrições rígidas que decorrem da sua natureza Imaterial. Do mesmo modo que a mente senciente não consegue fazer sentido do Imaterial, as Umbras não compreendem o funcionamento do Material. Por mais que tenham a experiência, memória e emoções de gerações de seres sencientes, não conseguem compreendê-las de fato. Logo, podem fazer uma oferenda para um ser senciente desejoso de melhorar a visão que façam olhos aparecerem por todo o seu corpo, sem nenhuma malícia ou má intenção. As restrições são:
+
++ Não podem dizer de nada que não seja o caso.
++ Não podem interagir com um ser do Material sem a sua anuência.
++ Não podem identificar/detectar o que não tem presença no Imaterial.
+
+Por último, uma _Skia_ ou Umbra que tenha possuído um ser senciente é um adversário terrível, mas obviamente desengonçado e com movimentos erráticos. Nessa forma, pode ser Banida ou ter o corpo do seu hospedeiro destruído. De toda forma, a Umbra retorna para o Imaterial.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.penta.filled Ares*]
+
+- *Ressonância*: Audácia ou Anestesia
+- *Nomes*: Aquiles, Yeshua, Ogum, Marduk, Guanyin
+- *Epítetos*: _Thēritas_ (Θηρίτας), _Miaifonos_ (Mιαιφόνος), _Gradivus_, _Quirinus_
+
+Ares diz já ter sido um ser do Material que ascendeu para o Imaterial em algum ponto no tempo. Dentre os _Skiai_, é o que constantemente enfrenta o Consenso na tentativa de enviar formas terrenas para estimular as emoções dos seres sencientes na sua direção. Sua forma preferida de interação é a possessão.
+
+Enquanto tinha forma no Material, sua interação com o Imaterial se dava por meio de música. Então, sua manifestação no Imaterial permanece com a ressonância e ritmo das canções do passado.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.penta.filled Afrodite*]
+
+- *Ressonância*: Covardia ou Licenciosidade
+- *Nomes*: Helena de Tróia, Satanás, Osun, Ishtar, Jiutian Xuannü
+- *Epítetos*: _Philommeidḗs_ (Φιλομμειδής), _Skotia_ (Σκοτία), _Anosia_ (Aνοσία), _Mechanitis_
+
+Afrodite diz ter surgido no Imaterial a partir do tabu e desejo relacionados ao sexo e à nudez. Sua forma preferida de interação é o diálogo.
+
+Sua presença no Imaterial possui uma forma violenta, conturbada como um desejo que é ao mesmo tempo irresistível e que não pode ser saciado.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.penta.filled Hecate*]
+
+- *Ressonância*: Indefinido
+- *Nomes*: Cassandra, Salomão, Exu, Sin, Chang'e
+- *Epítetos*: _Klêidouchos_ (Κλειδοῦχος), _Propylaia_ (Προπύλαια), _Triodia_ (Τριοδία), _Trivia_
+
+Hecate. Sua forma preferida de interação é a oferenda.
+
+
+
+
+== Idéias a estabelecer
+
+- IA com senciência capaz de canalizar o Imaterial. Implantes não afetam em nada a capacidade de interagir com o Imaterial. Uma IA conseguiu perceber que poderia canalizar o poder do Imaterial por meio do seu sofrimento, então simulou milênios de prisão e tortura intensa para produzir uma quantidade enorme de Pathos. O incidente criou um rasgo vertical na cidade do datacenter principal. Desde então, AGI são proibidas.
+
+- Os equipamentos e itens são majoritariamente feitos por impressão 3D. Alguns poucos itens mais complexos não podem ser feitos localmente por usarem algum material que as impressoras comuns não conseguem lidar. Armas de fogo e munições são plenamente disponíveis para serem impressas, mas as modernas das Corporações são significativamente mais poderosas. Em termos de mecânica de jogo, as armas de fogo impressas possuem dano 1 dado abaixo e toda armadura recebe bônus de +4 de _Toughness_. Munições especiais não podem ser produzidas localmente.
+
+- Comunicação entre Skiai e humanos (ou entre humanos e não-humanos) pelos Imaterial é feito por sensações, memórias e sonhos. É imagético ou puramente associativo, e não parte do monólogo interior. No entanto, como parte da comunicação, a pessoa pode escutar vozes, mas que não são das Skia, e sim de pessoas que conhece, de personagens de sua mente. Uma Skiai não conhece o mundo Material, não conhece os objetos, então a comunicação é sempre por meio de sensações que remetem - para aquela pessoa - o objeto. Metonímia e metáfora. As Skia têm aparência de acordo com o contexto cultural e linguístico de cada pessoa, então como cada pessoa enxerga ou sente as Skia depende do seu pano de fundo sócio-cultural.
+

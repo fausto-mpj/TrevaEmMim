@@ -1,0 +1,22 @@
+% Source - https://tex.stackexchange.com/a/208172
+% Posted by Paul Gaborit, modified by community. See post 'Timeline' for change history
+% Retrieved 2026-11-09, License - CC BY-SA 3.0
+
+\usepackage{tikz}
+
+\documentclass[tikz]{standalone}
+\begin{document}
+\begin{tikzpicture}
+  \foreach \col[count=\c] in {spade,heart,diamond,club}{
+    \begin{scope}[shift={(\c*90:1.5cm)}]
+      \foreach \level[count=\val] in {1,...,10,jack,queen,king}{
+        \node[inner sep=0,anchor=south,rotate={40-(\val*6)}]
+        at ({140-(\val*6)}:1cm)
+        {\includegraphics[height=1cm]{card-\level_\col}};
+      }    
+    \end{scope}
+  }
+  \node at (-2,0) {\includegraphics[height=1cm]{card-red_joker}};
+  \node at (2,0)  {\includegraphics[height=1cm]{card-black_joker}};
+\end{tikzpicture}
+\end{document}
