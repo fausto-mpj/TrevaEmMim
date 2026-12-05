@@ -453,6 +453,161 @@ Além disso, caso a personagem aloque mais do que $max{"Espírito", "Vigor"}$ Po
 )<table:efeito_colateral>
 
 
+== Regras Adicionais
+
+#heading(level: 3, outlined: false, numbering: none)[*#sym.hexa.filled Retirada de Combate Corpo-a-Corpo*]
+
+A Retirada de Combate Corpo-a-Corpo é uma ação intencional, ainda que possa ser compulsória (p.e. por efeito de Medo). Se um personagem é empurrado ou movido à força, então não enseja Ataque Livre.
+
+
+#heading(level: 3, outlined: false, numbering: none)[*#sym.hexa.filled Ataque Livre*]
+
+No máximo 3 Ataques Livres por turno. Um Ataque Livre não pode ser modificado por Manobras, exceto mediante Vantagem em contrário, mas é modificados por bônus ou penalidades situacionais (p.e. Agrupar, Vulnerável, Curinga etc.).
+
+
+#heading(level: 3, outlined: false, numbering: none)[*#sym.hexa.filled Manobra: Agarrar*]
+
+As per Savage Worlds, Crush
+is an action, so you could repeat it up to three times
+a turn. But since Crush has no roll to hit (it
+automatically deals damage, it is unaffected by
+Multi-Action penalties), it should instead be a limited
+action.
+Here are a few maneuvers a character can take once
+they have an opponent Grappled.
+
+A character needs both hands to maintain their grip
+on an opponent. However, if the Grappler chooses
+to a�ack with one of his hands (or draw a short
+weapon and strike with it), he would suffer a –4
+penalty to maintain his Grapple (that is to resist
+a�empts from his opponent to break free) as when
+using a Two-Handed weapon with a single hand.
+
+Biting an opponent is an a�ack, even if your target
+is Grappled. However, since a Bite does not require
+hands to perform, it is a more efficient a�ack since it
+doesn’t hinder maintaining the Grapple.
+
+DRAG
+On his turn, as an action, a fighter can a�empt to drag
+the target he has Grappled. Dragging is an opposed
+Strength roll. On a success, he moves 2” with the
+Entangled target, or half his Pace if the target is Bound
+instead. This is doubled on a raise.
+Size Ma�ers: A wrestler can’t drag a target more
+than two Sizes larger than himself. But if the target
+is at least two Sizes smaller, a simple success is
+enough to drag at full Pace.
+
+FORCE DISARM
+A fighter who has an opponent Grappled may attempt
+to disarm them.
+On his turn, as an action, the grappler rolls Strength
+or Athletics with a –2 penalty, opposed to the target’s
+Strength (or Athletics, their choice). Don’t forget to
+include bonuses and penalties from any Distracted
+and Vulnerable states.
+On a success, one weapon is removed from the target’s
+hand(s) and lands at their feet. However, they can’t
+pick it back up while they remain Entangled or Bound.
+On a raise, the attacker may choose to pick the weapon
+up for themselves or push it away up to 3” in the
+direction of their choice.
+FORCE TAKEDOWN
+On his turn, as an action, a wrestler can use a Trip
+maneuver to force his Grappled enemy to the ground.
+FORCE THROW
+On his turn, as an action, a wrestler can throw a target
+he has Grappled away from him. Resolve this as a
+Push maneuver (see Savage Worlds).
+When using a Trick weapon, the fighter can only pull
+the target towards him.
+
+
+#heading(level: 3, outlined: false, numbering: none)[*#sym.hexa.filled Manobra: Derrubar*]
+
+This is an opposed Strength roll as an Action. On a
+success, the target falls Prone. On a raise, she is also
+Shaken (which can cause a Wound if already Shaken).
+The Gang Up bonus applies to Trip. Other maneuvers
+don’t unless the GM rules otherwise in a specific
+situation.
+Weapons: The a�acker must have at least one hand
+free or use a weapon with the Reach, Hooks, or
+Trick properties to Trip an enemy. Otherwise, he
+suffers a –2 penalty. Unlike Push, shields are not
+particularly helpful for Tripping.
+Four Legs: A defender standing on more than two
+legs gets +2 to resist a Trip.
+Size Ma�ers: Tripping smaller creatures suffers from
+Scale penalties. A Huge (+4) Dragon subtracts 6 from
+its roll to Trip a Small (–2) bobcat. You generally
+can’t Trip creatures two sizes larger than you, unless
+exceptional circumstances (GM’s call).
+Skill: The a�acker, as well as the defender, may
+choose to roll Athletics instead of Strength.
+Tackle: The a�acker may choose to gain +2 to Trip
+his opponent, but this leaves him Vulnerable or
+Prone (his choice).
+
+
+#heading(level: 3, outlined: false, numbering: none)[*#sym.hexa.filled Manobra: Desarmar*]
+
+Savage Worlds offers two ways to disarm an
+opponent. One is to damage the arm holding the
+weapon in hope the opponent loses hold of it. The
+other one is to damage the weapon directly, maybe
+break it, maybe not, and hoping the hit is strong
+enough that the opponent lets go of his weapon.
+
+The hero and his opponent make an opposed Fighting
+roll. As usual, the hero must at least get a basic success
+(TN 4), or the a�empt simply fails and the opponent
+doesn’t even have to roll to resist.
+Rules
+On a success, the a�acker disarms one weapon and
+sends it flying up to 1” away. Instead, he may choose
+to get it directly in his hand, if he has one free. On a
+raise, the opponent is also Distracted.
+However, if the defender beats the a�acker with a
+raise, the a�acker is disarmed instead!
+Reach: A hero can only disarm an opponent who is
+in Reach of his own weapon. As with a�acks, if the
+weapon has no Reach, the opponent must be
+adjacent. The opponent’s weapon does not ma�er.
+Weapon Size: Soft Disarm suffers Called Shot
+penalties based on the Size of the weapon to disarm.
+■ Dagger, pistols, and similar weapons are
+considered Tiny (–4 Called Shot penalty).
+■ Short swords, light maces, and similar weapons
+are considered Small (–2 Called Shot penalty).
+■ Long sword, ba�le axes, and similar or longer
+weapons are the easiest to disarm and incurs no
+Called Shot penalty.
+However, when a�empting to Soft Disarm a
+two-handed weapon (including a Hand-and-a-Half
+weapon held with both hands), the defender gets
+a +4 bonus to resist the a�empt.
+Recovery: Picking a weapon off the floor counts as
+Readying an item from a difficult location, and so
+is an action (see Readying Weapons in
+Savage Worlds).
+
+Not an A�ack: Soft Disarm is not an a�ack. It is
+unaffected by Wild A�ack or Gang Up, Parry has
+no say in its resolving, and it never deals any
+damage. Also, it doesn’t benefit from Edges like
+Two-Fisted, Frenzy, or Sweep!
+
+
+
+
+#heading(level: 3, outlined: false, numbering: none)[*#sym.hexa.filled Reação Livre*]
+
+No máximo 1 Reação Livre por Ação que a enseje.
+
+
 == Complicações<def:complicacao>
 
 #heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Ciber-resistência (Menor)*]
@@ -483,6 +638,12 @@ O símbolo de Mercúrio (#sym.mercury) após o nome da Vantagem indica que é um
 A personagem ignora a penalidade de Mão Inábil e podem acumular os bônus de Aparar de armas em ambas as mãos.
 
 
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Anônimo* #sym.mercury]
+*Requisitos:* Novato
+
+Escolha uma Instância [@def:local]. A personagem recebe +1 em Furtividade e Ladinagem em Locais com essa Instância. Pode-se adquirir esta Vantagem mais de uma vez, adicionando uma nova Instância.
+
+
 #heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Atraente* #sym.mercury]
 *Requisitos:* Novato, Vigor d6
 
@@ -507,16 +668,34 @@ A personagem tem uma rerrolagem gratuita em rolagem de Persuadir.
 A personagem recebe +2 em Testes de Medo e subtraem 2 dos resultados da Tabela de Medo.
 
 
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Furioso*]
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Corpo*]
+*Requisitos:* Novato, Conhecimento Geral d6
+
+A personagem ignora até 2 pontos de penalidade ou +1 na rolagem em Persuasão ou Conhecimento Geral em ambientes corporativos.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Furioso (1)*]
 *Requisitos:* Novato
 
 A personagem deve rolar Astúcia imediatamente após sofrer um Ferimento ou um resultado Abalado (apenas por dano físico) para não ficar Furioso. Se assim desejar, a personagem pode falhar na rolagem voluntariamente. Enquanto estiver Furioso, a Força aumenta em um tipo de dado, todo Ataque Corpo-a-Corpo deve ser um Ataque Selvagem, ganha +2 em Resistência, ignora 1 nível de penalidade por Ferimentos e não pode usar Perícias que requeiram concentração. Além disso, toda vez que rolar uma Falha Crítica em um teste de Lutar, acerta um alvo aleatoriamente no seu raio de ataque (não o alvo pretendido), seja amigo ou inimigo. Se não houver alvos aplicáveis, o golpe simplesmente erra, quebra objetos próximos etc. Depois de 5 rodadas com Furioso, a personagem sofre 1 de Fadiga. Com 10 rodadas, recebe mais 1 de Fadiga e não está mais Furioso. Também é possível escolher acabar com a condição de Furioso a qualquer momento fazendo um teste de Astúcia -2 como uma Ação Livre Limitada, possivelmente evitando a Fadiga. Comece uma contagem nova se ficar Furioso de novo, mesmo que seja no mesmo encontro.
 
 
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Impulso*]
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Furioso (2)*]
+*Requisitos:* Novato, Vantagem Furioso (1), Espírito d8
+
+A personagem pode escolher ficar Furiosa imediatamente depois de obter uma Ampliação em um Ataque Salvagem. Adicionalmente, também ignora 2 pontos de penalidade na rolagem de Astúcia para acabar com a condição.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Furioso (3)*]
+*Requisitos:* Novato, Vantagem Furioso (2), Vantagem Antecedente Arcano (Telecinese)
+
+Escolha um Elemento. Enquanto estiver Furiosa, a personagem ganha Resistência Elemental e seus Ataques Corpo-a-Corpo causam +1 de dano do Elemento selecionado, fazendo com que interajam com Fraqueza ou Resistência Ambiental do alvo. Adicionalmente, Ativação de Poderes de Telecinese com Manifestação do Elemento escolhido não contam como uso de Perícia que exija concentração e ganham +2 em Psiônico pela duração do Furiosa. Não se pode adquirir esta Vantagem mais de uma vez.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Impulso* #sym.mercury]
 *Requisitos:* Novato, Espírito d8
 
-A personagem adiciona +2 em qualquer rerrolagem de Característica por gasto de Benny.
+A personagem adiciona +2 ao resultado total final em qualquer rerrolagem de Característica ou dano por gasto de Benny.
 
 
 #heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Inimigo Predileto* #sym.mercury]
@@ -547,18 +726,6 @@ A personagem tem +2 em Perceber.
 A personagem sempre que sacar uma Carta de Ação com um valor 5 ou menor, pode descartá-la e sacar novamente até que consiga uma carta mais alta do que 5. Personagens com as Vantagens Focado e Rápido sacam primeiro suas cartas adicionais e escolhem qual irão usar. Se a carta for um 5 ou menos, a Vantagem Rápido pode ser usada para sacar uma substituta até que uma carta maior apareça.
 
 
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Corpo*]
-*Requisitos:* Novato, Conhecimento Geral d6
-
-A personagem ignora até 2 pontos de penalidade ou +1 na rolagem em Persuasão ou Conhecimento Geral em ambientes corporativos.
-
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Anônimo* #sym.mercury]
-*Requisitos:* Novato
-
-Escolha uma Instância [@def:local]. A personagem recebe +1 em Furtividade e Ladinagem em Locais com essa Instância. Pode-se adquirir esta Vantagem mais de uma vez, adicionando uma nova Instância.
-
-
-
 #heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Sobrevivencialista*]
 *Requisitos:* Novato, Vigor d6, Sobrevivência d6
 
@@ -573,6 +740,12 @@ Escolha um tipo de terreno (Aquático, Ártico, Colina/Montanha, Deserto, Flores
 
 === Vantagens Cibernéticas<def:vantagem_cibernetica>
 
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Ciborgue*]
+*Requisitos:* Novato.
+
+O número de Pontos de Implante aumentam em $2$ e todos os seus Locais do Corpo são sintéticos. A personagem não faz mais rolagens de Cura Natural, mas ainda pode Sangrar, e os Ferimentos são recuperados com a menor Perícia entre Curar ou Consertar. É necessário rolar um resultado permanente na Tabela @table:efeito_colateral de Efeitos Colaterais.
+
+
 #heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Ciber-tolerância (1)*]
 *Requisitos:* Novato, Vigor $d 6$.
 
@@ -583,12 +756,6 @@ O número de Pontos de Implante aumenta em $2$.
 *Requisitos:* Veterano, Vantagem Ciber-tolerância (1), Vigor $d 8$.
 
 O número de Pontos de Implante aumenta em $2$.
-
-
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Ciborgue*]
-*Requisitos:* Novato.
-
-O número de Pontos de Implante aumentam em $2$ e todos os seus Locais do Corpo são sintéticos. A personagem não faz mais rolagens de Cura Natural, mas ainda pode Sangrar, e os Ferimentos são recuperados com a menor Perícia entre Curar ou Consertar. É necessário rolar um resultado permanente na Tabela @table:efeito_colateral de Efeitos Colaterais.
 
 
 #heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Devoção à Máquina (1)*]
@@ -605,966 +772,610 @@ O número de Pontos de Implante aumenta em $2$.
 
 
 === Vantagens de Combate<def:vantagem_combate>
+#block(
+  fill: gray.lighten(50%),
+  inset: 5pt,
+  radius: 4pt,
+  columns(4, gutter: 4pt)[
+    / #box(baseline: bottom, circle(radius: 3pt, fill: green)): Agarramento
+    #colbreak()
+    / #box(baseline: bottom, circle(radius: 3pt, fill: blue)): Corpo-a-Corpo
+    #colbreak()
+    / #box(baseline: bottom, circle(radius: 3pt, fill: yellow)): Defensiva/Suporte
+    #colbreak()
+    / #box(baseline: bottom, circle(radius: 3pt, fill: red)): Distância
+  ],
+)
+
+Para facilitar a leitura, Vantagens associadas com certo estilos de combate estão discriminadas com um círculo colorido ao lado do nome de acordo com a relação acima.
 
 
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Acurácia* #sym.mercury]
-*Requisitos:* Experiente, Agilidade d6, Perceber d8
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Acurácia* #sym.mercury #box(baseline: bottom, circle(radius: 3pt, fill: blue)) #box(baseline: bottom, circle(radius: 3pt, fill: red))]
+*Requisitos:* Experiente, Atletismo ou Atirar d8, Perceber d8
 
 A personagem ignora até 2 pontos de penalidade de Ataque Localizado. Além disso, Ataques Localizados podem ser utilizados com Ataques Livres.
 
 
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Arma Predileta (1)*]
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Ampliar a Vantagem* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
+*Requisitos:* Novato, Atletismo d6, Perceber d6
+
+A personagem ganha +1 nas rolagens de Ataque Corpo-a-Corpo e de dano contra alvos que estejam Distraídos ou Prostrados.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Arma Predileta (1)* #box(baseline: bottom, circle(radius: 3pt, fill: blue)) #box(baseline: bottom, circle(radius: 3pt, fill: red))]
 *Requisitos:* Novato, Altetismo, Atirar ou Luta d8
 
 Escolha um tipo de arma. A personagem ganha uma arma única do tipo escolhido e deve nomeá-la. Quando usá-la, recebe +1 em Atletismo, Lutar ou Atirar, de acordo com o tipo da arma e a Perícia usada, e +1 no Aparar enquanto ela estiver Preparada (mesmo que seja uma arma de combate à distância). Pode-se adquirir esta Vantagem mais de uma vez, escolhendo uma nova arma. Se uma Arma Predileta for perdida, é possível substituí-la na Pausa.
 
 
 
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Arma Predileta (2)*]
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Arma Predileta (2)* #box(baseline: bottom, circle(radius: 3pt, fill: blue)) #box(baseline: bottom, circle(radius: 3pt, fill: red))]
 *Requisitos:* Experiente, Vantagem Arma Predileta (1)
 
 Escolha uma arma predileta. Os bônus da Vantagem Arma Predileta aumentam para +2 com essa arma.
 
 
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Artista Marcial (1)*]
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Artista Marcial (1)* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
 *Requisitos:* Novato, Lutar d6
 
 A personagem não é considerada Defensor Desarmado e seus pés e punhos são considerados Armas Naturais. Aém disso, ganha +1 em Lutar com eles e causa Força + d4 de dano. Se já possui dado de dano por Força, como por Garras ou Vantagem Brigão, aumente em um o tipo do dado de dano. A Vantagem não soma ao dano com outras Armas Naturais como presas ou chifres.
 
 
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Artista Marcial (2)*]
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Artista Marcial (2)* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
 *Requisitos:* Experiente, Vantagem Artista Marcial (1)
 
-Aumenta o bônus de Lutar para +2 e em um o tipo de dado de de dano.
+Aumenta o bônus de Lutar para +2 e aumenta em 1 o tipo de dado de dano.
 
 
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Atacar Primeiro (1)*]
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Artista Marcial (3)* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
+*Requisitos:* Veterano, Vantagem Artista Marcial (2), Implante Cibernético de Braços ou Pernas
+
+A personagem recebe adicionalmente +1 em Aparar quando lutando com mãos e pés e aumenta em 1 o tipo de dado de dano.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Atacar Primeiro (1)* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
 *Requisitos:* Novato, Agilidade d8
 
 A personagem ganha um Ataque Livre contra um adversário imediatamente após ele entrar no seu Alcance uma vez por rodada, desde que não esteja Abalada ou Atordoada.
 
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Atacar Primeiro (2)*]
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Atacar Primeiro (2)* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
 *Requisitos:* Heróico, Vantagem Atacar Primeiro (1)
 
 A personagem ganha o Ataque Livre contra até 3 adversário em cada um de seus da turnos.
 
 
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Ataque Ágil*]
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Ataque Ágil* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
 *Requisitos:* Novato, Lutar d8
 
 Se a personagem estiver com uma arma leve na sua mão secundária e acertar com Ampliação um alvo com a arma da sua mão primária, então rola também o dano da arma na mão secundária como se tivesse obtido um Sucesso no Ataque com ela. Modificadores decorrentes de Manobras usadas no Ataque da mão primária, como Ataque Selvagem ou Ataque Localizado, se aplicam para esse dano também.
 
 
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Atirador*]
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Ataque Destruidor* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
+*Requisitos:* Experiente, Força d8, Lutar d8, Perceber d6
+
+A personagem ganha +2 PA em seus Ataques Corpo-a-Corpo com Lutar. Além disso, também ganha o dano bônus de Ampliação quando Quebrando Coisas.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Ataque Mortal* #sym.mercury #box(baseline: bottom, circle(radius: 3pt, fill: blue)) #box(baseline: bottom, circle(radius: 3pt, fill: red))]
+*Requisitos:* Novato, Atletismo, Atirar ou Lutar d8
+
+Se a Carta de Ação da personagem for um Curinga, dobre o dano do seu primeiro Ataque bem-sucedido com Atletismo, Atirar ou Lutar nesta rodada.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Ataque Poderoso* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
+*Requisitos:* Experiente, Força d8, Lutar d8
+
+A personagem aumenta em 1 o tipo do dado de Força quando estiver rolando dano em Ataques Corpo-a-Corpo com Lutar. Esse bônus também se aplica para fins de Força Mínima para usar uma arma.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Atirador (1)* #box(baseline: bottom, circle(radius: 3pt, fill: red))]
 *Requisitos:* Experiente, Atletismo ou Atirar d8
 
 Se não se mover em um turno e não disparar acima de uma Cadência de Tiro 1 na sua primeira Ação, pode adicionar +1 a uma rolagem de Atletismo ou Atirar, ou ignora até 2 pontos em penalidades por Ataques Localizados, Cobertura, Distância, Escala ou Velocidade. Isso é uma versão menor da Manobra Mirar e não se acumula com ela. A Vantagem não se aplica a Ataques adicionais depois do primeiro.
 
 
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Combate com Duas Armas* #sym.mercury]
-*Requisitos:* Novato, Agilidade d8
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Atirador (2)* #box(baseline: bottom, circle(radius: 3pt, fill: red))]
+*Requisitos:* Veterano, Vantagem Atirador, Atletismo ou Atirar d10
 
-Ao realizar duas Ações de Ataque com Atletismo, Atirar ou Lutar (com mãos diferentes), o segundo Ataque não inflige uma penalidade por Ação Múltipla. A penalidade por Mão Inábil ainda se aplica, a menos que tenha a Vantagem Ambidestro. Os Ataques podem ser qualquer combinação de Ataque Corpo-a-Corpo ou à Distância e na ordem que a personagem optar.
+A personagem reduz o risco de acertar Espectadores Inocentes, de modo que armas com Cadência de Tiro 1 não estão sujeitas ao Espectadores Inocentes e as com Cadência de Tiro 2+ ou escopetas só acertam Espectadores Inocentes em uma rolagem de 1 no dado de Característica. Adicionalmente, a personagem pode usar armas de fogo maiores que uma pistola no caso de Armas de Combate à Distância em Corpo-a-Corpo e não fica Vulnerável quando fizer Ataque à Distância contra alvo não-adjacente.
 
 
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Bloquear (1)*]
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Balé de Bala (1)* #box(baseline: bottom, circle(radius: 3pt, fill: red))]
+*Requisitos:* Novato, Atirar d6, Lutar d6
+
+A personagem com Armas de Combate à Distância em Corpo-a-Corpo ganha +2 em Atirar e no dano se o alvo estiver adjacente.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Balé de Bala (2)* #box(baseline: bottom, circle(radius: 3pt, fill: red))]
+*Requisitos:* Experiente, Vantagem Atirador (1), Vantagem Balé de Bala (1)
+
+A personagem preserva o bônus da Vantagem Atirador (1) caso se mova até metade da sua Movimentação e aplica-o para o primeiro Ataque com cada mão.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Balé de Bala (3)* #box(baseline: bottom, circle(radius: 3pt, fill: red))]
+*Requisitos:* Veterano, Vantagem Balé de Bala (2), Atirar d10, Lutar d10
+
+A personagem pode usar armas de mão para fazer Ataques Livre contra alvos adjacentes. Adicionalmente, também permite usás com com Vantagens de Combate que fornecem Ataques Livres, como Atacar Primeiro e Contra-Ataque. Para fins de outras Vantagens, trate o Alcance como 0.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Bloquear (1)* #box(baseline: bottom, circle(radius: 3pt, fill: yellow))]
 *Requisitos:* Experiente, Lutar d8
 
 +1 em Aparar e qualquer bônus de Agrupar de adversários contra ela é reduzido em 1, ou seja, é no máximo +3.
 
 
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Bloquear (2)*]
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Bloquear (2)* #box(baseline: bottom, circle(radius: 3pt, fill: yellow))]
 *Requisitos:* Veterano, Vantagem Bloquear (1)
 
 O bônus de Aparar agora é +2 e o bônus de Agrupar contra a personagem é reduzido em 2, ou seja, é no máximo +2.
 
 
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Brigão (1)*]
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Brigão (1)* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
 *Requisitos:* Novato, Força d8, Vigor d8
 
 A personagen ganha +1 de Resistência e rola Força + d4 quando acerta com seus punhos ou pés (ou mesmo garras, se as tiverem). Se já tiver um dado de dano pelas Garras, a Vantagem Artista Marcial, etc., aumente em um o tipo do dado de dano, em vez disso. Porém, não torna os punhos ou pés em Armas Naturais e a personagem pode sofrer Defensor Desarmado.
 
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Brigão (2)*]
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Brigão (2)* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
 *Requisitos:* Experiente, Vantagem Brigão (1)
 
 Aumenta um adicional de +1 a sua Resistência e o dano causado por seus punhos e pés (ou Garras) aumenta em um o tipo do dado de dano.
 
 
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Calculista*]
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Calculista* #box(baseline: bottom, circle(radius: 3pt, fill: yellow))]
 *Requisitos:* Novato, Astúcia d8
 
 Se a Carta de Ação da personagem é um 5 ou menor, ignore até 2 pontos de penalidades em uma Ação naquele turno, o que pode incluir Ações Múltiplas, Cobertura, Distância e até mesmo penalidades por Ferimentos.
 
 
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Carga*]
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Carga* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
 *Requisitos:* Experiente, Lutar d8
 
 A personagem adiciona +2 ao dano do seu primeiro Ataque de Lutar no turno se usar ao menos 5 de Movimentação (10 metros)antes de realizar o Ataque. Isto pode ser combinado com Ataque Selvagem.
 
 
-COMBATE PRÓXIMO
-REQUISITOS: Novato, Agilidade d8+, Lutar
-d8+
-Lutadores habilidosos exploram o alcance
-do inimigo, deslizando para mais próximo
-e atacando com precisão mortal.
-Alguém com a Vantagem Combate Próxi-
-mo armado com uma faca ou arma pequena semelhante (a critério do Mestre) pode es-
-colher um único alvo adjacente como ação
-livre a cada turno. Seus ataques e Aparar
-para aquele inimigo (apenas) têm um au-
-mento igual ao Alcance +1 do alvo.
-Nenhum bônus é concedido se o inimigo
-estiver desarmado ou também armado com
-uma arma pequena, como uma faca.
-
-COMBATE PRÓXIMO APRIMORADO
-REQUISITOS: Veterano, Combate
-Próximo
-O bônus de Combate Próximo aumenta
-para Alcance +2 do alvo.
-
-CONTRA-ATAQUE
-REQUISITOS: Experiente, Lutar d8+
-Quem luta com esta Vantagem pune
-instantaneamente os erros de oponentes.
-Uma vez por rodada (se não estiver em
-Estado Abalado ou Atordoado) ganha um
-Ataque Livre (pág. 117) contra alguém
-que tenha falhado em um ataque de Lutar
-direcionado a si. O contra-ataque ocorre
-imediatamente (antes dos outros acertos
-contra a personagem na mesma Carta de
-Ação, se houver).
-
-CONTRA-ATAQUE APRIMORADO
-REQUISITOS: Veterano,
-Contra-Ataque
-Como acima, mas concede um Ataque
-Livre contra até três adversários que
-falharam em ataques contrários em
-cada rodada.
-
-CORREDOR
-REQUISITOS: Novato, Agilidade d8+,
-Atletismo d6+
-A personagem pratica “parkour” ou apenas
-é muito habilidosa correndo, saltando, se
-balançando, escalando muros e obstáculos.
-Enquanto houverem obstáculos pode
-saltar, quicar ou se balançar sobre eles,
-deslocando-se com sua Movimentação
-total em Terreno Acidentado quando a pé.
-Também adiciona +2 em suas rolagens de
-Atletismo quando escala e em Perseguições
-a pé (veja Perseguições e Veículos pág. 148).
-
-DEFENSOR
-REQUISITOS: Experiente, Lutar d6+
-Você pode compartilhar o Aparar e o bônus
-de cobertura do seu escudo com um aliado
-adjacente como uma ação livre. Bônus de
-escudo não se acumulam, então use apenas
-o maior se uma personagem estiver prote-
-gida por mais de uma pessoa.
-
-DISPARO DUPLO
-REQUISITOS: Experiente, Atirar d6+
-Especialistas experientes em armas de fogo
-disparam dois tiros rápidos sucessivamente
-sem prejudicar a mira.
-A Vantagem Disparo Duplo só pode ser
-usada com armas que tenham Cadência
-de Tiro de 1 e que possam disparar dois
-tiros sem precisar recarregar manualmente.
-Adiciona +1 ao ataque e ao dano com o custo
-de uma bala extra. Esse efeito é aplicado por
-ação, então um atirador pode realizar um
-Disparo Duplo mais de uma vez se fizer uma
-Ação Múltipla.
-Disparo Duplo não pode ser combinada
-com Disparo Rápido.
-Se usada com uma arma capaz de realizar
-uma Rajada de Três Balas (veja pág. 77),
-adiciona +2 no Atirar e no dano em vez de +1
-e gasta seis balas.
-
-DISPARO RÁPIDO
-REQUISITOS: Experiente, Atirar d6+
-Mestre na prática de dar tiros rápidos
-e precisos. Contanto que tenha uma
-arma de combate à distância de disparo
-rápido de algum tipo (como um revólver
-ou semiautomático) e tenha munição o suficiente para fazê-lo, pode aumentar a
-Cadência de Tiro da sua arma em +1 para
-um dos seus ataques com atirar (de sua
-escolha) naquele turno.
-
-DISPARO RÁPIDO APRIMORADO
-REQUISITOS: Veterano, Disparo
-Rápido
-Permite aumentar a Cadência de Tiro da
-sua arma em 1 até duas vezes no mesmo
-turno (via Ação Múltipla).
-
-DURO DE MATAR
-REQUISITOS: Novato, Espírito d8+
-Personagens com essa vantagem têm
-mais vidas que uma gataria. Ignore suas
-penalidades por Ferimentos em rolagens de
-de Vigor para evitar permanecer Sangrando
-(veja pág. 111).
-
-MUITO DURO DE MATAR
-REQUISITOS: Veterano, Duro de
-Matar
-Sua personagem é mais difícil de matar
-que Rasputin. Se “morrer”, role um dado.
-Com um resultado ímpar, realmente
-morre. Com uma rolagem par, está em
-Estado Incapacitado, mas de algum modo
-escapa da morte. Pode ser que sofra uma
-captura, o despojo de seus pertences ou
-tenha sua morte declarada por engano,
-mas sobrevive de alguma forma.
-
-ESQUIVA
-REQUISITOS: Experiente, Agilidade d8+
-Possibilita antecipar ataques ou se movi-
-mentar de modo errático sob fogo. A menos
-que seja vítima de um ataque surpresa e não
-tenha como se prevenir, Esquiva subtrai 2 de todos os ataques à distância feitos contra
-a personagem. Entretanto, Esquiva não se
-acumula com cobertura.
-
-ESQUIVA APRIMORADA
-REQUISITOS: Experiente, Esquiva
-Adiciona +2 quando está Evadindo de
-ataques com efeito em área. Veja Evasão
-na pág. 122.
-
-Exploit
-REQUIREMENTS: Veteran, Fighting d8+
-The fighter is quick to notice when his foe is
-overextended. He adds +4 to Fighting attacks
-against a Vulnerable foe instead of +2.
-
-FINTA
-REQUISITOS: Novato, Lutar d8+
-Quando realiza um Desafio (pág. 119) com
-a perícia Lutar, você pode escolher que um
-adversário resista com Astúcia em vez de
-Agilidade.
-
-FLEXIBILIDADE MARCIAL
-REQUISITOS: Experiente, Lutar d8+
-Uma vez por encontro, como ação livre,
-guerreiros com esta Vantagem podem ga-
-nhar os benefícios de uma única Vantagem
-de Combate. É necessário atender aos requi-
-sitos da Vantagem e os benefícios acabam
-após cinco rodadas.
-
-
-FOCADO
-REQUISITOS: Experiente, Astúcia d8+
-Personagens que conseguem manter a
-calma quando o resto das pessoas está cor-
-rendo para achar cobertura são mortais em
-combate. Esta vantagem permite sacar uma
-Carta de Ação adicional em combate e esco-
-lhe qual usar.
-
-EXTREMAMENTE FOCADO
-REQUISITOS: Experiente, Focado
-Como acima, mas permite sacar duas cartas
-adicionais e escolher qual deseja manter.
-
-FRENESI
-REQUISITOS: Experiente, Lutar d8+
-Como uma ação limitada, personagens com
-Frenesi podem rolar um segundo dado de
-Lutar em uma ação de ataque corpo a corpo
-naquele turno. Trate este dado como um
-ataque extra naquela ação, que pode ser feito
-contra qualquer alvo no alcance. Resolva
-cada um separadamente.
-
-FRENESI APRIMORADO
-REQUISITOS: Veterano, Frenesi
-Como Frenesi, mas adiciona um terceiro
-dado de Lutar, ou seja, um terceiro ataque,
-a sua ação feita com Frenesi neste turno.
-
-GERENCIADOR DE MUNIÇÃO
-REQUISITOS: Novato
-O número de balas usadas pela Cadência
-de Tiro de uma arma é fornecido em
-Savage Worlds Edição Aventura em Ata-
-ques à Distância e na tabela Balas por
-Cadência de Tiro. Isso simula a enorme
-quantidade de munição que a maioria
-dos atiradores usa em altas cadências.
-Atiradores com esta Vantagem são
-mais precisos ao puxar o gatilho, redu-
-zindo o número de balas disparadas
-pela metade (arredondada para cima). Por exemplo, disparar uma arma com
-CdT 2 dispara três tiros em vez de cinco por
-ataque; CdT 3 usa cinco tiros em vez de dez.
-
-GOLPE ATORDOADOR
-REQUISITOS: Experiente, Força d8+
-Os golpes da personagem são poderosos
-ou precisos o suficiente para atordoar seus
-inimigos. Se atacar um oponente com uma
-arma contundente (um martelo, malho,
-maça, suas mãos etc.) e causar pelo menos
-um resultado Abalado ou Ferido, resolva o
-dano e qualquer tentativa de Absorção. En-
-tão, a vítima deve fazer um teste de Vigor
-ou fica Atordoada.
-
-
-GOLPE PODEROSO
-REQUISITOS: Carta Selvagem, Novato,
-Lutar d8+
-Se sua Carta de Ação for um Curinga,
-dobre o dano do seu primeiro ataque bem-
-sucedido com Lutar nesta rodada.
-
-GUERREIRO TREINADO
-REQUISITOS: Novato, Lutar d8+
-A personagem foi treinada para lutar lado a
-lado de outras, sobrepujando seus inimigos
-com ataques sincronizados. Seu bônus por
-Agrupar aumenta em +1 para você e seus
-aliados. O bônus máximo por Agrupar ain-
-da é +4, não importa quantos Guerreiros
-Treinados lutem lado a lado.
-
-PAREDE DE ESCUDOS
-REQUISITOS: Novato, Guerreiro Treina-
-do, Lutar d8+
-Soldados treinados podem enfrentar
-adversidades esmagadoras e hordas fu-
-riosas com disciplina, treinamento e um
-escudo resistente.
-Personagens com a Vantagem Parede
-de Escudos (e pelo menos um escudo
-médio) adicionam +1 ao seu Aparar se
-estiverem adjacentes a um aliado que
-também tenha Parede de Escudos e +2
-se tiverem dois aliados adjacentes com
-esta Vantagem (o bônus máximo).
-
-IMPIEDOSO
-REQUISITOS: Experiente
-Quando gastar um Bene para rerrolar dano,
-adicione +2 ao seu total final.
-
-INSTINTO ASSASSINO
-REQUISITOS: Experiente
-Por detestar perder, qualquer personagem
-com essa Vantagem tem uma rerrolagem
-gratuita em qualquer Desafio que inicie.
-
-LUTADOR IMPROVISADOR
-REQUISITOS: Experiente, Astúcia d6+
-É frequente acabar lutando com equipa-
-mento ou mobília não projetada para o
-combate. Um lutador com esta Vantagem
-tem um instinto para usar tais armas impro-
-visadas e ignora a penalidade habitual
-de -2 quando as empunha. Veja pág. 114
-para mais detalhes a respeito de Armas
-Improvisadas.
-
-
-LUTADOR SUJO
-REQUISITOS: Experiente
-Aqueles com esta Vantagem farão de tudo
-para vencer uma luta. Com isso, esta per-
-sonagem ficou particularmente boa em tru-
-ques. Ela adiciona +2 às rolagens ao realizar
-um Desafio com a perícia Lutar.
-
-LUTADOR REALMENTE SUJO
-REQUISITOS: Experiente, Lutador Sujo
-Sua personagem é extremamente habi-
-lidosa em enganações táticas. Se con-
-seguir uma ampliação em um Desafio,
-recebe a Finalização contra esse oponen-
-te até que o adversário não esteja mais
-Abalado.
-
-
-
-MÃOS FIRMES
-REQUISITOS: Novato, Agilidade d8+
-Disparar do lombo de um cavalo ou de
-um veículo em movimento é um negócio
-complicado, mas quem tem essa Vantagem
-entendeu como se faz. Ignore a penalidade
-por Plataforma Instável (veja pág. 124).
-Isso também ajuda durante a corrida,
-reduzindo a penalidade habitual de -2 para
--1 (veja Movimento, pág. 107).
-
-MATADOR DE GIGANTES
-REQUISITOS: Veterano
-Dizem que quanto maiores, mais difíceis são
-de matar. Personagens com essa Vantagem
-sabem como encontrar pontos fracos de
-rivais muito grandes.
-Adicione +1d6 de dano ao atacar criaturas
-maiores em três ou mais Tamanhos (veja
-Tamanho, pág. 215 e 216). Seres humanos
-(Tamanho 0), por exemplo, ganham um
-bônus contra uma criatura com Tamanho
-3 ou maior.
-
-NERVOS DE AÇO
-REQUISITOS: Novato, Vigor d8+
-Personagens que aprenderam a lutar sob a
-mais intensa dor. Podem ignorar 1 ponto de
-penalidades por Ferimento.
-
-NERVOS DE AÇO APRIMORADOS
-REQUISITOS: Novato, Nervos de Aço
-Ignora 2 pontos de penalidades por
-Ferimento.
-
-OPORTUNISTA
-REQUISITOS: Veterano
-Oportunidade é o que se faz dela. Quando
-personagens com esta Vantagem sacarem
-um Curinga, adicionam +4 às suas jogadas
-de Característica e dano em vez de +2.
-
-QUEIXO DE FERRO
-REQUISITOS: Novato, Vigor d8+
-Permite suportar até mesmo os golpes
-mais extremos. Adicione +2 em rolagens
-de Absorção e Vigor para evitar o Golpe
-Nocauteador (veja pág. 122).
-
-AGUENTO O TRANCO
-REQUISITOS: Experiente, Queixo de Ferro,
-Vigor d10+
-Guerreiros, bárbaros, gladiadores e simila-
-res devem aprender a suportar vidas violen-
-tas cheias de brutalidade. Uma personagem
-com esta Vantagem aprendeu a sobreviver
-sob as condições mais implacáveis. Ganha
-uma rerrolagem gratuita em testes de Ab-
-sorção feitos para eliminar Ferimentos ou
-testes de Vigor para resistir a Golpes No-
-cauteadores.
-
-
-REFLEXOS DE COMBATE
-REQUISITOS: Experiente
-Esta Vantagem permite se recuperar
-rapidamente de choques e traumas.
-Adicione +2 na sua rolagem quando tentar se
-recuperar do Estado Abalado ou Atordoado.
-
-RETIRADA
-REQUISITOS: Novato, Agilidade d8+
-Quando alguém se retira de um combate
-corpo a corpo, atacantes adjacentes ganham
-um ataque livre de Lutar contra ele (veja
-Retirada de Combate Corpo a Corpo na pág.
-126). É algo arriscado para a maioria, mas
-não para personagens com esta Vantagem.
-Quando se afasta de rivais adjacentes, um
-deles (à sua escolha), não ganha seu ataque
-livre de Lutar.
-
-RETIRADA APRIMORADA
-REQUISITOS: Experiente, Retirada
-Até três adversários (à sua escolha) não
-ganham ataques quando alguém com
-essa Vantagem se retira do corpo a
-corpo com eles.
-
-ROCK AND ROLL!
-REQUISITOS: Experiente, Atirar d8+
-Personagens experientes em atirar apren-
-dem a compensar o recuo de armas
-automáticas. Se alguém com esta Vantagem
-não se movimentar em seu turno, ignora a
-penalidade por Recuo quando dispara com
-uma Cadência de Tiro de 2 ou mais (veja
-Recuo, pág. 126).
-
-RUGIR
-REQUISITOS: Experiente, Espírito d8+
-Pulmões fortes, habilidade mágica ou ta-
-manho grande permitem que o ser emita
-um rugido de fazer tremer os ossos! Como
-ação limitada, a personagem pode fazer
-um Desafio de Intimidar em um Modelo
-de Cone. Todos os alvos dentro dele são
-afetados e devem resistir separadamente.
-
-SAQUE RÁPIDO
-REQUISITOS: Novato, Agilidade d8+
-Você compra duas cartas ao gastar um Bene
-para sacar uma Carta de Ação adicional no
-início de uma rodada. Você pode escolher
-sua Carta de Ação final dentre qualquer
-uma das opções disponíveis, incluindo
-compras adicionais por Focado, Rápido etc.
-Você também adiciona +2 às rolagens de
-Atletismo feitas para interromper ações dos
-outros (incluindo quando está Aguardando
-e resistindo a interrupções).
-
-SELVAGERIA
-REQUISITOS: Novato, Lutar d6+
-Violência é um estilo de vida para algu-
-mas pessoas. Aqueles com esta Vantagem
-atingem seus inimigos com força suficiente
-para que muitas vezes não consigam res-
-ponder na mesma moeda.
-Uma personagem com esta Vantagem cau-
-sa +4 de dano ao realizar um Ataque Selva-
-gem em vez de +2.
-
-TIRO MORTAL
-REQUISITOS: Carta Selvagem, Novato,
-Atletismo ou Atirar d8+
-Quando sua Carta de Ação é um Curinga,
-dobre o seu total de dano em sua primeira
-rolagem bem-sucedida de Atletismo (arre-
-messar) ou Atirar nesta rodada.
-
-VARREDURA
-REQUISITOS: Novato, Força d8+,
-Lutar d8+
-Como uma ação limitada, essa vantagem
-permite realizar um único ataque com
-Lutar com uma arma de duas mãos e
-aplicá-lo a todos os alvos dentro do seu
-Alcance (rivais ou aliados). Resolva o dano
-separadamente para cada alvo atingido. Se
-não usar uma arma de duas mãos, se aplica
-um redutor de -2.
-
-VARREDURA APRIMORADA
-REQUISITOS: Veterano, Varredura
-Como acima, mas o redemoinho de morte
-pode evitar aliados.
-
-
-
-
-
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Combate Cego*]
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Combate Cego* #box(baseline: bottom, circle(radius: 3pt, fill: yellow))]
 *Requisitos:* Novato, Perceber d8
 
 A personagem ignora penalidades por Iluminação ou relacionadas com visão em Ataques, Desafios ou Ativações contra alvos até 6 metros de distância.
 
 
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Combate com Duas Armas* #sym.mercury #box(baseline: bottom, circle(radius: 3pt, fill: blue)) #box(baseline: bottom, circle(radius: 3pt, fill: red))]
+*Requisitos:* Novato, Agilidade d8
+
+Ao realizar duas Ações de Ataque com Atletismo, Atirar ou Lutar (com mãos diferentes), o segundo Ataque não inflige uma penalidade por Ação Múltipla. A penalidade por Mão Inábil ainda se aplica, a menos que tenha a Vantagem Ambidestro. Os Ataques podem ser qualquer combinação de Ataque Corpo-a-Corpo ou à Distância e na ordem que a personagem optar.
 
 
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Esmagador*]
-*Requisitos:* Experiente, Força d8, Atletismo d8
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Combate Próximo (1)* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
+*Requisitos:* Novato, Agilidade d8, Lutar d8
 
-Uma vez por turno, a personagem ao Esmagar causar For + d6 contra o alvo. Se isso deixar o alvo Abalado ou Ferido, então ele também fica Vulnerável.
-
-
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Fogo Concentrado*]
-*Requisitos:* Veterano, Atletismo ou Atirar d10
-
-Se a personagem acertar dois ou mais Ataques à Distância contra um alvo no mesmo turno, esse alvo fica Vulnerável até o fim do seu próximo turno. Isso ocorre mesmo se os Ataques à Distância não o deixarem Abalado ou Ferido.
+Se estiver com uma faca ou arma pequena semelhante Preparada, a personagem pode escolher um alvo adjacente como Ação Livre Limitada a cada turno. Seus Ataques e o Aparar contra o alvo recebem um bônus igual ao Alcance +1 do alvo. Nenhum bônus é concedido se o alvo estiver desarmado ou também armado com uma arma pequena.
 
 
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Escaramuça*]
-*Requisitos:* Experiente, Vantagem Mãos Firmes, Atletismo ou Atirar d8
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Combate Próximo (2)* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
+*Requisitos:* Veterano, Vantagem Combate Próximo (1)
 
-A personagem ignora quaisquer penalidades por Correr em seus Ataques. Uma vez por rodada, durante o seu turno, se a personagem usou Correr e se deslocou efetivamente ao menos a Movimentação extra da Corrida antes de fazer um Ataque à Distância, ela pode rerrolar a Perícia usada para o Ataque.
+O bônus de Combate Próximo aumenta para Alcance +2 do alvo.
 
 
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Disparo à Queima-Roupa*]
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Contra-Ataque (1)* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
+*Requisitos:* Experiente, Lutar d8
+
+Uma vez por rodada, se não estiver Abalado ou Atordoado, ganha 1 Ataque Livre contra um adversário que tenha falhado em atingir a personagem com um Ataque de Lutar. O Ataque Livre ocorre imediatamente antes dos outros acertos
+contra a personagem na mesma Carta de Ação, se houver.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Contra-Ataque (2)* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
+*Requisitos:* Veterano, Vantagem Contra-Ataque (1)
+
+Ganha até 3 Ataques Livres contra Ataques ou adversários que tenham falhado em atingi-la.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Contra-Ataque (3)* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
+*Requisitos:* Heróico, Vantagem Contra-Ataque (2)
+
+Ataques feitos por adversários dentro do Alcance da personagem que tenham falhado em atingir algum aliado também ensejam o Ataque Livre de Contra-Ataque.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Corredor* #sym.mercury #box(baseline: bottom, circle(radius: 3pt, fill: yellow))]
+*Requisitos:* Novato, Agilidade d8, Atletismo d6
+
+A personagem pode se mover com a sua Movimentação total em Terreno Acidental e recebe +2 em Atletismo quando escalar ou em Perseguições a pé. Adicionalmente, pode rerrolar gratuitamente o dado de Corrida uma vez por rodada.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Defensor* #box(baseline: bottom, circle(radius: 3pt, fill: yellow))]
+*Requisitos:* Experiente, Lutar d6
+
+A personagem pode compartilhar os bônus de Aparar e de Cobertura do seu escudo com um aliado adjacente como uma Ação Livre Limitada. Bônus de escudo não se acumulam, então use apenas o maior se uma personagem estiver protegida por mais de uma pessoa.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Detectar Fraqueza* #box(baseline: bottom, circle(radius: 3pt, fill: green)) #box(baseline: bottom, circle(radius: 3pt, fill: blue)) #box(baseline: bottom, circle(radius: 3pt, fill: yellow)) #box(baseline: bottom, circle(radius: 3pt, fill: red))]
+*Requisitos:* Novato, Astúcia d8, Ocultismo, Consertar ou Curar d8
+
+Como uma Ação Limitada ou uma Ação Livre Limitada durante as Ações de Defender ou Mirar, a personagem pode iniciar um Desafio de Conhecimento de Batalha com -2 ou com a Perícia Associada ao Tipo do alvo sem penalidade. Com Sucesso, o alvo é considerado Vulnerável para a personagem até o fim do encontro. Com Ampliação, Ataques do alvo contra a personagem recebem uma penalidade de -1. Essa Ação não cancela o bônus de Mirar. As Perícias Associadas são: Ocultismo (Elemental, Gelatinoso, Górgona, Morto-Vivo, Planta e Possuído), Curar (Humano e Animal) e Consertar (Robô).
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Disparo à Queima-Roupa* #box(baseline: bottom, circle(radius: 3pt, fill: red))]
 *Requisitos:* Veterano, Atletismo ou Atirar d8
 
 Se a personagem deixar o alvo de um Ataque à Distância a menos de 6 metros Abalado ou Ferido, então o alvo também fica Distraído até o fim do seu próximo turno.
 
 
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Protetor*]
-*Requisitos:* Novato, Espírito d6, Perceber d6
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Disparo Duplo* #box(baseline: bottom, circle(radius: 3pt, fill: red))]
+*Requisitos:* Experiente, Atirar d6
 
-Uma vez por rodada, quando um aliado dentro de metade da sua Movimentação (arredondada para cima) for alvo de uma ação ofensiva, a personagem pode se mover e empurrar o aliado até 2 metros para algum lado e se tornar o novo alvo. Isso pode ser declarado depois da rolagem da ação, mas antes de quaisquer rolagens decorrentes como Evasão, resistência ou dano.
-
-
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Golpe Punitivo*]
-*Requisitos:* Novato, Lutar d8
-
-A personagem ganha +2 de dano em Ataques Livres.
+A Vantagem Disparo Duplo só pode ser usada com armas que tenham Cadência de Tiro de 1 e que possam disparar dois tiros sem precisar recarregar manualmente. Adiciona +1 ao Ataque e ao dano com o custo de uma bala extra. Esse efeito é aplicado por Ação, então um atirador pode realizar um Disparo Duplo mais de uma vez se fizer uma Ação Múltipla. A Vantagem Disparo Duplo não pode ser combinada com Disparo Rápido. Se usada com uma arma capaz de realizar uma Rajada de Três Balas, adiciona +2 no Atirar e no dano em vez de +1 e gasta seis balas.
 
 
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Ampliar A Vantageem*]
-*Requisitos:* Novato, Atletismo d6, Perceber d6
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Disparo Rápido (1)* #box(baseline: bottom, circle(radius: 3pt, fill: red))]
+*Requisitos:* Experiente, Atirar d6
 
-A personagem ganha +1 nas rolagens de Ataque Corpo-a-Corpo e de dano contra alvos que estejam Distraídos ou Prostrados.
+A Vantagem Disparo Rápido só pode ser usada com armas que tenham Cadência de Tiro de 1+, que possma disparar dois tiros sem precisar recarregar manualmente e tenham munição o suficiente para a sua Cadência de Tiro aumentada em um. A personagem pode pode aumentar a Cadência de Tiro da sua arma em +1 para um dos seus Ataques com Atirar uma vez por turno.
 
 
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Escudo Humano*]
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Disparo Rápido (2)* #box(baseline: bottom, circle(radius: 3pt, fill: red))]
+*Requisitos:* Veterano, Disparo Rápido (1)
+
+A personagem pode aumentar a Cadência de Tiro da sua arma em +1 até duas vezes por turno (via Ação Múltipla).
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Duro de Matar (1)* #sym.mercury #box(baseline: bottom, circle(radius: 3pt, fill: yellow))]
+*Requisitos:* Novato, Espírito d8
+
+A personagem ignora suas penalidades por Ferimentos em rolagens de Vigor por Incapacitação ou para evitar permanecer Sangrando.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Duro de Matar (2)* #sym.mercury #box(baseline: bottom, circle(radius: 3pt, fill: yellow))]
+*Requisitos:* Veterano, Vantagem Duro de Matar (1)
+
+Uma vez por encontro, a personagem ganha uma rolagem de Absorção gratuita contra um Ataque que a deixaria Incapacitada. Além disso, se a personagem morrer, role um dado. Com um resultado ímpar, realmente morre. Com uma rolagem par, está Incapacitada até o fim da sessão.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Escudo Humano* #box(baseline: bottom, circle(radius: 3pt, fill: yellow))]
 *Requisitos:* Experiente, Atletismo d8, Lutar d8
 
 Uma vez por rodada, quando alvo de um Ataque e adjacente a algum outro adversário de aproximadamente mesmo Tamanho (#sym.plus.minus 2), a personagem pode rolar Atletismo contra o Lutar do adversário como uma Reação Livre. Com Sucesso, o adversário está Enredado na trajetória do Ataque, agindo como um Obstáculo que provê -6 (#sym.plus.minus 2) de Cobertura. Com Ampliação, o adversário também está Abalado. Se o Ataque errar devido ao modificador de Cobertura, o Obstáculo é acertado e serve como Armadura, podendo ser penetrado se o dano for maior que a sua Resistência. Com Falha, nada acontece e o Ataque é resolvido como de costume. Com Falha Crítica, o adversário adjacente ganha um Ataque Livre contra a personagem.
 
 
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Franco-Atirador*]
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Esmagador* #box(baseline: bottom, circle(radius: 3pt, fill: green))]
+*Requisitos:* Experiente, Força d8, Atletismo d8
+
+Uma vez por turno, a personagem ao Apertar causa For + d6 contra o alvo. Se isso deixar o alvo Abalado ou Ferido, então ele também fica Atordoado.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Especialista em Queda* #box(baseline: bottom, circle(radius: 3pt, fill: green))]
+*Requisitos:* Experiente, Força d8, Lutar d8
+
+A personagem ganha uma rerrolagem em Empurrar ou Derrubar. Com Ampliação, adicionalmente o alvo fica Distraído ou Vulnerável. Além disso, a personagem pode escolher acompanhar qualquer movimento forçado feito pelo alvo em decorrência do Empurrar.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Esquiva (1)* #box(baseline: bottom, circle(radius: 3pt, fill: yellow))]
+*Requisitos:* Novato, Agilidade d8
+
+A menos que seja vítima de um ataque surpresa ou não tenha como se prevenir, todos os Ataques à Distância contra a personagem recebem penalidade de -2. Entretanto, essa penalidade não se acumula com Cobertura.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Esquiva (2)* #box(baseline: bottom, circle(radius: 3pt, fill: yellow))]
+*Requisitos:* Experiente, Vantagem Esquiva (1)
+
+A personagem também recebe +2 em Evasão contra ataques com efeito em área.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Expertise Defensiva* #box(baseline: bottom, circle(radius: 3pt, fill: yellow))]
+*Requisitos:* Experiente, Agilidade d8, Atletismo d8
+
+A personagem ganha +2 no Aparar quando usa a Manobra Defender e pode usar a Ação Livre de Correr durante o turno. Alternativamente, pode escolher diminuir em -2 o Aparar da Manobra Defender, mas permite que faça Ações Múltiplas durante o turno.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Explorar Vulnerabilidade* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
+*Requisitos:* Veterano, Lutar d8
+
+A personagem ganha +2 em Lutar contra alvo Vulnerável.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Finta* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
+*Requisitos:* Novato, Lutar d8
+
+A personagem ao usar um Desafio com Lutar pode escolher que o alvo resista com Astúcia ao invés de Agilidade.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Flexibilidade Marcial* #box(baseline: bottom, circle(radius: 3pt, fill: green)) #box(baseline: bottom, circle(radius: 3pt, fill: blue)) #box(baseline: bottom, circle(radius: 3pt, fill: yellow)) #box(baseline: bottom, circle(radius: 3pt, fill: red))]
+*Requisitos:* Experiente, Lutar d8
+
+Uma vez por encontro, a personagem pode usar uma Ação Livre para ganhar uma Vantagem de Combate por 5 rodadas. É necessário atender aos requisitos da Vantagem de Combate para que a escolha seja válida.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Focado (1)* #box(baseline: bottom, circle(radius: 3pt, fill: yellow))]
+*Requisitos:* Novato, Astúcia d8
+
+A personagem pode comprar 1 Carta de Ação adicional em combate e escolher qual usar.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Focado (2)* #box(baseline: bottom, circle(radius: 3pt, fill: yellow))]
+*Requisitos:* Experiente, Vantagem Focado
+
+Aumenta para 2 Cartas de Ações adicionais e então escolhe qual deseja manter.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Fogo Concentrado* #box(baseline: bottom, circle(radius: 3pt, fill: red))]
+*Requisitos:* Veterano, Atletismo ou Atirar d10
+
+Se a personagem acertar dois ou mais Ataques à Distância contra um alvo no mesmo turno, esse alvo fica Vulnerável até o fim do seu próximo turno. Isso ocorre mesmo se os Ataques à Distância não o deixarem Abalado ou Ferido.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Franco-Atirador* #box(baseline: bottom, circle(radius: 3pt, fill: red))]
 *Requisitos:* Veterano, Vantagem Atirador, Atletismo ou Atirar d10
 
 A Ação Mirar é aprimorada e dá um bônus de +3 ou ignora até 6 pontos de penalidade de Distância, Cobertura, Ataque Localizado, Escala ou Velocidade no primeiro Ataque à Distância no seu próximo turno. Além disso, uma vez por rodada, em um Ataque à Distância com Mirar, a personagem ganha uma rerrolagem ao utilizar Ataque Localizado.
 
 
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Recarga Rápida*]
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Frenesi (1)* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
+*Requisitos:* Experiente, Lutar d8
+
+Como uma Ação Limitada, a personagem pode rolar um segundo dado de Lutar em uma ação de Ataque Corpo-a-Corpo neste turno. Trate este dado como um Ataque extra naquela ação, que pode ser feito contra qualquer alvo no alcance e é resolvido separadamente.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Frenesi (2)* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
+*Requisitos:* Veterano, Vantagem Frenesi (1)
+
+Aumenta para um terceiro dado de Lutar, ou seja, um terceiro Ataque.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Gerenciador de Munição* #box(baseline: bottom, circle(radius: 3pt, fill: red))]
+*Requisitos:* Novato
+
+A personagem reduz o número de balas disparadas em armas com Cadência de Tiro maior que 1 pela metade (arredondado para cima).
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Golpe Atordoador* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
+*Requisitos:* Experiente, Força d8
+
+Se a personagem atacar um alvo com uma arma corpo-a-corpo de concussão e causar pelo menos Abalado ou Ferido, então, depois de resolver o dano ou Absorção, ele deve rolar Vigor ou fica Atordoado.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Golpe Punitivo* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
+*Requisitos:* Novato, Lutar d8
+
+A personagem ganha +2 de dano em Ataques Livres.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled _Ground and Pound_* #box(baseline: bottom, circle(radius: 3pt, fill: green)) #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
+*Requisitos:* Novato, Lutar d8
+
+Uma vez por rodada, se não estiver Abalada ou Atordoada, a personagem ganha 1 Ataque Livre contra um adversário que caia Prostrado dentro do seu Alcance.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Guerreiro Treinado* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
+*Requisitos:* Novato, Lutar d8
+
+O bônus por Agrupar contra um alvo adjacente aumenta em +1 para você e seus aliados. O bônus máximo por Agrupar ainda é +4.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Instinto Assassino* #box(baseline: bottom, circle(radius: 3pt, fill: yellow))]
+*Requisitos:* Experiente
+
+A personagem ganha uma rerrolagem gratuita em qualquer Desafio que inicie.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Investida* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
+*Requisitos:* Novato, Agilidade d8, Lutar d6
+
+A personagem pode aumentar em +1 o Alcance da sua arma em um Ataque Corpo-a-Corpo nesse turno, porém fica Vulnerável até o fim do seu próximo turno.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Luta de Rua* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
+*Requisitos:* Novaton, Lutar d6
+
+A personagem adiciona metade do bônus de Agrupar (arredondado para cima) ao dano dos seus Ataques Corpo-a-Corpo.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Lutador Improvisador* #sym.mercury #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
+*Requisitos:* Experiente, Astúcia d6
+
+A personagem ignora a penalidade por Armas Improvisadas. Além disso, também ignora a penalidade quando querem causar Dano Não-Letal com armas cortantes.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Lutador Sujo (1)* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
+*Requisitos:* Novato
+
+A personagem ganha +2 em Desafio com Lutar que inicie.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Lutador Sujo (2)* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
+*Requisitos:* Experiente, Vantagem Lutador Sujo (1)
+
+Se a personagem obter uma Ampliação em um Desafio contra um alvo, recebe Finalização contra esse alvo até que ele não esteja mais Abalado.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Luta no Chão (1)* #box(baseline: bottom, circle(radius: 3pt, fill: green))]
+*Requisitos:* Novato, Atletismo d8
+
+Uma vez por rodada, a personagem ao obter Sucesso em Agarrar contra um alvo ganha uma Ação Livre de Apertar, Desarmar, Derrubar, Arremessar ou Puxar contra esse alvo. Esse feito pode ocorrer fora do turno da personagem, como resultado de um Ataque Livre de Agarrar.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Luta no Chão (2)* #box(baseline: bottom, circle(radius: 3pt, fill: green))]
+*Requisitos:* Experiente, Vantagem Luta no Chão (1), Força d8
+
+A personagem pode fazer uma rolagem de Atletismo como uma Ação Livre no começo do seu turno em que estiver Agarrado com um alvo para melhorar a sua posição. Além disso, a personagem não sofre penalidade se não tiver as duas mãos livres enquanto estiver Agarrado.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Mãos Firmes (1)* #box(baseline: bottom, circle(radius: 3pt, fill: red))]
+*Requisitos:* Novato, Agilidade d8
+
+A personagem ignora a penalidade por Plataforma Instável. Isso também ajuda durante a Corrida, reduzindo a penalidade habitual de -2 para -1.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Mãos Firmes (2)* #box(baseline: bottom, circle(radius: 3pt, fill: red))]
+*Requisitos:* Experiente, Vantagem Mãos Firmes, Atletismo ou Atirar d8
+
+A personagem ignora quaisquer penalidades por Correr em seus Ataques. Uma vez por rodada, durante o seu turno, se a personagem usou Correr e se deslocou efetivamente ao menos a Movimentação extra da Corrida antes de fazer um Ataque à Distância, ela pode rerrolar a Perícia usada para o Ataque.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Mão Viva* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
+*Requisitos:* Experiente, Atletismo d8
+
+Se a personagem tiver uma mão livre (sem arma ou escudo) no combate corpo-a-corpo, então pode fazer um Desafio de Atletismo contra todos os adversário adjacentes. Cada adversário resiste separadamente. A penalidade de Mão Inábil se aplica ao Desafio, a menos de Vantagem em contrário.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Matador de Gigantes* #box(baseline: bottom, circle(radius: 3pt, fill: blue)) #box(baseline: bottom, circle(radius: 3pt, fill: red))]
+*Requisitos:* Veterano
+
+A personagem adiciona +1d6 de dano em Ações ofensivas (que causem dano) contra criaturas cuja diferença de Tamanho seja igual ou maior que 3.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Mordedor (1)* #box(baseline: bottom, circle(radius: 3pt, fill: green)) #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
+*Requisitos:* Novato, Lutar d6, Habilidade Ancestral Mordida
+
+A personagem receber +1 em Lutar com a sua Mordida e aumenta em 1 o tipo de dado de dano dela.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Mordedor (2)* #box(baseline: bottom, circle(radius: 3pt, fill: green)) #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
+*Requisitos:* Experiente, Vantagem Mordedor (1), Lutar d8
+
+Aumenta o bônus para +2 em Lutar e aumenta mais 1 o tipo de dado de dano da Mordida.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Nervos de Aço (1)* #sym.mercury #box(baseline: bottom, circle(radius: 3pt, fill: yellow))]
+*Requisitos:* Novato, Vigor d8
+
+A personagem ignora até 1 ponto de penalidades por Ferimento ou Fadiga.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Nervos de Aço (2)* #sym.mercury #box(baseline: bottom, circle(radius: 3pt, fill: yellow))]
+*Requisitos:* Experiente, Vantagem Nervos de Aço (1)
+
+A personagem ignora até 2 pontos de penalidades por Ferimento ou Fadiga.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Observador Avançado* #box(baseline: bottom, circle(radius: 3pt, fill: yellow)) #box(baseline: bottom, circle(radius: 3pt, fill: red))]
+*Requisitos:* Novato, Atirar d6, Perceber d8
+
+Como uma Ação Limitada, a personagem pode dar Suporte com Perceber para um aliado cuja Ação nesta rodada foi Mirar. O bônus usual que daria de Suporte ao aliado é convertido em pontos adicionais de penalidade por Distância, Cobertura, Ataque Localizado, Escala ou Velocidade que são ignorados no primeiro Ataque à Distância. A personagem não pode se mover e nem usar um Ataque à Distância com Cadência de Tiro maior que 1 no mesmo turno.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Oportunista* #box(baseline: bottom, circle(radius: 3pt, fill: yellow))]
+*Requisitos:* Veterano
+
+A personagem ganha +4 (ao invés de +2) nas suas rolagens de Características ou dano quando sacar o Curinga.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Parede de Escudos* #sym.mercury #box(baseline: bottom, circle(radius: 3pt, fill: yellow))]
+*Requisitos:* Novato, Lutar d8 
+
+A personagens com ao menos um escudo médio adicionam +1 ao seu Aparar e -1 na Cobertura fornecida pelo escudo se estiver adjacente a um aliado que também tenha a Vantagem Parede de Escudos, ou +2 e -2, respectivamente, se tiverem dois aliados adjacentes com esta Vantagem (o bônus máximo).
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Protetor* #box(baseline: bottom, circle(radius: 3pt, fill: yellow))]
+*Requisitos:* Novato, Espírito d6, Perceber d6
+
+Uma vez por rodada, quando um aliado dentro de metade da sua Movimentação (arredondada para cima) for alvo de uma ação ofensiva, a personagem pode se mover e empurrar o aliado até 2 metros para algum lado e se tornar o novo alvo. Isso pode ser declarado depois da rolagem da ação, mas antes de quaisquer rolagens decorrentes como Evasão, resistência ou dano.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Queixo de Ferro (1)* #box(baseline: bottom, circle(radius: 3pt, fill: yellow))]
+*Requisitos:* Novato, Vigor d8
+
+A personagem recebe +2 em rolagens de Absorção. Além disso, se for alvo de uma Finalização, também ganha +2 na rolagem de Vigor para evitar o Golpe Nocauteador.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Queixo de Ferro (2)* #box(baseline: bottom, circle(radius: 3pt, fill: yellow))]
+*Requisitos:* Experiente, Vantagem Queixo de Ferro (1), Vigor d10
+
+A personagem ganha uma rerrolagem gratuita em testes de Absorção feitos para eliminar Ferimentos ou testes de Vigor para resistir o Golpe Nocauteador.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Queixo de Ferro (3)* #box(baseline: bottom, circle(radius: 3pt, fill: yellow))]
+*Requisitos:* Veterano, Vantagem Queixo de Ferro (2), Vigor d12
+
+A personagem não recebe Ferimento com um segundo resultado Abalado.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Recarga Rápida* #box(baseline: bottom, circle(radius: 3pt, fill: red))]
 *Requisitos:* Experiente, Atletismo d6, Atirar d8
 
-A personagem pode fazer uma Recarga Rápida como uma Ação Livre Limitada. Se a personagem não se mover durante o turno e só realizar Ações mentais ou sociais, a Recarga Rápida equivale a 2 Ações de Recarregar. Caso contrário, contabiliza como uma única Ação de Recarregar.
+A personagem pode fazer uma Recarga Rápida como uma Ação Livre Limitada. Se a personagem não se mover ou fizer um Ataque durante o turno, a Recarga Rápida equivale a 2 Ações de Recarregar. Caso contrário, contabiliza como uma única Ação de Recarregar.
 
 
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Detectar Fraqueza*]
-*Requisitos:* Novato, Astúcia d8, Conhecimento de Batalha, Ocultismo, Consertar ou Curar d8
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Reflexos Aprimorados* #box(baseline: bottom, circle(radius: 3pt, fill: yellow))]
+*Requisitos:* Veterano, Agilidade d8, Atletismo d8
 
-Como uma Ação Limitada ou uma Ação Livre Limitada durante as Ações de Defender ou Mirar, a personagem pode iniciar um Desafio de Conhecimento de Batalha com -2 ou com a Perícia Associada ao Tipo do alvo sem penalidade. Com Sucesso, o alvo é considerado Vulnerável para a personagem até o fim do encontro. Com Ampliação, Ataques do alvo contra a personagem recebem uma penalidade de -1. Essa Ação não cancela o bônus de Mirar. As Perícias Associadas são: Ocultismo (Elemental, Gelatinoso, Górgona, Morto-Vivo, Planta e Possuído), Curar (Humano e Animal) e Consertar (Robô).
+A personagem ignora a penalidade usual de -2 em Agilidade ao tentar a Evasão. Também recebe (com a penalidade usual de -2) uma tentativa regular de Evasão contra efeitos ou ataques que afetem área que normalmente não permitiriam isso, como pelos Poder Explosão ou Poder Rajada, ou mesmo Poder Confusão ou similares com o Modificador de Área.
 
 
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Retirada Ofensiva*]
-*Requisitos:* Heróico, Vantagem Retirada, Agilidade d10
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Reflexos de Combate* #box(baseline: bottom, circle(radius: 3pt, fill: yellow))]
+*Requisitos:* Experiente
+
+A personagem adiciona +2 na sua rolagem quando tentar se recuperar de Abalado ou Atordoado.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Retirada (1)* #box(baseline: bottom, circle(radius: 3pt, fill: yellow))]
+*Requisitos:* Novato, Agilidade d8
+
+A personagem escolhe um adversário durante uma Retirada de Combate Corpo-a-Corpo para não receber um Ataque Livre.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Retirada (2)* #box(baseline: bottom, circle(radius: 3pt, fill: yellow))]
+*Requisitos:* Experiente, Vantagem Retirada
+
+Aumenta para escolher até três adversários para não receber um Ataque Livre.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Retirada (3)* #box(baseline: bottom, circle(radius: 3pt, fill: blue)) #box(baseline: bottom, circle(radius: 3pt, fill: yellow)) #box(baseline: bottom, circle(radius: 3pt, fill: red))]
+*Requisitos:* Heróico, Vantagem Retirada (2), Agilidade d10
 
 Como uma Ação Livre Limitada, durante uma Retirada do Combate Corpo-a-Corpo, a personagem pode realizar um Ataque Livre à distância ou corpo-a-corpo ou um Empurrão contra um dos adversários adjacentes que foi alvo da Retirada. Ataque Livre à distância é feito depois de deixar a adjacência do alvo, ao menos 2 metros de distância dele.
 
 
-Sentinel
-Requirements:
- Seasoned,
- Athletics
- d6+,
-Fighting d10+
-On the front line, the sentinel keeps watch of his enemies’
-movement and prevents them from passing through.
-Whoever leaves the Sentinel’s Reach automatically
-becomes Distracted until the end of their next turn
-(unless the sentinel is Shaken or Stunned, and even
-if they use Extraction). This happens before free
-a�acks on them, if any.
-In addition, if the sentinel successfully hits an enemy
-as they Withdraw from Melee, the enemy can’t take
-any more movement this turn (he remains on the
-spot from which he would have escaped). On a raise,
-he also falls Prone (unless he is two Sizes larger).
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled _Rock and Roll!_* #box(baseline: bottom, circle(radius: 3pt, fill: red))]
+*Requisitos:* Experiente, Atirar d8
+
+Se a personagem não se movimentar no seu turno, ignora a penalidade por Recuo quando dispara com Cadência de Tiro de 2+.
 
 
-Shove
-Requirements: Novice, Strength d8+
-The hero takes his fights in a manly way.
-As a limited action, the fighter can Push or Trip (see
-page 39) two targets at once, if they are adjacent to
-each other. The hero rolls once, then each defender
-resists and is affected separately.
-When riding, the hero may have his mount perform
-the Shove instead for him (the rider takes the limited
-action, but the mount rolls for it, without any Wild
-Die if it is an Extra).
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Rugir* #box(baseline: bottom, circle(radius: 3pt, fill: yellow))]
+*Requisitos:* Experiente, Espírito d8
 
-SHOVE
-REQUIREMENTS: Seasoned, Strength d8+
-Opponents are ragdolls in your hands as you move them
-about the ba�lefield. You gain one free reroll when using
-the Push option. If you gain a raise over your opponent,
-they become Distracted or Vulnerable to the end of their
-next turn in addition to any forced movement. Finally,
-you may choose to move with your opponent if you wish
-when repositioning them.
-Note: The Push option can also be used to reposition a
-target through tosses, checks, or drags. Also Push says
-you can move your opponent up to 1” (or 2” with a raise),
-so you may choose 0” to just knock them Prone as a trip
-maneuver.
+Como uma Ação Limitada, a personagem pode fazer um Desafio de Intimidar em um Modelo Médio de Cone. Todos os alvos dentro dele são afetados e devem resistir separadamente.
 
 
-Heroic Shove
-Req: Heroic, Strength d10+, Shove
-The hero gets a free reroll any time he rolls his
-running die.
-Also, as a limited action, he may move and Push
-aside every opponent on his path. He rolls a single
-Push maneuver, opposed by each opponent in
-order. He must stop moving when he runs out
-of movement, or by the first enemy who resists
-the Push. The maneuver also ends if he becomes
-Shaken, Entangled, or is otherwise stopped.
-He can’t perform any other action until the Heroic
-Shove is complete, but may decide to stop when
-he wishes to. All usual modifiers to Push apply
-(Size Ma�ers, use of shield, etc.). The +2 run-up
-bonus applies to all opponents if he could move
-2” before the first one.
-When riding, the hero may have his mount perform
-the Heroic Shove instead for him (the rider takes
-the limited action, but the mount moves and rolls
-for it, without any Wild Die if it is an Extra)
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Saque Rápido* #box(baseline: bottom, circle(radius: 3pt, fill: red))]
+*Requisitos:* Novato, Agilidade d8
 
-Stomp
-Reqs: Novice, Fighting d8+
-Once per round (if not Shaken nor Stunned), the hero
-can perform a free a�ack against an enemy in her
-Reach immediately after they fall Prone.
-When the hero is mounted, he may choose to have
-his mount gain the free a�ack instead.
-
-Tempered Rage
-Reqs: Seasoned, Spirit d8+, Berserk
-In combat, the hero may choose to go Berserk
-immediately after she succeeds on a Wild A�ack with
-a raise.
-She also ignores 2 points of penalties to her Smart
-rolls to end the rage.
+A personagem compra uma Carta de Ação extra ao gastar um Bene para sacar uma Carta de Ação adicional no início de uma rodada e então escolher sua Carta de Ação final dentre qualquer uma das opções disponíveis, incluindo compras adicionais por Focado, Rápido etc. Você também adiciona +2 às rolagens de Atletismo feitas para interromper ações dos outros (incluindo quando está Aguardando e resistindo a interrupções).
 
 
-Wrestler
-Reqs: Novice, Strength d8+
-When the hero successfully Grapples an enemy, he
-may immediately perform one free Crush, Force
-Disarm, Force Takedown, Force Throw, or Drag
-action (see page 41) on that target.
-This can’t happen more than once per round, and
-can be outside of his own turn (e.g. after a free
-grappling a�ack)
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Selvageria* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
+*Requisitos:* Novato, Lutar d8
 
-WRESTLER
-REQUIREMENTS: Seasoned, Strength d8+, Athletics d8+
-The contender can use locks on their opponent and
-leverage to punish them while grappling. They may make
-an Athletics check as a free action when they begin their
-turn in a grapple (so to improve a grapple they control or
-to break out) or to Crush their foe.
-Your hero suffers no penalty if they do not have both
-hands free while grappling and may choose not to be
-Vulnerable when your foe is Bound.
-Note: Remember the Acrobat Edge allows for free
-rerolls with Athletics checks to Grapple.
+A personagem causa +4 de dano ao realizar um Ataque Selvagem em vez de +2.
 
 
-Free Hand Fighter
-Reqs: Seasoned, Athletics d8+
-Throw sand into the eyes of multiple enemies, push
-one into another, wave a torch at his opponents’
-face…The hero makes the best use of his unarmed
-hand.
-If he has a free hand (no weapon or shield), as a
-limited action, the fighter can perform an Athletics
-Test (the Off-hand penalty may apply) against all
-enemies adjacent to him. Each defender resists and
-is affected by the Test separately.
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Sentinela* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
+*Requisitos:* Experiente, Atletismo d8, Lutar d8
 
-DEFENSIVE EXPERTISE
-REQUIREMENTS: Seasoned, Agility d8+, Athletics d8+
-Your character has trained to maneuver while being on
-guard against enemy blows. The hero’s Parry bonus is
-increased by +2 (to a total of +6) when using the Defend
-option and they may also Run.
-Alternately, you may decrease the Defend Parry bonus
-to +2 as an action (instead of your entire turn), which
-allows your hero to use the Multi-Action rule (at a –2 for
-one other action, or –4 for two additional actions) on their
-turn. The reduced Parry bonus still lasts until the
-beginning of your next turn.
+Se a personagem está usando uma arma corpo-a-corpo com Alcance 1+, então todos os adversários dentro do Alcance são considerados adjacentes para a personagem, mesmo que ela não esteja adjacente para eles. Enquanto um adversário for considerado adjacente para a personagem e não estiver adjacente a ela, ele fica automaticamente Distraído até o fim do seu próximo turno. O efeito cessa se a personagem ficar Abalada ou Atordoada. Além disso, se a personagem obter Sucesso em um Ataque Livre contra um adversário, ele não pode mais se mover nesse turno, ficando no local onde deu ensejo ao Ataque Livre. Com uma Ampliação, o adversário também está Prostrado, como se tivesse sido alvo de Empurrar.
 
 
-DISARM TACTICS
-REQUIREMENTS: Seasoned, Agility d8+, Fighting d6+
-You love to deny your enemies their weapons in a fight.
-The character ignores 2 points of Called Shot or Scale
-penalties when a�empting to Disarm. Additionally, if
-your opponent drops their weapon, your hero (if they
-have a free hand) may opt to have the weapon in their
-hand now. Otherwise, the item is displaced 1” from their
-foe in a direction of the hero’s choice.
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Tática de Desarme* #box(baseline: bottom, circle(radius: 3pt, fill: yellow))]
+*Requisitos:* Experiente, Agilidade d8, Lutar d6
 
-FLOOR FIGHTER
-REQUIREMENTS: Novice, Agility d8+, Fighting d6+
-Your hero is at home on the ground as they are standing.
-The fighter ignores the penalty to both their Parry and
-Fighting rolls while Prone.
-Additionally, it does not cost any additional Pace
-(normally two) for the character to stand from Prone.
+A personagem ignora 2 pontos de penalidade em Ataque Localizado ou Escala quando tentando um Desarme. Adicionalmente, se bem-sucedida em desarmar o alvo, a personagem pode optar por tomar a arma com a sua mão livre (se disponível) ou projetá-la até 2 metros alvo na direção de sua escolha.
 
 
-HUSTLE
-REQUIREMENTS: Novice, Agility d8+, Athletics d6+
-You move like lightning! Your character may roll an
-additional die for running rolls, the character chooses the
-result they wish to use.
-Also, your hero reduces the penalty due to Running by one.
-Note: Hustle combined with Steady Hands removes the
-Running penalty completely.
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Tiro Preciso* #box(baseline: bottom, circle(radius: 3pt, fill: red))]
+*Requisitos:* Experiente, Atletismo ou Atirar d8
+
+A personagem ao usar um Desafio com Atletismo (Arremessar) ou Atirar pode escolher que o alvo resista com Astúcia ao invés de Agilidade.
 
 
-IMPROVED MARKSMAN
-REQUIREMENTS: Veteran, Marksman, Athletics d10+ or
-Shooting d10+
-The weapon is one with your hero and they may perform
-feats with it that will amaze onlookers. Your character
-reduces the risk of hi�ing an Innocent Bystander by one,
-so most ROF 1 weapons do not threaten Innocent
-Bystanders. Weapons with ROF 2+ and shotguns only
-threaten Innocent Bystanders on a roll of 1 on their skill
-die or dice.
-You may use weapons larger than a pistol when using
-Ranged Weapons in Melee, and do not become Vulnerable
-when targeting non-adjacent foes. An adjacent defender’s
-TN is still their Parry.
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Varredura (1)* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
+*Requisitos:* Novato, Força d8, Lutar d8
+
+Como uma Ação Limitada, a personagem pode realizar um único Ataque com Lutar com uma arma de duas mãos e aplicá-lo a todos os alvos dentro do seu Alcance (rivais ou aliados). Resolva o dano separadamente para cada alvo atingido. Se não usar uma arma de duas mãos, se aplica uma penalidade de -2.
 
 
-IRON BODY
-REQUIREMENTS: Seasoned, Vigor d10+, Iron Jaw
-Glancing blows merely slide off your hero. The character
-gains Hardy, so that a second Shaken result in combat
-does not cause a Wound.
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Varredura (2)* #box(baseline: bottom, circle(radius: 3pt, fill: blue))]
+*Requisitos:* Veterano, Varredura
 
-
-LUNGING ASSAULT
-REQUIREMENTS: Novice, Agility d8+, Fighting d8+
-You strike like a snake. The character may increase the
-Reach of a single Fighting a�ack by one this round, but
-you become Vulnerable (Distracted instead if used with
-Wild A�ack) until the end of your next turn.
-
-
-POWER ATTACK
-REQUIREMENTS: Seasoned, Strength d8+, Fighting d8+
-You know how to hit and when you do, you hit hard. The
-hero’s Strength is counted as one die-type higher when
-making Fighting damage rolls. This bonus applies to
-minimum Strength for weapons as well.
-
-SUNDER TRAINING
-REQUIREMENTS: Seasoned, Strength d8+,
-Fighting d6+, Notice d6+
-Your hero has drilled and learned to defeat armor and
-destroy objects. All your Fighting a�acks increase their
-AP by 2. They also get the bonus damage from raises (but
-still none of these dice can Ace) when Breaking Things.
-
-
-Bite Fighter
-Requirements: Novice, Fighting d6+,
-Bite attack
-This character has trained to make the
-most of their bite attack. They receive a
-+1 modifier on all bite attacks. Their bite
-damage die increases by one step.
-
-
-Improved Bite Fighter
-Requirements: Seasoned, Bite Fighter
-The character’s modifier on all bite attacks
-increases to +2. Their bite damage increases
-by another die step.
-
-
-Elemental Rage
-Requirements: Novice, Berserk
-When choosing this Edge, select an
-element or energy type. When the character’s
-Berserk Edge is triggered, their attacks
-become sheathed in that element or energy
-type. This grants a +1 modifier to all damage
-rolls while the effect is active. Environmental
-Weakness and Environmental Resistance
-features also affect the character’s attacks
-and damage as appropriate. While Berserk,
-the character also gains the benefit of
-Environmental Resistance to the element
-they’ve chosen.
-This Edge may be taken more than once,
-selecting a new element or energy type
-each time.
-
-
-Ferocity
-Requirements: Seasoned, Fighting d8+
-Your character is a skilled fighter, but
-especially dangerous when they have no
-allies nearby. If you are in melee with at
-least one opponent and no allies are within
-6” (12 yards) of your character, you gain a
-+2 to any Free Attacks you make when an
-opponent withdraws from melee.
-
-
-Merciful Strike
-Requirements: Novice, Fighting d6+
-This hero has learned to knock out
-opponents with whatever is at hand,
-blunting the deadliest aspects of their
-weapons. If the character declares a merciful
-strike when attacking with a weapon, natural
-weapon, or unarmed strike, they gain +2
-to all damage dealt on that attack, but all
-damage they deal is nonlethal, regardless
-of what type of weapon they use.
-
-
-SPOTTER
-REQUIREMENTS: Novice, Notice d8+, Shooting d6+
-If you support another and they are using Aim, they may ignore 1 point of penalties
-from range, cover, called shot, scale or speed. They cannot move nor use an RoF
-greater than 1.
-
-
-AUGMENTED WARRIOR
-Requirements: Novice, Martial Artist, Agility d8+,
-Cyber-limb
-The character has learned how to use his cyber-limb
-for both offensive and defensive purposes. Augmented
-warriors increase their Parry by 1 and roll Str+d4 when
-hitting with their cyber-limbs. If Augmented Warriors
-increase their unarmed damage from Martial Artist to
-Str+d6 rather than Str+d4. This may be further increased
-with the Brawler or similar edges.
-
-ENLIGHTENED GUN FU!
-Requirements: Seasoned, Gun Fu!, Fighting d10+,
-Shooting d10+
-Integrated training has honed this warrior’s reflexes to
-the point that pistols are an extension of her body. She
-may fire pistols when using Combat Edges such as First
-Strike, Frenzy, and Sweep.
-
-GUN FU!
-Requirements: Novice, Martial Artist, Fighting d6+,
-Shooting d6+
-Heavily trained in close quarters gun-play, you
-know gun fu. When using pistols against a target’s
-Parry, she has +2 to Shooting and +2 to pistol
-damage. This benefit only applies to such close range
-combat, not to attacks from further than adjacent.
-
-GUN FU MASTER!
-Requirements: Veteran, Enlightened Gun Fu!,
-Marksman
-This master of flowing pistol combat has evolved her
-techniques to compensate for motion. She may use the
-Marksman Edge while moving up to half Pace and
-may apply it to the first and second attacks she makes
-in a turn.
-
-PACK FIGHTING
-Requirements: Novice, Fighting d8+
-You have a natural talent for turning overwhelming
-force into overwhelming damage. You add half
-your gang-up bonus (round down) to damage for
-melee attacks.
-
-
+O Ataque pode pode evitar aliados.
 
 
 === Vantagens de Poder<def:vantagem_poder>
@@ -2756,21 +2567,7 @@ na mesma rodada. Esta Vantagem é essencial
 para pilotos de caças de tripulação única que
 precisem manobrar e atacar no mesmo turno.
 
-REFLEXOS APRIMORADOS
-REQUISITOS: Veterano, Agilidade d8+, Atle-
-tismo d8+
-Esta personagem tem uma habilidade incrí-
-vel de evitar ataques e efeitos de área, seja
-por meio de reflexos rápidos ou talvez até
-mesmo percepção extrassensorial.
-Ela ignora a penalidade usual de -2 em
-Agilidade ao tentar Evadir. Também recebe
-(com a penalidade usual de -2) uma tentati-
-va regular de Evasão contra efeitos ou ata-
-ques que afetem área que normalmente não
-permitiriam isso, como explosão ou rajada, ou
-mesmo confusão ou poderes similares conju-
-rados com o modificador Área.
+
 
 SENHOR CONSERTA TUDO
 REQUISITOS: Novato, Consertar d8+
@@ -2800,13 +2597,6 @@ Também ganham uma rerrolagem gratuita
 em rolagens de Vigor feitas para se evitar
 perigos ambientais (veja Perigos, pág. 142).
 
-TIRO PRECISO
-REQUISITOS: Experiente, Atletismo d8+ ou
-Atirar d8+
-Sempre que realizar um Desafio com a pe-
-rícia Atletismo (arremessar) ou Atirar, você
-pode escolher que um adversário resista
-com Astúcia em vez de Agilidade.
 
 CURANDEIRO
 REQUISITOS: Novato, Espírito d8+
