@@ -1,5 +1,7 @@
-#import "@preview/bookly:5.3.0": *
+#import "@preview/bookly:5.3.1": *
 #import "@preview/oxifmt:1.0.0": strfmt
+
+#let unary(.., last) = last
 
 #let narrativa = block.with(fill: purple.lighten(80%), radius: 10pt, inset: 5pt)
 

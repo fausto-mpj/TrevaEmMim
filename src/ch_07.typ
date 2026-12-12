@@ -1,4 +1,4 @@
-#import "@preview/bookly:5.3.0": *
+#import "@preview/bookly:5.3.1": *
 #import "@preview/deckz:0.3.1"
 #import "@preview/tblr:0.5.0"
 #import "variables.typ": *

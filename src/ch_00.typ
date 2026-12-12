@@ -1,4 +1,4 @@
-#import "@preview/bookly:5.3.0": *
+#import "@preview/bookly:5.3.1": *
 #import "variables.typ": *
 
 = Introdução
@@ -211,4 +211,261 @@ Hecate. Sua forma preferida de interação é a oferenda.
 - Os equipamentos e itens são majoritariamente feitos por impressão 3D. Alguns poucos itens mais complexos não podem ser feitos localmente por usarem algum material que as impressoras comuns não conseguem lidar. Armas de fogo e munições são plenamente disponíveis para serem impressas, mas as modernas das Corporações são significativamente mais poderosas. Em termos de mecânica de jogo, as armas de fogo impressas possuem dano 1 dado abaixo e toda armadura recebe bônus de +4 de _Toughness_. Munições especiais não podem ser produzidas localmente.
 
 - Comunicação entre Skiai e humanos (ou entre humanos e não-humanos) pelos Imaterial é feito por sensações, memórias e sonhos. É imagético ou puramente associativo, e não parte do monólogo interior. No entanto, como parte da comunicação, a pessoa pode escutar vozes, mas que não são das Skia, e sim de pessoas que conhece, de personagens de sua mente. Uma Skiai não conhece o mundo Material, não conhece os objetos, então a comunicação é sempre por meio de sensações que remetem - para aquela pessoa - o objeto. Metonímia e metáfora. As Skia têm aparência de acordo com o contexto cultural e linguístico de cada pessoa, então como cada pessoa enxerga ou sente as Skia depende do seu pano de fundo sócio-cultural.
+
+= Regras
+
+== Estados
+
+Todas as condições aqui.
+
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Abalado*]<def:abalado>
+
+
+
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Atordoado*]<def:atordoado>
+
+
+
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Desajustado*]<def:desajustado>
+
+Condição associada à Adaptação a diferentes gravidades, atmosferas e condições de pressão.
+
+
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Desarmado*]<def:desarmado>
+
+
+
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Distraído*]<def:distraido>
+
+
+
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Enredado*]<def:enredado>
+
+
+
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Fatigado*]<def:fatigado>
+
+
+
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Ferido*]<def:ferido>
+
+
+
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Incapacitado*]<def:incapacitado>
+
+
+
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Preso*]<def:preso>
+
+
+
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Prostrado*]<def:prostrado>
+
+
+
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Provocado*]<def:provocado>
+
+
+
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Queimando*]<def:queimando>
+
+
+
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Vulnerável*]<def:vulneravel>
+
+
+
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Sangrando*]<def:sangrando>
+
+
+
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Sobrecarregado*]<def:sobrecarregado>
+
+
+
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Surpreso*]<def:surpreso>
+
+
+
+== Manobras
+
+Todos os modificadores de Ação ou Ações aqui.
+
+
+
+== Ataques de Área<def:ataque_area>
+
+#heading(level: 3, outlined: false, numbering: none)[*#sym.hexa.filled Modelo de Arco*]<def:ataque_area_arco>
+
+Quadrante esférico com 4 (Pequeno), 6 (Médio) ou 8 (Grande) metros de raio, com os planos de corte formando ângulo reto. Não sofre Desvio.
+
+
+#heading(level: 3, outlined: false, numbering: none)[*#sym.hexa.filled Modelo de Cone*]<def:ataque_area_cone>
+
+Cone reto com 18 metros de altura e 3 (Médio) ou 5 (Grande) metros de raio na base. Qualquer Poder ou Habilidade que use um Modelo de Cone pode ser substituído por um Modelo de Raio. Não sofre Desvio.
+
+
+#heading(level: 3, outlined: false, numbering: none)[*#sym.hexa.filled Modelo de Explosão*]<def:ataque_area_explosao>
+
+Esfera com 2 (Pequeno), 4 (Médio), 6 (Grande) ou 12 (Gigante) metros de raio.
+
+
+#heading(level: 3, outlined: false, numbering: none)[*#sym.hexa.filled Modelo de Raio*]<def:ataque_area_raio>
+
+Paralelepípedo retangular com as faces proximal e distal quadradas de lado com 2 metros, e as faces laterais retangulares com 2 metros de altura e 24 (Médio) ou 48 (Grandes) metros de comprimento. Qualquer Poder ou Habilidade que use um Modelo de Raio pode ser substituído por um Modelo de Cone. Não sofre Desvio.
+
+
+== Regras Adicionais
+
+#heading(level: 3, outlined: false, numbering: none)[*#sym.hexa.filled Retirada de Combate Corpo-a-Corpo*]
+
+A Retirada de Combate Corpo-a-Corpo é uma ação intencional, ainda que possa ser compulsória (p.e. por efeito de Medo). Se um personagem é empurrado ou movido à força, então não enseja Ataque Livre.
+
+
+#heading(level: 3, outlined: false, numbering: none)[*#sym.hexa.filled Ataque Livre*]
+
+No máximo 3 Ataques Livres por turno. Um Ataque Livre não pode ser modificado por Manobras, exceto mediante Vantagem em contrário, mas é modificados por bônus ou penalidades situacionais (p.e. Agrupar, Vulnerável, Curinga etc.).
+
+
+#heading(level: 3, outlined: false, numbering: none)[*#sym.hexa.filled Manobra: Agarrar*]
+
+As per Savage Worlds, Crush
+is an action, so you could repeat it up to three times
+a turn. But since Crush has no roll to hit (it
+automatically deals damage, it is unaffected by
+Multi-Action penalties), it should instead be a limited
+action.
+Here are a few maneuvers a character can take once
+they have an opponent Grappled.
+
+A character needs both hands to maintain their grip
+on an opponent. However, if the Grappler chooses
+to a�ack with one of his hands (or draw a short
+weapon and strike with it), he would suffer a –4
+penalty to maintain his Grapple (that is to resist
+a�empts from his opponent to break free) as when
+using a Two-Handed weapon with a single hand.
+
+Biting an opponent is an a�ack, even if your target
+is Grappled. However, since a Bite does not require
+hands to perform, it is a more efficient a�ack since it
+doesn’t hinder maintaining the Grapple.
+
+DRAG
+On his turn, as an action, a fighter can a�empt to drag
+the target he has Grappled. Dragging is an opposed
+Strength roll. On a success, he moves 2” with the
+Entangled target, or half his Pace if the target is Bound
+instead. This is doubled on a raise.
+Size Ma�ers: A wrestler can’t drag a target more
+than two Sizes larger than himself. But if the target
+is at least two Sizes smaller, a simple success is
+enough to drag at full Pace.
+
+FORCE DISARM
+A fighter who has an opponent Grappled may attempt
+to disarm them.
+On his turn, as an action, the grappler rolls Strength
+or Athletics with a –2 penalty, opposed to the target’s
+Strength (or Athletics, their choice). Don’t forget to
+include bonuses and penalties from any Distracted
+and Vulnerable states.
+On a success, one weapon is removed from the target’s
+hand(s) and lands at their feet. However, they can’t
+pick it back up while they remain Entangled or Bound.
+On a raise, the attacker may choose to pick the weapon
+up for themselves or push it away up to 3” in the
+direction of their choice.
+FORCE TAKEDOWN
+On his turn, as an action, a wrestler can use a Trip
+maneuver to force his Grappled enemy to the ground.
+FORCE THROW
+On his turn, as an action, a wrestler can throw a target
+he has Grappled away from him. Resolve this as a
+Push maneuver (see Savage Worlds).
+When using a Trick weapon, the fighter can only pull
+the target towards him.
+
+
+#heading(level: 3, outlined: false, numbering: none)[*#sym.hexa.filled Manobra: Derrubar*]
+
+This is an opposed Strength roll as an Action. On a
+success, the target falls Prone. On a raise, she is also
+Shaken (which can cause a Wound if already Shaken).
+The Gang Up bonus applies to Trip. Other maneuvers
+don’t unless the GM rules otherwise in a specific
+situation.
+Weapons: The a�acker must have at least one hand
+free or use a weapon with the Reach, Hooks, or
+Trick properties to Trip an enemy. Otherwise, he
+suffers a –2 penalty. Unlike Push, shields are not
+particularly helpful for Tripping.
+Four Legs: A defender standing on more than two
+legs gets +2 to resist a Trip.
+Size Ma�ers: Tripping smaller creatures suffers from
+Scale penalties. A Huge (+4) Dragon subtracts 6 from
+its roll to Trip a Small (–2) bobcat. You generally
+can’t Trip creatures two sizes larger than you, unless
+exceptional circumstances (GM’s call).
+Skill: The a�acker, as well as the defender, may
+choose to roll Athletics instead of Strength.
+Tackle: The a�acker may choose to gain +2 to Trip
+his opponent, but this leaves him Vulnerable or
+Prone (his choice).
+
+
+#heading(level: 3, outlined: false, numbering: none)[*#sym.hexa.filled Manobra: Desarmar*]
+
+Savage Worlds offers two ways to disarm an
+opponent. One is to damage the arm holding the
+weapon in hope the opponent loses hold of it. The
+other one is to damage the weapon directly, maybe
+break it, maybe not, and hoping the hit is strong
+enough that the opponent lets go of his weapon.
+
+The hero and his opponent make an opposed Fighting
+roll. As usual, the hero must at least get a basic success
+(TN 4), or the a�empt simply fails and the opponent
+doesn’t even have to roll to resist.
+Rules
+On a success, the a�acker disarms one weapon and
+sends it flying up to 1” away. Instead, he may choose
+to get it directly in his hand, if he has one free. On a
+raise, the opponent is also Distracted.
+However, if the defender beats the a�acker with a
+raise, the a�acker is disarmed instead!
+Reach: A hero can only disarm an opponent who is
+in Reach of his own weapon. As with a�acks, if the
+weapon has no Reach, the opponent must be
+adjacent. The opponent’s weapon does not ma�er.
+Weapon Size: Soft Disarm suffers Called Shot
+penalties based on the Size of the weapon to disarm.
+■ Dagger, pistols, and similar weapons are
+considered Tiny (–4 Called Shot penalty).
+■ Short swords, light maces, and similar weapons
+are considered Small (–2 Called Shot penalty).
+■ Long sword, ba�le axes, and similar or longer
+weapons are the easiest to disarm and incurs no
+Called Shot penalty.
+However, when a�empting to Soft Disarm a
+two-handed weapon (including a Hand-and-a-Half
+weapon held with both hands), the defender gets
+a +4 bonus to resist the a�empt.
+Recovery: Picking a weapon off the floor counts as
+Readying an item from a difficult location, and so
+is an action (see Readying Weapons in
+Savage Worlds).
+
+Not an A�ack: Soft Disarm is not an a�ack. It is
+unaffected by Wild A�ack or Gang Up, Parry has
+no say in its resolving, and it never deals any
+damage. Also, it doesn’t benefit from Edges like
+Two-Fisted, Frenzy, or Sweep!
+
+
+
+
+#heading(level: 3, outlined: false, numbering: none)[*#sym.hexa.filled Reação Livre*]
+
+No máximo 1 Reação Livre por Ação que a enseje.
 

@@ -1,8 +1,9 @@
-#import "@preview/bookly:5.3.0": *
+#import "@preview/bookly:5.3.1": *
 #import "@preview/deckz:0.3.1"
 #import "variables.typ": *
 
 //https://raw.githubusercontent.com/typst/packages/main/packages/preview/deckz/0.3.1/docs/manual-deckz.pdf
+
 
 = Mecânica do Material
 
@@ -453,159 +454,7 @@ Além disso, caso a personagem aloque mais do que $max{"Espírito", "Vigor"}$ Po
 )<table:efeito_colateral>
 
 
-== Regras Adicionais
 
-#heading(level: 3, outlined: false, numbering: none)[*#sym.hexa.filled Retirada de Combate Corpo-a-Corpo*]
-
-A Retirada de Combate Corpo-a-Corpo é uma ação intencional, ainda que possa ser compulsória (p.e. por efeito de Medo). Se um personagem é empurrado ou movido à força, então não enseja Ataque Livre.
-
-
-#heading(level: 3, outlined: false, numbering: none)[*#sym.hexa.filled Ataque Livre*]
-
-No máximo 3 Ataques Livres por turno. Um Ataque Livre não pode ser modificado por Manobras, exceto mediante Vantagem em contrário, mas é modificados por bônus ou penalidades situacionais (p.e. Agrupar, Vulnerável, Curinga etc.).
-
-
-#heading(level: 3, outlined: false, numbering: none)[*#sym.hexa.filled Manobra: Agarrar*]
-
-As per Savage Worlds, Crush
-is an action, so you could repeat it up to three times
-a turn. But since Crush has no roll to hit (it
-automatically deals damage, it is unaffected by
-Multi-Action penalties), it should instead be a limited
-action.
-Here are a few maneuvers a character can take once
-they have an opponent Grappled.
-
-A character needs both hands to maintain their grip
-on an opponent. However, if the Grappler chooses
-to a�ack with one of his hands (or draw a short
-weapon and strike with it), he would suffer a –4
-penalty to maintain his Grapple (that is to resist
-a�empts from his opponent to break free) as when
-using a Two-Handed weapon with a single hand.
-
-Biting an opponent is an a�ack, even if your target
-is Grappled. However, since a Bite does not require
-hands to perform, it is a more efficient a�ack since it
-doesn’t hinder maintaining the Grapple.
-
-DRAG
-On his turn, as an action, a fighter can a�empt to drag
-the target he has Grappled. Dragging is an opposed
-Strength roll. On a success, he moves 2” with the
-Entangled target, or half his Pace if the target is Bound
-instead. This is doubled on a raise.
-Size Ma�ers: A wrestler can’t drag a target more
-than two Sizes larger than himself. But if the target
-is at least two Sizes smaller, a simple success is
-enough to drag at full Pace.
-
-FORCE DISARM
-A fighter who has an opponent Grappled may attempt
-to disarm them.
-On his turn, as an action, the grappler rolls Strength
-or Athletics with a –2 penalty, opposed to the target’s
-Strength (or Athletics, their choice). Don’t forget to
-include bonuses and penalties from any Distracted
-and Vulnerable states.
-On a success, one weapon is removed from the target’s
-hand(s) and lands at their feet. However, they can’t
-pick it back up while they remain Entangled or Bound.
-On a raise, the attacker may choose to pick the weapon
-up for themselves or push it away up to 3” in the
-direction of their choice.
-FORCE TAKEDOWN
-On his turn, as an action, a wrestler can use a Trip
-maneuver to force his Grappled enemy to the ground.
-FORCE THROW
-On his turn, as an action, a wrestler can throw a target
-he has Grappled away from him. Resolve this as a
-Push maneuver (see Savage Worlds).
-When using a Trick weapon, the fighter can only pull
-the target towards him.
-
-
-#heading(level: 3, outlined: false, numbering: none)[*#sym.hexa.filled Manobra: Derrubar*]
-
-This is an opposed Strength roll as an Action. On a
-success, the target falls Prone. On a raise, she is also
-Shaken (which can cause a Wound if already Shaken).
-The Gang Up bonus applies to Trip. Other maneuvers
-don’t unless the GM rules otherwise in a specific
-situation.
-Weapons: The a�acker must have at least one hand
-free or use a weapon with the Reach, Hooks, or
-Trick properties to Trip an enemy. Otherwise, he
-suffers a –2 penalty. Unlike Push, shields are not
-particularly helpful for Tripping.
-Four Legs: A defender standing on more than two
-legs gets +2 to resist a Trip.
-Size Ma�ers: Tripping smaller creatures suffers from
-Scale penalties. A Huge (+4) Dragon subtracts 6 from
-its roll to Trip a Small (–2) bobcat. You generally
-can’t Trip creatures two sizes larger than you, unless
-exceptional circumstances (GM’s call).
-Skill: The a�acker, as well as the defender, may
-choose to roll Athletics instead of Strength.
-Tackle: The a�acker may choose to gain +2 to Trip
-his opponent, but this leaves him Vulnerable or
-Prone (his choice).
-
-
-#heading(level: 3, outlined: false, numbering: none)[*#sym.hexa.filled Manobra: Desarmar*]
-
-Savage Worlds offers two ways to disarm an
-opponent. One is to damage the arm holding the
-weapon in hope the opponent loses hold of it. The
-other one is to damage the weapon directly, maybe
-break it, maybe not, and hoping the hit is strong
-enough that the opponent lets go of his weapon.
-
-The hero and his opponent make an opposed Fighting
-roll. As usual, the hero must at least get a basic success
-(TN 4), or the a�empt simply fails and the opponent
-doesn’t even have to roll to resist.
-Rules
-On a success, the a�acker disarms one weapon and
-sends it flying up to 1” away. Instead, he may choose
-to get it directly in his hand, if he has one free. On a
-raise, the opponent is also Distracted.
-However, if the defender beats the a�acker with a
-raise, the a�acker is disarmed instead!
-Reach: A hero can only disarm an opponent who is
-in Reach of his own weapon. As with a�acks, if the
-weapon has no Reach, the opponent must be
-adjacent. The opponent’s weapon does not ma�er.
-Weapon Size: Soft Disarm suffers Called Shot
-penalties based on the Size of the weapon to disarm.
-■ Dagger, pistols, and similar weapons are
-considered Tiny (–4 Called Shot penalty).
-■ Short swords, light maces, and similar weapons
-are considered Small (–2 Called Shot penalty).
-■ Long sword, ba�le axes, and similar or longer
-weapons are the easiest to disarm and incurs no
-Called Shot penalty.
-However, when a�empting to Soft Disarm a
-two-handed weapon (including a Hand-and-a-Half
-weapon held with both hands), the defender gets
-a +4 bonus to resist the a�empt.
-Recovery: Picking a weapon off the floor counts as
-Readying an item from a difficult location, and so
-is an action (see Readying Weapons in
-Savage Worlds).
-
-Not an A�ack: Soft Disarm is not an a�ack. It is
-unaffected by Wild A�ack or Gang Up, Parry has
-no say in its resolving, and it never deals any
-damage. Also, it doesn’t benefit from Edges like
-Two-Fisted, Frenzy, or Sweep!
-
-
-
-
-#heading(level: 3, outlined: false, numbering: none)[*#sym.hexa.filled Reação Livre*]
-
-No máximo 1 Reação Livre por Ação que a enseje.
 
 
 == Complicações<def:complicacao>
@@ -642,6 +491,12 @@ A personagem ignora a penalidade de Mão Inábil e podem acumular os bônus de A
 *Requisitos:* Novato
 
 Escolha uma Instância [@def:local]. A personagem recebe +1 em Furtividade e Ladinagem em Locais com essa Instância. Pode-se adquirir esta Vantagem mais de uma vez, adicionando uma nova Instância.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Antecedente Arcano (Psiônico)* #sym.mercury]
+*Requisitos:* Novato, Astúcia d6
+
+Ver [@def:psionico]. A personagem deve escolher uma especialização: Biocinese, Percepção Extra-Sensorial, Telecinese ou Telepatia. Não se pode adquirir esta Vantagem mais de uma vez.
 
 
 #heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Atraente* #sym.mercury]
@@ -689,7 +544,7 @@ A personagem pode escolher ficar Furiosa imediatamente depois de obter uma Ampli
 #heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Furioso (3)*]
 *Requisitos:* Novato, Vantagem Furioso (2), Vantagem Antecedente Arcano (Telecinese)
 
-Escolha um Elemento. Enquanto estiver Furiosa, a personagem ganha Resistência Elemental e seus Ataques Corpo-a-Corpo causam +1 de dano do Elemento selecionado, fazendo com que interajam com Fraqueza ou Resistência Ambiental do alvo. Adicionalmente, Ativação de Poderes de Telecinese com Manifestação do Elemento escolhido não contam como uso de Perícia que exija concentração e ganham +2 em Psiônico pela duração do Furiosa. Não se pode adquirir esta Vantagem mais de uma vez.
+Enquanto estiver Furiosa, a personagem ganha Resistência Elemental e seus Ataques Corpo-a-Corpo causam +1 de dano do Elemento de sua Sinergia Elemental primária, fazendo com que interajam com Fraqueza ou Resistência Ambiental do alvo. Adicionalmente, Ativação de Poderes de Telecinese com Manifestação do Elemento escolhido não contam como uso de Perícia que exija concentração e ganham +2 em Psiônico pela duração do Furiosa. Não se pode adquirir esta Vantagem mais de uma vez.
 
 
 #heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Impulso* #sym.mercury]
@@ -702,6 +557,7 @@ A personagem adiciona +2 ao resultado total final em qualquer rerrolagem de Cara
 *Requisitos:* Novato, Atletismo, Atirar ou Lutar d6
 
 Escolha um Tipo [@def:bestiario_tipo] de adversário não-Humano. A personagem ganha uma rerrolagem gratuita para rastrear (Sobrevivência) ou Atacar (Atletismo, Atirar ou Lutar) alvos desse Tipo. Não se pode adquirir esta Vantagem mais de uma vez.
+
 
 #heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Ligeiro*]
 *Requisitos:* Novato, Agilidade d6
@@ -773,7 +629,7 @@ O número de Pontos de Implante aumenta em $2$.
 
 === Vantagens de Combate<def:vantagem_combate>
 #block(
-  fill: gray.lighten(50%),
+  fill: gray.lighten(70%),
   inset: 5pt,
   radius: 4pt,
   columns(4, gutter: 4pt)[
@@ -1380,1258 +1236,637 @@ O Ataque pode pode evitar aliados.
 
 === Vantagens de Poder<def:vantagem_poder>
 
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Absorção Elemental* #sym.mercury]
+*Requisitos:* Novato, Vantagem Antecedente Arcano (Telecinese)
+
+A personagem ganha +2 de Resistência enquanto estiver com Sinergia Elemental. Além disso, a personagem ganha o Tipo Elemental com o seu Elemento primário, concedendo +4 para resistir efeitos ambientais associados ao Elemento e dano associado reduzido em 4. Por outro lado, também ganha -4 para resistir o Elemento oposto e o dano associado aumentado em 4.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled A Casa está Limpa* #sym.mercury]
+*Requisitos:* Experiente, Vantagem Antecedente Arcano (Psiônico), Ocultismo d8.
+
+A personagem recebe +2 na Ativação dos Poderes Âncora Planar, Banir, Exorcismo, Santuário e Suprimir Transformação.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled A Hora das Bruxas* #sym.mercury]
+*Requisitos:* Experiente, Vantagem Antecedente Arcano (Psiônico)
+
+A personagem não sofre Falha Crítica no caso do resultado final ser menor ou igual a -5 em Rituais ou Poderes durante as Horas das Bruxas (nascer do sol, meio-dia, pôr-do-sol e meia-noite). Adicionalmente, durante o mesmo horário, recebem uma rolagem de Absorção gratuita se sofrerem Ferimento devido à Reação devido à Falha Crítica usual.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Armadura Infernal* #sym.mercury]
+*Requisitos:* Novato, Vantagem Antecedente Arcano (Telecinese)
+
+Como uma Ação, a personagem imbui a sua roupa (ou armadura) com um Elemento que possua Sinergia, concedendo +2 de Resistência. Apesar de não exigir rolagem, o uso contabiliza nas penalidades de Manutenção para Ativação de outros Poderes. O efeito dura enquanto a personagem estiver consciente, mas faz com que a vestimenta emane um estranhamento não-natural que é percebido inconscientemente por seres sencientes, como um Artefato Menor do do Imaterial, tornando quase impossível o uso da Perícia Furtividade com uma penalidade de -6. Pode ser cancelado a qualquer momento como uma Ação Livre Limitada.
+
+
 #heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Arquemago*]
-*Requisitos:* Heróico, Vantagem Antecedente Arcano (Psiônico), Perícia Psiônico $d 10$, Perícia Ocultismo $d 8$.
+*Requisitos:* Heróico, Vantagem Antecedente Arcano (Psiônico), Ocultismo d10.
 
-The archmage perfectly understands how to efficiently draw energies to fuel his powers. He halves the cost for components when he Prepares Powers or performs a Ritual.
-
-A HORA DAS BRUXAS
-REQUISITOS: Experiente, Antecedente
-Arcano (Bruxo)
-Bruxas e bruxos são mais poderosos entre
-meia-noite e uma da madrugada (ou al-
-gum outro horário adequado em seu mun-
-do de campanha). Durante esse intervalo,
-não rolam Falhas Críticas (é apenas uma
-falha normal) e recebem uma rolagem de
-Absorção grátis sempre que sofrerem um
-Ferimento.
-
-ARMADURA INFERNAL
-REQUISITOS: Novato, Antecedente Arcano
-(Diabolista)
-Como uma ação, diabolistas podem melho-
-rar suas roupas (ou armadura, se estiver
-usando alguma) com um brilho Infernal
-que concede armadura +2. Isso dura o tem-
-po que o diabolista desejar, mas o marca
-como um canalizador de magia sombria e
-torna Furtividade virtualmente impossível.
-
-FÚRIA INFERNAL
-REQUISITOS: Experiente, Antecedente
-Arcano (Diabolista)
-Diabolistas canalizam um poder ígneo e
-infernal que pode ferver carne e derreter
-ossos. Uma vez que esta Vantagem é ad-
-quirida, os poderes raio, explosão e rajada do
-diabolista causam +2 de dano.
-
-FORMA VERDADEIRA
-REQUISITOS: Experiente, Antecedente
-Arcano (Druida)
-Usando mudança de forma, o druida pode fa-
-lar e conjurar poderes com uma penalidade
-de -2, mesmo se estiver em uma forma que
-normalmente não permitiria isso.
-Alguns druidas essencialmente vivem
-em sua forma animal, mantendo sua forma
-bestial por dias a fio. Fazer isso desgasta
-gradualmente a humanidade do druida.
-Para cada dia que passa mais da metade do
-seu tempo na forma animal, é necessário
-fazer uma rolagem de Espírito. Falha reduz
-seu Espírito em um tipo de dado até que
-permaneça na forma humana por uma se-
-mana inteira. Se seu Espírito for reduzido
-abaixo de d4 dessa maneira, o druida se
-tornará aquela criatura para sempre.
-
-ABSORÇÃO ELEMENTAL
-REQUISITOS: Novato, Antecedente Arcano
-(Elementalista)
-Os elementos completam e sustentam seu
-ser. Sua Resistência aumenta em +2 en-
-quanto estiver em Sinergia Elemental (veja
-acima).
-
-MAESTRIA ELEMENTAL
-REQUISITOS: Experiente, Antecedente
-Arcano (Elementalista)
-Elementalistas devem escolher uma origem
-elemental quando se tornarem conjurado-
-res: terra, fogo, água ou ar. Esta Vantagem
-lhes concede domínio sobre outra força ele-
-mental. Podem alterar as manifestações de
-seus poderes entre os elementos que domi-
-naram à vontade.
-A Vantagem Maestria Elemental pode ser
-escolhida várias vezes para ganhar todos
-os quatro elementos (ou mais, se existirem
-no mundo).
-
-ILUSÃO MORTAL
-REQUISITOS: Experiente, Antecedente
-Arcano (Ilusionista), Conjurar d10+
-É possível usar o Modificador Mortal para suas
-ilusões sem custo adicional de Pontos de Poder.
-
-MESTRE DA ILUSÃO
-REQUISITOS: Novato, Antecedente Arcano
-(Ilusionista), Conjurar d8+
-É possível usar os Modificadores Mobilidade
-e Som sem custo adicional de Pontos de Poder.
-
-LITANIA DA FÚRIA
-REQUISITOS: Novato, Antecedente Arcano
-(Capelão)
-O capelão recita ressentimentos antigos,
-erros terríveis ou feitos inspiradores rela-
-cionados à sua unidade. Enquanto puder se
-comunicar com aqueles em seu Raio de Co-
-mando (veja Savage Worlds Edição Aven-
-tura), todos adicionam +2 ao dano.
-
-REPROVAÇÃO
-REQUISITOS: Experiente, Espí-
-rito d8+, Antecedente Arcano
-(Capelão), Intimidar d8+
-Capelães com essa Vantagem são
-severos e exigem subserviência
-absoluta daqueles sob seus cui-
-dados.
-O capelão pode gastar 2 Pontos
-de Poder para conceder a qual-
-quer outra personagem ou grupo
-dentro de 12 quadros (24 metros)
-uma nova rerrolagem, como se ti-
-vesse gasto um Bene. Isso acontece
-no turno da personagem ou gru-
-po-alvo, mesmo que o capelão já
-tenha agido nesta rodada.
-
-P REMONIÇÃO
-inimigos em combate.
-REQUISITOS: Novato, Antecedente Arcano
-Cronomantes veem perigos imediatos apre-
-sentados a eles e a seus aliados. Pode gastar
-2 Pontos de Poder para adicionar +1 (ou 3
-Pontos de Poder para +2) à sua rolagem de
-Evasão ou Absorção depois de rolagem. Tam-
-bém pode afetar aliados, desde que estejam
-dentro de uma Distância igual ao seu dado
-de Astúcia.
- 
-REORGANIZAR TEMPO
- REQUISITOS: Experiente, Antecedente
- Arcano (Cronomante)
-Cronomantes distorcem o fluxo do tempo,
-permitindo que afetem a iniciativa de seus
-inimigos em combate.
-No início da rodada, depois que todos
-tiverem recebido Cartas de Ação e todas
- as Vantagens, Benes, poderes e outras ha-
- bilidades tiverem sido contabilizadas, o
- cronomante pode gastar um Bene para for-
- çar qualquer alvo — amigo ou inimigo — a
- comprar uma nova Carta de Ação. Então,
- escolhe se quer manter a carta escolhida an-
- teriormente ou a nova. A carta escolhida não
- pode ser alterada novamente nesta rodada
-em nenhuma circunstância (nem mesmo
-por outros cronomantes).
-Não é possível afetar um alvo se sua Carta
-de Ação for um Curinga e, se a nova carta
-for um Curinga, o alvo a mantém.
-
-MESTRE DO TEMPO
-REQUISITOS: Heroico, Antecedente Arcano
-(Cronomante)
-Após receber sua Carta de Ação no início
-de um turno, o cronomante pode gastar um
-Bene para obter uma Carta de Ação adicio-
-nal — e agir em ambas!
-A Carta de Ação bônus é distribuída
-depois que sua Carta de Ação inicial for
-distribuída e definida (como por poderes,
-Rápido, Focado, gastando um Bene para
-substituí-la etc.) e não pode ser afetada por
-nenhuma outra habilidade. A carta bônus
-permanece como comprada e nada pode
-alterá-la.
-
-CANALIZAR DOBRA
-REQUISITOS: Novato, Antecedente Arcano
-(Dobrador)
-O dobrador abre um canal para o hiperespa-
-ço e extrai energia dele. Quando gastar um
-Bene para recuperar Pontos de Poder, pode
-fazer um rolagem de Foco. Se for bem-su-
-cedido, recupera 5 Pontos de Poder, como
-de costume. Com uma ampliação, recupera 10. Uma falha significa que recupera apenas
-3 Pontos de Poder, e uma Falha Crítica sig-
-nifica que não ganha nenhum e é tratada
-como se tivesse falhado criticamente em
-uma rolagem de perícia arcana (veja acima).
-
-SURTO DE DOBRA
-REQUISITOS: Experiente, Antecedente
-Arcano (Dobrador)
-O dobrador traz consigo um pouco
-da energia da dobra quando usa seu
-poder de teleporte ou a habilidade
-hiperespaço. Ao chegar, causa 2d6
-de dano em um Modelo Pequeno
-de Explosão centrado nele (não
-causa dano ao dobrador).
-
-MESTRE DA GRAVIDADE
-REQUISITOS: Novato, Antecedente Arcano
-(Gravcon)
-Gravcons são mestres da gravidade e po-
-dem aumentar ou diminuir seu campo gra-
-vitacional pessoal em um nível em relação
-ao seu ambiente atual. Veja a página 91 para
-obter mais detalhes.
-
-LEVANTADOR
-REQUISITOS: Experiente, Antecedente
-Arcano (Gravcon)
-A força do poder telecinese do Gravcon é
-aumentada para d12+2, ou d12+4 com um
-ampliação. Isso permite levantar pesos de
-até 120 kg (500 kg com uma ampliação).
-Também ganha os seguintes modificado-
-res para o poder telecinese:
-MODIFICADORES
- ÁREA (+2/+3): Por +2 pontos, o poder
-afeta tudo dentro de um Modelo Médio
-de Explosão (alvos sencientes resistem
-separadamente). Por +3 pontos, a área
-de efeito é aumentada para um Modelo
-Grande de Explosão.
- FORTE (+2/nível): O gravcon pode
-aumentar a Força de sua telecinese em
-um tipo de dado adicional para cada
-2 Pontos de Poder que investir nela.
-Isso requer concentração intensa e
-diminui suas habilidades motoras
-finas, então sofre uma penalida-
-de de -2 em todas as outras
-ações enquanto o poder esti-
-ver ativo. Quando encerrar
-o poder, deve fazer uma
-rolagem de Vigor -2.
-Fracasso significa que
-está Exausto, Suces-
-so significa que está
-Fatigado e, com
-uma ampliação, não
-há mais efeitos nocivos.
-
-SOZINHO CONTRA OS L OBOS
-REQUISITOS: Experiente, Espírito d8+,
-Antecedente Arcano (Pastor)
-Pastores muitas vezes precisam enfrentar seus
-inimigos sozinhos, cercados por aliens cruéis,
-feras selvagens ou inimigos opressivos.
-A Resistência do pastor é aumentada por
-qualquer bônus de Agrupar aplicado contra
-ele. Se três xenos o cercarem e ganharem
-um bônus de Agrupar de +2, por exemplo,
-sua Resistência também aumentará em +2.
+A personagem divide o número de componentes comuns e exóticos pela metade (arredondado para cima) quando realizando um Ritual.
 
 
-MAU-OLHADO
-REQUISITOS: Experiente, Antecedente
-Arcano (Bruxo)
-Bruxas e bruxos poderosos são conhe-
-cidos por seus olhares sinistros. Os
-moradores locais chamam isso de
-mau-olhado, mesmo que o conjura-
-dor seja puro de coração.
-Uma vez por encontro, como
-uma ação livre, ele pode mirar em
-um ser inteligente dentro de
-6 quadros (12 metros). Pelo
-resto do encontro, o alvo deve
-fazer uma rolagem de Espíri-
-to -2 para gastar um Bene. Se
-falhar, o Bene é perdido sem
-efeito.
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Aura de Coragem*]
+*Requisitos:* Novato, Vantagem Antecedente Arcano (Psiônico)
 
-ESCANEAR
-REQUISITOS: Novato, Antecedente Arcano
-(Psionista)
-O psionista pode sentir todas as mentes sen-
-cientes dentro de um raio de 10 quadros (20
-metros), quer possa vê-las ou não. Não pode
-ler estas mentes, mas sim detectar a direção
-e distância de cada uma e qualquer emoção
-especialmente forte – raiva, medo, alegria
-etc. Isso pode ser uma ferramenta útil se
-deseja identificar um inimigo escondido,
-detectar a localização de uma vítima presa
-ou desaparecida, identificar o líder de um
-grupo ou até mesmo navegar rapidamente
-na melhor rota através de uma multidão.
-A varredura dura enquanto o psionista
-estiver concentrado, mas fica Distraído en-
-quanto estiver ativa.
+Aliados dentro de um raio de 20 metros da personagem são inspirados, adicionando +1 às rolagens de Medo e subtraindo 1 dos resultados da Tabela de Medo.
 
-TORRE DE DETERMINAÇÃO
-REQUISITOS: Experiente,
-Antecedente Arcano (Psio-
-nista), Psiônicos d8+
-Psionistas que treina-
-ram suas mentes para
-resistir a invasões
-mentais. Adicionam +4
-em qualquer rolagem feita
-para resistir ou se recuperar
-de invasões mentais como
-leitura mental, limpeza mental,
-fantoche ou habilidades ba-
-seadas ou similares. Isso se
-acumula com todos os ou-
-tros bônus e penalidades
-para resistir a tais efeitos.
 
-DISJUNTOR
-REQUISITOS: Experiente, Antecedente
-Arcano (Tecnomante)
-Aqueles que sabem como fazer dispositivos de
-alta tecnologia também sabem como quebrá-
--los. Danos contra um objeto com um valor de
-Dureza geralmente não podem abrir Ases, mas, para um tecnomante ao usar qualquer poder de
-dano, sim. Objetos com Armadura Pesada ain-
-da precisam do Modificador de Poder da Arma
-Pesada para serem afetados.
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Aviso*]
+*Requisitos:* Experiente, Vantagem Antecedente Arcano (PES)
 
-GELATINOSO
-REQUISITOS: Experiente, Antecedente
-Arcano (Transmorfo)
-Transmorfos com esta Vantagem apren-
-deram a manipular seus corpos para uma
-forma gelatinosa. Não possuem órgãos in-
-ternos, sofrendo apenas metade do dano
-causado por quedas ou colisões, e Ataques
-Localizados não causam dano extra.
-Transmorfos gelatinosos podem fazer
-uma rolagem de Atletismo como uma ação
-para atravessar grades ou grandes aber-
-turas como se fossem Terreno Difícil. Ra-
-chaduras pequenas e similares levam 1d6
-rodadas para serem atravessadas, deixando
-a personagem Vulnerável até que se recom-
-ponha.
+A personagem pode gastar um Bene para forçar que um alvo descarte a sua Carta de Ação e saque novamente. Isso é feito depois do alvo ter resolvido todas as Vantagens, Complicações e Habilidades que o afetem. O oponente pode gastar Benes para sacar uma nova Carta de Ação após isso, se desejar. Não é possível forçar o oponente a descartar um Curinga.
 
-TRANSFORMAR
-REQUISITOS: Novato, Antecedente
-Arcano (Transmorfo)
-O ser tem a capacidade de manifestar
-certas habilidades extraídas de
-características genéticas de ou-
-tras espécies. Como uma ação
-limitada, pode mudar parte de
-sua forma para manifestar uma
-das seguintes habilidades. A
-mudança dura até que fique
-Incapacitado ou escolha ou-
-tra vantagem:
- CAMUFLAGEM: Furtivida-
-de +2, +4 enquanto completa-
-mente imóvel.
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Canalização* #sym.mercury]
+*Requisitos:* Experiente, Vantagem Antecedente Arcano (Psiônico)
+
+Se a personagem obtém uma Ampliação em uma rolagem de Ativação de Poder, então pelas próximas 5 rodadas ela ignora até 2 pontos de penalidade na Ativação de Poder decorrente do custo em Pontos de Poder. O efeito não se acumula, mas a cada nova Ampliação a duração é atualizada.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Canalizador de Fronteira*]
+*Requisitos:* Novato, Vantagem Antecedente Arcano (Psiônico), Ocultismo d6
+
+A personagem pode gastar um Bene para ganhar +2 no resultado final de uma rolagem de Psiônico para a Ativação de um Poder feito com Preparação. Adicionalmente, a personagem sempre pode fazer uma rolagem de Suporte com Ocultismo como uma Ação Livre durante a Ação de Preparação. Qualquer penalidade de Manutenção afeta também essa rolagem. Caso bem-sucedido, o bônus que receberia do Suporte é usado para cancelar adicionalmente até 2 de penalidade na rolagem de Ativação no próximo turno. A Falha Crítica no Suporte é considerada como se fosse na Ativação do Poder e incorre em Reação.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Concentração* #sym.mercury]
+*Requisitos:* Experiente, Vantagem Antecedente Arcano (Psiônico)
+
+A personagem cancela até 1 ponto de penalidade de Manutenção. Adicionalmente, ao usar Concentração [@def:concentracao], a personagem pode escolher um Poder mantido que não precisa ser abandonado.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Disjuntor*]
+*Requisitos:* Experiente, Vantagem Antecedente Arcano (PES)
+
+A personagem pode obter Ases ao usar um Poder que cause dano contra um objeto com valor de Dureza. Objetos com Armadura Pesada ainda precisam do Modificar de Arma Pesada para serem afetados.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Drenar a Alma* #sym.mercury]
+*Requisitos:* Experiente, Vantagem Antecedente Arcano (Psiônico), Psiônico d10
+
+A personagem pode usar Concentração [@def:concentracao] optando por sofrer 1 ou 2 Ferimentos ao invés de Fadiga, ou qualquer combinação de Fadiga e Ferimentos. Ferimentos decorrentes da Vantagem Drenar a Alma só podem ser recuperados com Cura Natural.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Elo Simpático*]
+*Requisitos:* Novato, Vantagem Antecedente Arcano (Telepatia)
+
+Se a personagem tiver em mãos um objeto significativo que pertenceu ao alvo do Poder, então pode cancelar até 2 pontos de penalidade por Distância. Adicionalmente, a personagem não precisa mais enxergar o alvo (e nem sofre penalidade por isso) para afetá-lo com um Poder.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Esforço Extra (1)* #sym.mercury]
+*Requisitos:* Experiente, Vantagem Antecedente Arcano (Psiônico), Psiônico d6
+
+A personagem após uma rolagem de Ativação de Poder, pode aumentar o resultado final em +1 (ou +2), mas o Poder conta como 2 (ou 3) para fins de Manutenção. Caso o Poder seja instantâneo, ele incorrerá em Manutenção por 5 rodadas como se não o fosse. O bônus conferido pela Vantagem não pode ser usado para melhorar uma Falha Crítica.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Esforço Extra (2)* #sym.mercury]
+*Requisitos:* Experiente, Vantagem Esforço Extra (1), Psiônico d8
+
+No começo do seu turno, se a personagem for realizar uma Ativação de Poder, então pode optar em ficar Vulnerável em troca de aumentar em +2 o dano (se possível) e aplicar uma penalidade de -2 em rolagens para resistir ou evadir os efeitos do primeiro Poder que usar neste turno. Não é possível usar o efeito dessa Vantagem se a personagem já estiver Vulnerável.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Escanear*]
+*Requisitos:* Novato, Vantagem Antecedente Arcano (Psiônico)
+
+A personagem pode sentir todas as mentes sencientes em um raio de 20 metros, quer possa vê-las ou não. Não pode ler estas mentes, mas sim detectar a direção e distância de cada uma e qualquer emoção especialmente forte – raiva, medo, alegria etc. A varredura dura enquanto a personagem estiver concentrada, mas fica Distraída enquanto estiver ativa.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Flexibilidade Arcana*]
+*Requisitos:* Experiente, Vantagem Antecedente Arcano (Psiônico), Psiônico d8
+
+A personagem diminui em 1 Ponto de Poder o custo da Ativação de um Poder em que há ao menos um Modificador de Poder com custo +1 ou maior.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Forma Verdadeira* #sym.mercury]
+*Requisitos:* Experiente, Vantagem Antecedente Arcano (Biocinese)
+
+A personagem pode falar ou Ativar Poderes com uma penalidade de -2 quando alvo de Mudança de Forma ou similar, mesmo que a forma adotada não permitisse isso.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Fúria Infernal* #sym.mercury]
+*Requisitos:* Experiente, Vantagem Antecedente Arcano (Telecinese)
+
+A personagem causa +2 de dano com os Poderes de Telecinese.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Gelatinoso*]
+*Requisitos:* Experiente, Vantagem Antecedente Arcano (Biocinese)
+
+A personagem muda o seu Tipo para Gelatinoso. Não possui órgãos internos, sofrendo apenas metade do dano causado por quedas ou colisões, e Ataques Localizados não causam dano extra. A personagem pode fazer uma rolagem de Atletismo como uma Ação para atravessar grades ou grandes aberturas como se fossem Terreno Difícil. Rachaduras pequenas e similares levam 1d6 rodadas para serem atravessadas, deixando a personagem Vulnerável até que se recomponha.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Guerreiro Sagrado/Profano* #sym.mercury]
+*Requisitos:* Experiente, Vantagem Antecedente Arcano (Psiônico), Psiônico d6
+
+Escolha uma Natureza do Caos (Luz ou Trevas). A personagem recebe +2 na rolagem de Absorção contra Poderes ou Habilidades associados ao Aspecto escolhido e contra Ataques de Górgonas desta Natureza.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Ilusão Mortal* #sym.mercury]
+*Requisitos:* Experiente, Vantagem Antecedente Arcano (Telepata)
+
+A personagem pode usar o Modificador Ilusão Mortal nos Poderes Horrores Ilusórios, Ilusão, Isca e Pesadelo sem custo adicional ou a Vantagem Maestria Épica.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Levantador*]
+*Requisitos:* Experiente, Vantagem Antecedente Arcano (Telecinese)
+
+A força do Poder Telecinese da personagem é aumentada para d12+2, ou d12+4 com um Ampliação. Isso permite levantar pesos de até 120 kg (500 kg com uma ampliação). Também ganha os Modificadores Área e Forte para o Poder Telecinese mesmo sem a Vantagem Maestria Épica.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Litania da Fúria*]
+*Requisitos:* Novato, Vantagem Antecedente Arcano (Psiônico)
+
+A personagem faz com que aliados dentro do seu Raio de Comando ganhem +2 de dano em suas Ações, equanto puder se comunicar.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Maestria Elemental* #sym.mercury]
+*Requisitos:* Experiente, Vantagem Antecedente Arcano (Telecinese)
+
+Escolha um Elemento não oposto ao seu Elemento primário. A personagem ganha Sinergia Elemental com esse Elemento secundário e pode alterar as Manifestações de seus Poderes entre os seus Elementos primário e secundário à vontade. A Vantagem Maestria Elemental pode ser escolhida até 2 vezes, para ganhar os Elementos não opostos ao Elemento primário.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Maestria Épica*]
+*Requisitos:* Veterano, Vantagem Antecedente Arcano (Psiônico), Psiônico d8
+
+A personagem pode usar os Modificadores Épicos dos Poderes que possui.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Mago* #sym.mercury]
+*Requisitos:* Experiente, Vantagem Antecedente Arcano (Psiônico), Psiônico d6
+
+A personagem pode aumentar em 2 Pontos de Poder o custo de um Poder para mudar a sua Manifestação, exceto com respeito ao seu Aspecto. Isso permite mudar o Elemento ou outos aspectos do Poder, desde que não afetem as Limitações existentes. No caso de um Telecinesta, não é possível mudar o Elemento para o oposto do seu primário.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Mago de Batalha*]
+*Requisitos:* Experiente, Vantagem Antecedente Arcano (Psiônico), Psiônico d10
+
+A personagem pode utilizar a regra de Magia de Batalha (#sym.die.two, p. 124) para usar seus Poderes em grupos grandes de Extras. Somente Poderes com o Modificador Alvos Adicionais podem ser usados desta forma.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Mago de Sangue*]
+*Requisitos:* Novato, Vantagem Antecedente Arcano (Psiônico), Psiônico d6
+
+Se a personagem causar ao menos 1 Ferimento em um ser senciente (e o Ferimento não seja Absorvido), no turno seguinte a sua primeira rolagem de Ativação recebe +1 para cada Ferimento causado (até o máximo de +4). A personagem deve causar o dano diretamente, usando seus Poderes, mãos, armas e assim por diante. Não ganha nenhum benefício de dano indireto, como aquele causado por um inimigo, aliado, zumbi, animal de estimação ou lacaio controlados.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Mau-Olhado*]
+*Requisitos:* Experiente, Vantagem Antecedente Arcano (PES)
+
+Uma vez por encontro, como uma Ação Livre, a personagem pode encarar um ser senciente dentro de 12 metros. Pelo resto do encontro, o alvo deve fazer uma rolagem de Espírito -2 para gastar um Bene. Se obter Falha, o Bene é perdido sem efeito.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Mentalista*]
+*Requisitos:* Experiente, Vantagem Antecedente Arcano (Telepatia), Psiônico d6
+
+A personagem recebe +2 em testes de resistidos em Poderes de Telepatia ou Habilidades similares.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Mestre da Gravidade*]
+*Requisitos:* Novato, Vantagem Antecedente Arcano (Telecinese)
+
+A personagem pode aumentar ou diminuir a Gravidade [@def:gravidade] em seu entorno imediato em um nível com relação ao seu ambiente atual.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Mestre da Ilusão* #sym.mercury]
+*Requisitos:* Novato, Vantagem Antecedente Arcano (Telepata)
+
+É possível usar os Modificadores Mobilidade e Som no Poder Ilusão sem custo adicional. Adicionalmente, a Ilusão também afeta seres sencientes que observem o efeito, mesmo se estiverem vendo por meio de dispositivos eletrônicos ou gravações.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Mestre do Tempo*]
+*Requisitos:* Heróico, Vantagem Antecedente Arcano (PES)
+
+A personagem pode gastar um Bene no início da rodada para obter uma Carta de Ação Adicional e agir em ambas. A Carta de Ação bônus é distribuída depois que a Carta de Ação inicial for definida (depois do uso de outras Vantagens, Benes ou Habilidades que sirvam para alterar as suas Cartas de Ação) e não é afetada por nenhum outro efeito.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Metamágica*]
+*Requisitos:* Veterano, Vantagem Antecedente Arcano (Psiônico), Psiônico d10
+
+Selecione um Modificador de Poder ou um Melhoramento Ritual. O custo final desse Modificador (ou Melhoramento) é reduzido em até 2 (ou 5) Pontos de Poder. Pode-se adquirir esta Vantagem mais de uma vez, escolhendo
+um novo Modificar ou Melhoramento.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Misericórdia* #sym.mercury]
+*Requisitos:* Novato, Vantagem Antecedente Arcano (Biocinese), Psiônico d8
+
+Como uma Ação, a personagem pode rolar Suporte com Psiônico -2 para conceder Misericórdia a um aliado dentro de uma distância igual ao seu Espírito, removendo automaticamente um dos seguintes estados: Distraído, Vulnerável ou Abalado. Com Apliação, remove também o efeitos de Atordoado. A rolagem de Suporte sofre a penalidade de Manutenção e é considerada como uma Ativação de Poder para todos os efeitos (p.e. Falha Crítica), mas não causa Ondulação Capilar.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Novos Poderes*]
+*Requisitos:* Novato, Vantagem Antecedente Arcano (Psiônico)
+
+A personagem escolhe 2 novos Poderes para aprender. É permitido escolher quaisquer Poderes do seu Estágio ou menor disponíveis ao seu Antecedente Arcano e especialização. Também pode adicionar ou remover uma Manifestação ou Limitação a um Poder já existente ao invés de ganhar um Poder novo.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Poder Favorito*]
+*Requisitos:* Experiente, Vantagem Antecedente Arcano (Psiônico), Psiônico d8
+
+Escolha um Poder. A personagem pode ignorar até 2 pontos de qualquer penalidade (Ações Múltiplas, Ferimentos, Fadiga etc.) ao fazer a rolagem de Ativação desse Poder. Outras Ações na mesma rodada sofrem a penalidade de Ações Múltiplas normalmente. Pode-se adquirir esta Vantagem mais de uma vez, escolhendo um novo Poder.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Premonição* #sym.mercury]
+*Requisitos:* Novato, Vantagem Antecedente Arcano (PES)
+
+A personagem pode usar como uma Reação Livre um Suporte com Psiônico -2 para adicionar +1 no resultado final de Evasão ou Absorção de um aliado dentro de um raio com seu dado de Astúcia metros. Com Ampliação, o bônus aumenta para +2. Isso pode ser feito depois de ver o resultado da rolagem de Evasão ou Absorção. Naturalmente, também pode ser usado em si mesma.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Proteção Universal* #sym.mercury]
+*Requisitos:* Experiente, Vantagem Antecedente Arcano (Psiônico), Ocultismo d8
+
+A personagem possui seu próprio Símbolo de Proteção [@def:gorgona_cacando] pessoal que funciona ou contra todas as Górgonas, ou contra todos os Amaldiçoados. Se o seu Símbolo de Proteção for cedido, perdido ou destruído, é possível substituí-lo na Pausa sem custo. É possível manter, no máximo, 1 Símbolo de Proteção Universal e seus efeitos não acumulam com os Símbolos de Proteção usuais. Não se pode adquirir esta Vantagem mais de uma vez.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Reorganizar Tempo*]
+*Requisitos:* Experiente, Vantagem Antecedente Arcano (PES)
+
+A personagem pode gastar um Bene para forçar qualquer alvo - adversário ou aliado - a sacar uma nova Carta de Ação, e então escolher se o alvo deve manter ou descartar a sua Carta de Ação anterior. Isso deve ser feito no início da rodada, depois que todos os participantes tiverem recebido suas Cartas de Ação e tiverem usado as suas Vantagens, Benes e Habilidades que sirvam para alterar as suas Cartas de Ação. Não é possível afetar um alvo cuja Carta de Ação foi um Curinga e, se a nova carta for um Curinga, o alvo necessariamente a mantém. Além disso, somente um Clarividente pode afetar um alvo por rodada. Caso dois Clarividentes tentem afetar o mesmo alvo, devem rolar como se estivessem Interrompendo Ações e, em caso de empate, devem sacar cartas até que um obtenha uma maior que o outro.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Reprovação* #sym.mercury]
+*Requisitos:* Experiente, Vantagem Antecedente Arcano (Psiônico), Intimidar d8
+
+A personagem pode usar Suporte com Psiônico -2 a qualquer aliado dentro do raio de 24 metros. Ao invés do bônus usual, pode optar por fornecer uma rerrolagem gratuita ao aliado, como se tivesse gasto um Bene. A rolagem de Suporte sofre a penalidade de Manutenção e é considerada como uma Ativação de Poder para todos os efeitos (p.e. Falha Crítica), mas não causa Ondulação Capilar.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Sozinho Contra os Lobos*]
+*Requisitos:* Experiente, Vantagem Antecedente Arcano (Biocinese), Espírito d8
+
+A personagem recebe um bônus de Resistência igual ao maior bônus de Agrupar aplicável contra ela em cada turno.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Surto de Fronteira*]
+*Requisitos:* Experiente, Vantagem Antecedente Arcano (Psiônico), Poder Lampejo ou Poder Teletransporte
+
+Ao usar os Poderes Lampejo ou Teletransporte, a personagem pode escolher causar 2d6 de dano em um Modelo Pequeno de Explosão centrado nela (mas sem afetá-la) nos pontos de origem e destino do Poder.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Surto de Poder* #sym.mercury]
+*Requisitos:* Novato, Vantagem Antecedente Arcano (Psiônico), Psiônico d8
+
+Se a sua Carta de Ação for um Curinga, a personagem pode escolher um único Modificador de Poder com custo até +5 para aplicar gratuitamente à Ativação de um Poder nesse turno.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Torre de Determinação*]
+*Requisitos:* Experiente, Vantagem Antecedente Arcano (Telepata), Psiônico d8
+
+A personagem ganha +4 em qualquer rolagem feita para resistir ou se recuperar de invasões mentais, como os Poderes Leitura Mental, Limpeza Mental ou Fantoche e Habilidades similares.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Transferência* #sym.mercury]
+*Requisitos:* Novato, Vantagem Antecedente Arcano (Psiônico)
+
+Se a personagem usar Suporte com Psiônico para auxiliar a Ativação de Poder de um aliado, então, além dos benefícios usuais, também pode usar a sua Concentração [@def:concentracao] para alterar o resultado da Ativação.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Transformar*]
+*Requisitos:* Novato, Vantagem Antecedente Arcano (Biocinese)
+
+Como uma Ação Livre Limitada, a personagem pode mudar parte de sua forma para manifestar uma das seguintes habilidades. A mudança dura até que fique Incapacitada, volte à forma original ou escolha outra vantagem:
+ CAMUFLAGE: Furtividade +2, +4 enquanto completamente imóvel.
  GARRAS: For+d4 de dano.
- LIGEIRO: Movimentação
-+2, aumenta o dado de cor-
-rida em um dado.
- ROBUSTO: Um segundo
-resultado Abalado não cau-
-sa Ferimento.
- ALCANCE 1: Os braços da persona-
-gem crescem ou podem se esticar.
-
-
-
-CANALIZAÇÃO
-REQUISITOS: Experiente, Antecedente
-Arcano (qualquer um)
-Quando a personagem consegue uma
-ampliação na sua rolagem da perícia
-arcana (ou rolagem para ativar ou usar um
-dispositivo arcano), ela reduz seu custo em
-Pontos de Poder em 1. Isso pode reduzi-lo a 0.
-
-CONCENTRAÇÃO
-REQUISITOS: Experiente, Antecedente
-Arcano (qualquer um)
-Através de treino e foco, quem tem essa
-Vantagem é extremamente eficiente em
-canalizar as forças arcanas. A Duração
-base de qualquer poder Não Instantâneo é
-dobrada. Isso também inclui manter poderes.
-
-DRENAR A ALMA
-REQUISITOS: Experiente, Antecedente
-Arcano (qualquer um), perícia
-arcana d10+
-Tempos desesperados requerem medidas
-desesperadas. Drenar a Alma permite à
-personagem canalizar sua energia física em
-poder, recebendo um nível de Fadiga para
-recuperar cinco Pontos de Poder. Pode-se
-receber um nível adicional de Fadiga (até a
-Exaustão) para recuperar mais cinco Pontos
-de Poder. Não se pode ficar Incapacitado
-dessa maneira.
-Fadiga em decorrência de Drenar a Alma
-vem do âmago e só pode ser recuperada
-naturalmente. O poder ajuda e habilidades
-similares não têm efeito.
-
-ESFORÇO EXTRA
-REQUISITOS: Experiente, Antecedente
-Arcano (Dom), Foco d6+
-Algumas pessoas que possuem o Dom
-podem aumentar seu poder significativa-
-mente recorrendo a sua força interior.
-Esforço Extra aumenta o total da perícia
-Foco depois de rolado em +1 por um Ponto
-de Poder ou +2 por três Pontos de Poder.
-Não pode ser usado para melhorar uma
-Falha Crítica.
-
-GUERREIRO SAGRADO/PROFANO
-REQUISITOS: Experiente, Antecedente
-Arcano (Milagres), Fé d6+
-Fiéis enfrentam grandes perigos à serviço
-de suas divindades. Para sobreviverem
-a tais provações, as forças do bem (ou do
-mal) concedem milagres e a habilidade de
-transformar seu favor em proteção sobrenatural.
-Adicione +1 ao total do valor final de uma
-rolagem de Absorção para cada Ponto de
-Poder gasto, até um máximo de +4.
-
-MAESTRIA ÉPICA
-REQUISITOS: Veterano, Antecedente
-Arcano (qualquer um), perícia arcana d6+
-Conjuradores versados em seu ofício ar-
-cano ou divino aprendem novas maneiras
-de manipular seus poderes. Eles ganham
-acesso aos Modificadores Épicos de Poder
-para todos os seus poderes.
-Maestria Épica se aplica a todos os Antece-
-dentes Arcanos de um herói ou heroína se
-tiver mais de um, embora deva atender aos
-requisitos de perícia arcana de cada um an-
-tes de poder usar Modificadores Épicos de
-Poder com os poderes daquele antecedente.
-Consulte o Capítulo Quatro para obter
-uma lista completa de Modificadores Épi-
-cos de Poder.
-
-MAGO
-REQUISITOS: Experiente, Antecedente
-Arcano (Magia), Conjurar d6+
-A magia é variada e majestosa, e aqueles
-que a estudam entram em contato
-com incontáveis tomos, pergaminhos
-e encantamentos. Às vezes, é possível
-usar esse conhecimento para lembrar de
-variações dos seus inúmeros encantamentos.
-Esta habilidade permite gastar 1 Ponto
-de Poder extra quando se conjura um
-poder para mudar sua Manifestação. Uma
-bola de fogo (explosão) pode se manifestar
-como um relâmpago, por exemplo. Isso
-pode ter consequências importantes se um
-inimigo tem uma resistência ou fraqueza em
-particular à Manifestação normal do feitiço.
-
-MAGO DE BATALHA
-REQUISITOS: Experiente, Antecedente
-Arcano (qualquer um), perícia arcana d10+
-Esta vantagem permite ao usuário conjurar
-seus feitiços em grandes unidades de Ex-
-tras, como soldados, capangas ou guardas.
-Veja Magia de Batalha na página 124 para
-detalhes.
-
-MAGO DE SANGUE
-REQUISITOS: Novato, Antecedente Arcano
-(qualquer um), uma disposição maligna
-A personagem canaliza seu poder arcano
-por meio de uma fonte maligna ou malévo-
-la, ou aprendeu a extrair poder através da
-dor e tormento dos outros.
-Qualquer turno em que o mago cause um
-Ferimento em algum tipo de ser consciente e
-sapiente (e o Ferimento não seja Absorvido),
-é possível recuperar d6 Pontos de Poder. O
-conjurador deve causar o dano diretamente,
-usando seus poderes, mãos nuas, armas e
-assim por diante. Não ganha nenhum bene-
-fício de dano indireto, como aquele causado
-por um inimigo, aliado, zumbi, animal de
-estimação ou lacaio controlados.
-Suspeitos de praticar uma magia tão pro-
-fana são frequentemente caçados pelas
-autoridades locais. Às vezes há ordens in-
-teiras dedicadas à sua erradicação. Quan-
-do pego, a sentença é quase sempre lenta,
-dolorosa e fatal.
-
-MENTALISTA
-REQUISITOS: Experiente, Antecedente
-Arcano (Psiônicos), Psiônicos d6+
-O contato constante com várias mentes dá
-uma vantagem a essas personagens quando
-se trata de forçar ou resistir a ataques
-mentais.
-Mentalistas adicionam +2 a testes resisti-
-dos de Psiônicos, quer estejam usando seus
-poderes contra oponentes ou se defendendo
-de rivais.
-
-MISERICÓRDIA
-REQUISITOS: Novato, Antecedente Arcano
-(Clérigo), Fé d8+
-Como uma ação, o clérigo pode gastar 1
-Ponto de Poder e conceder Misericórdia a
-qualquer personagem dentro de uma Dis-
-tância igual ao seu Espírito, removendo au-
-tomaticamente um dos seguintes Estados:
-Distraído, Vulnerável ou Abalado.
-
-MISERICÓRDIA
-REQUISITOS: Novato, Antece-
-dente Arcano (Pastor)
-Um pastor lidera seu reba-
-nho. Uma palavra de en-
-corajamento, um aceno
-no momento certo ou o
-cantarolar de um hino
-inspirador podem forta-
-lecer os nervos daqueles
-ao seu lado.
-Como uma ação, a per-
-sonagem pode gastar 1
-Ponto de Poder e conce-
-der "Misericórdia" a uma
-personagem dentro de
-uma Distância igual a
-seu Espírito, removen-
-do automaticamente
-um dos seguintes es-
-tados: Distraído, Vulne-
-rável ou Abalado. Pode
-remover efeitos de Ator-
-doar por 2 pontos.
-
-
-NOVOS PODERES
-REQUISITOS: Novato, Antecedente
-Arcano (qualquer um)
-Uma personagem arcanista pode aprender
-dois novos poderes escolhendo esta Vanta-
-gem (que pode ser escolhida várias vezes).
-É permitido escolher quaisquer poderes do
-seu Estágio ou menor disponíveis ao seu
-Antecedente Arcano em particular.
-Uma personagem pode adicionar uma
-nova Manifestação a um poder que já
-possui em vez de ganhar um novo. Ela
-poderia adicionar a Manifestação gelo para
-seu raio de fogo já existente, por exemplo, se
-tornando capaz de trocar entre fogo e gelo
-livremente.
-
-PODER FAVORITO
-REQUISITOS: Experiente, Antecedente
-Arcano (qualquer um), perícia arcana d8+
-Esta personagem dedicou seu tempo para
-dominar um poder específico. Escolha um
-poder. Ela pode ignorar até 2 pontos de
-qualquer penalidade (Ações Múltiplas, Ferimentos, Fadiga etc.) ao fazer a rolagem de
-perícia arcana. Outras ações na mesma roda-
-da sofrem a penalidade de Ações Múltiplas
-normalmente.
-
-
-
-
-SURTO DE PODER
-REQUISITOS: Carta Selvagem, Novato,
-Antecedente Arcano (qualquer um),
-perícia arcana d8+
-Recupere 10 Pontos de Poder quando sua
-Carta de Ação for um Curinga. Isso não
-pode exceder seu limite normal.
-
-TRANSFERÊNCIA
-REQUISITOS: Novato, Antecedente Arcano
-(qualquer um)
-Magos, sacerdotes ou outros praticantes
-das artes arcanas podem dar sua energia
-mágica a outros. Como ação livre limitada,
-a personagem pode transferir até cinco de
-seus Pontos de Poder para qualquer outra
-pessoa que esteja à vista.
+ LIGEIRO: Movimentação +2, aumenta o dado de corrida em um dado.
+ ROBUSTO Um segundo resultado Abalado não causa Ferimento.
+ ALCANCE 1: Os braços da persongem crescem ou podem se esticar Alcance 1.
 
 
 === Vantagens Sociais<def:vantagem_social>
 
-AMEAÇADOR
-REQUISITOS: Novato, qualquer um
-dentre Sanguinário, Desagradável, Sem
-Escrúpulos ou Feio.
-A brutalidade nem sempre é uma desvanta-
-gem se você souber como usá-la a seu favor. Ameaçador permite que personagens deem
-um bom uso para sua má aparência ou ati-
-tude ruim, permitindo adicionar +2 em suas
-rolagens de Intimidar.
 
-AGITADOR
-REQUISITOS: Experiente, Espírito d8+
-Personagens com essa característica sabem
-irritar diferentes rivais ao mesmo tempo.
-Uma vez por turno, como ação limitada,
-esta Vantagem permite realizar um Desafio
-social com Intimidar ou Provocar contra
-todos os oponentes em um Modelo Médio
-de Explosão. Os alvos devem poder ver e
-ouvir com clareza para que a instigação
-tenha efeito. Cada defensor resiste ou cede
-à provocação pelo Desafio separadamente.
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Ameaçador*]
+*Requisitos:* Novato, Complicação Sanguinário, Desagradável, Sem Escrúpulos ou Feio.
 
-CATIVAR O AMBIENTE
-REQUISITOS: Novato, Espírito d8+
-As palavras de alguém tão cativante não ins-
-piram apenas aqueles a quem foram dirigidas
-— também inspiram quem mais as ouvir. Uma
-vez por turno, como ação limitada,, você pode
-usar Cativar o Ambiente para rolar um dado
-adicional de perícia quando dá Suporte com
-Persuadir ou Performance. O dado adicional
-proporciona Suporte a qualquer outro aliado
-normalmente e pode ser usado para qualquer
-Característica escolhida. Não precisa ser a
-mesma Característica para ambos os aliados.
-
-CATIVAR A MULTIDÃO
-REQUISITOS: Experiente, Cativar o
-Ambiente
-Como em Cativar o Ambiente, mas adiciona
-um terceiro dado de perícia a sua rolagem de
-Suporte nesta rodada e pode dar Suporte a
-um aliado adicional.
-
-CONEXÕES
-REQUISITOS: Novato
-Existem conexões entre personagens
-e pessoas ou organizações que podem
-oferecer ajuda quando as coisas vão mal.
-Pode ser a máfia, os federais, um sindicato
-ou até mesmo outras pessoas aventureiras.
-Conexões pode ser escolhida mais de
-uma vez, selecionando uma nova facção
-ou contato em cada uma. Uma vez por
-sessão, e assumindo que seja possível
-estabelecer contato, é possível pedir um
-favor às conexões.
-O favor depende da natureza do contato
-(critério do Mestre), mas pode incluir
-um empréstimo, equipamento, algumas
-pessoas para ajudar em uma batalha,
-transporte, informação ou mesmo alguém
-com habilidades importantes que o grupo
-não possui, como hackear ou um grande
-conhecimento acadêmico em alguma área.
-
-CONFIÁVEL
-REQUISITOS: Novato, Espírito d8+
-As pessoas sabem que podem contar com
-alguém Confiável quando precisam de
-ajuda. Concede uma rerrolagem gratuita em
-qualquer rolagem de Suporte.
-
-ELEVAR O MORAL
-REQUISITOS: Novato, Espírito d8+
-Menosprezar ou humilhar rivais também
-pode elevar o espírito dos seus aliados.
-Quando alguém com esta Vantagem faz
-um Desafio bem-sucedido contra qualquer
-oponente, também pode remover o Estado
-Distraído ou Vulnerável (pág. 120) de um
-de seus aliados.
-
-ELO COMUM
-REQUISITOS: Carta Selvagem, Novato,
-Espírito d8+
-Altruístas e líderes que possuem determina-
-ção sabem que a sua maior força geralmente
-vem de seu grupo e se dispõem a dar um
-pouco da sua própria fortuna, destino ou
-sorte para lhes dar suporte.
-Alguém com esta Vantagem pode dar
-seus Benes livremente para qualquer outra
-pessoa com quem possa se comunicar. É
-necessário explicar a forma como acontece,
-de um grito rápido de encorajamento a um
-tapinha das costas.
-
-ENGANADOR
-REQUISITOS: Experiente, Astúcia d8+
-Mentiras, engano e desorientação são um
-recurso para este trapaceiro. Sempre que
-fizer um Desafio de Persuadir ou Provocar,
-escolha se o alvo resiste com Astúcia ou Es-
-pírito.
-
-HUMILHAR
-REQUISITOS: Novato, Provocar d8+
-Quem tem um raciocínio cruel pode destruir
-o ego de rivais com um simples comentário
-ou gesto. Esta vantagem concede uma
-rerrolagem gratuita em Desafios de Provocar.
-
-MANHA
-REQUISITOS: Novato, Astúcia d6+
-Personagens com Manha sabem como
-encontrar um lugar no mercado negro,
-receptar bens roubados, evitar agentes da
-lei do local (ou elementos criminosos!), se
-esconder quando a situação está tensa,
-obter armas ilegais, descobrir que “chefe”
-está contratando capangas ou atividades
-obscuras semelhantes.
-Personagens que têm Manha adicionam
-+2 em rolagens de Intimidar e Persuadir
-feitas para uma Rede de Contatos (veja
-pág. 160) com elementos suspeitos ou
-criminosos. Também adicionam +2 em
-rolagens de Conhecimento Geral tratando
-das atividades infames listadas acima.
-
-OBSTINADO
-REQUISITOS: Novato, Espírito d8+
-Auto-confiança é uma armadura poderosa
-contra quem tenta atacar a vontade deste
-indivíduo. Adicione +2 em seu total quando
-resiste a Desafios com Astúcia ou Espírito.
-
-VONTADE DE FERRO
-REQUISITOS: Experiente, Corajoso,
-Obstinado
-Agora é possível adicionar seu bônus de
-Obstinado para resistir a poderes e negar
-seus efeitos. Vontade de Ferro não se
-acumula com Corajoso, nem se aplica a
-rolagens subsequentes em decorrência de
-poderes como evitar ser Abalado por um
-poder, medo ou afins.
-
-PROVOCADOR
-REQUISITOS: Novato, Provocar d6+
-Personagens que tenham boa astúcia podem
-manipular oponentes, atraindo o foco para
-si mesmos em um confronto para proteger
-quem está a seu lado. Uma vez por turno,
-quando usa Provocar para um Desafio e
-consegue uma ampliação (veja Desafio, pág.
-119), pode usar Provocador em um alvo.
-Além de todos os efeitos normais do
-sucesso e da ampliação, ocorre uma pena-
-lidade de -2 para afetar qualquer outro alvo
-além de quem fez a provocação. Isso se
-acumula com Distraído mas não com outras
-ocorrências de Provocador.
-Provocador dura até que um Curinga
-seja sacado, outra pessoa Provoque o alvo
-ou que o encontro acabe. Provocador pode
-afetar vários alvos e pode ser combinado
-com Agitador (veja pág. 56).
-
-RÉPLICA
-REQUISITOS: Novato, Provocar d6+
-Duelistas verbais que podem rebater os
-"ataques" do combate social de volta aos tolos
-desprevenidos que os lançaram.
-Se uma personagem com Réplica conse-
-guir uma ampliação quando resiste a um
-Desafio de Intimidar e Provocar, o adversário
-fica Distraído.
+A personagem recebe +2 em rolagens de Intimidar.
 
 
-Good Comrades
-Requirements: Novice, Spirit d8+, Persuasion d6+
-The character has tight bonds with their Contacts and is gen-
-erally trusted. They do not require a raise when Networking
-to gain access to “a friend of a friend.” Increased prices for
-wares and/or information still apply, though. Trust only
-gets you so far.
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Agitador*]
+*Requisitos:* Experiente, Espírito d8.
+
+Uma vez por turno, como Ação Limitada, a personagem permite realizar um Desafio com Intimidar ou Provocar contra todos os adversários em um Modelo Médio de Explosão. Os alvos devem poder ver e ouvir com clareza. Cada alvo resiste separadamente.
 
 
-LOST IN THE CROWD
-Requirements: Novice, Stealth d6
-Humans are social animals, you are perhaps a
-bit more social than most. It could be said that
-you utilize your team to the greatest tactical
-advantage, it could also be said that you know
-how to use your allies as cover. Gain a +1 parry
-for every two adjacent allies.
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Bons Camaradas*]
+*Requisitos:* Novato, Persuadir d6.
 
-OPPORTUNIST
-Requirements: Seasoned, Spirit d6+
-The character has studied the reactions of others
-and knows what her opponent is going to do
-before they do it. She understands the way
-typical people of various roles react. She gains a
-+1 on opposed tests.
-
-RONIN
-Requirements: Seasoned, Intimidation d10+
-No one can stare down a Ronin. They are
-masters of intimidation and staring into a
-Ronin’s eyes makes even the mightiest warrior’s
-legs weak. Any round that a Ronin succeeds on
-an Intimidation Roll, they receive +2 Parry in
-addition to any other effects of the Intimidation
-until their next turn.
+A personagem paga como custo adicional somente 10% dos Pontos de Logística realocados no meio de uma Operação (ao invés dos 20% usuais).
 
 
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Cativar o Ambiente (1)*]
+*Requisitos:* Novato, Espírito d8.
 
+Uma vez por turno, como Ação Limitada, a personagem pode rolar um dado adicional de Perícia quando dá Suporte com Persuadir ou Performance. O dado adicional proporciona Suporte a qualquer outro aliado normalmente e pode ser usado para qualquer Característica escolhida. Não precisa ser a mesma Característica para ambos os aliados.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Cativar o Ambiente (2)*]
+*Requisitos:* Experiente, Vantagem Cativar o Ambiente (1).
+
+A personagem adicionar um terceiro dado de Perícia a sua rolagem de Suporte nesta rodada e pode dar Suporte a um aliado adicional.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Conexões*]
+*Requisitos:* Novato.
+
+Uma vez por sessão, e assumindo que seja possível estabelecer contato, a personagem pode pedir um favor às conexões. O favor depende da natureza do contato (critério do Diretor), mas pode incluir um empréstimo, equipamento, algumas pessoas para ajudar em uma batalha, transporte, informação ou mesmo alguém com habilidades importantes que o grupo não possui, como hackear ou um grande conhecimento acadêmico em alguma área. Pode-se adquirir esta Vantagem mais de uma vez, adicionando uma nova facção ou contato em cada uma.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Confiável*]
+*Requisitos:* Novato, Espírito d8.
+
+A personagem ganha uma rerrolagem gratuita em qualquer rolagem de Suporte.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Elevar o Moral*]
+*Requisitos:* Novato, Espírito d8.
+
+Se a personagem for bem-sucedida em um Desafio contra um adversário, também pode remover a condição de Distraído ou Vulnerável de um de seus aliados.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Elo Comum*]
+*Requisitos:* Novato, Espírito d8.
+
+A personagem pode dar seus Benes livremente para qualquer aliado com quem possa se comunicar.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Enganador*]
+*Requisitos:* Experiente, Astúcia d8.
+
+Ao iniciar um Desafio de Persuadir ou Provocar, a personagem escolhe se o alvo resiste com Astúcia ou Espírito.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Estratégia da Tensão*]
+*Requisitos:* Experiente, Intimidar d10.
+
+Se a personagem for bem-sucedida em um Desafio de Intimidação, então ganha +2 de Aparar contra o alvo até o fim do seu próximo turno. A Vantagem pode afetar vários alvos e pode ser combinada com a Vantagem Agitador.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Humilhar*]
+*Requisitos:* Novato, Provocar d8.
+
+A personagem ganha uma rerrolagem gratuita em Desafios de Provocar.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Humor Mórbido* #sym.mercury]
+*Requisitos:* Novato, Provocar d6.
+
+A personagem pode usar a sua Perícia Provocar ao invés de Espírito em rolagens de Medo. Com uma Ampliação, além dos efeitos usuais, o resultado dá um bônus +1 de Suporte para as rolagens de Medo de todos os aliados dentro de 10 metros nesta rodada. Esse bônus não acumula com outras instâncias da Vantagem Humor Mórbido.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Manha*]
+*Requisitos:* Novato, Astúcia d6.
+
+A personagem recebe +2 em rolagens de Intimidar e Persuadir feitas para uma Rede de Contatos com elementos suspeitos ou criminosos. Também adicionam +2 em rolagens de Conhecimento Geral tratando de atividades criminosas.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Obstinado (1)*]
+*Requisitos:* Novato, Espírito d8.
+
+A personagem aumenta em +2 o total da rolagem quando resiste a Desafios com Astúcia ou Espírito.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Obstinado (2)*]
+*Requisitos:* Experiente, Vantagem Corajoso, Vantagem Obstinado (1).
+
+A personagem aumenta em +2 também o total da rolagem quando resistir a Poderes ou negar seus efeitos com Astúcia ou Espírito. O bônus não se acumula com Corajoso e nem se aplica a rolagens subsequentes em decorrência de Poderes ou Habilidades.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Provocador*]
+*Requisitos:* Novato, Provocar d6.
+
+Uma vez por turno, se a personagem obter uma Ampliação em um Desafio de Provocar, então deixa o alvo Provocado. Além de todos oss efeitos usuais, o alvo recebe uma penalidade de -2 para afetar qualquer outro alvo que não a personagem. Isso se acumula com Distraído, mas não com outras ocorrências da Vantagem Provocador. A condição Provocado dura até que um Curinga seja sacado, outra pessoa Provoque o alvo ou que o encontro acabe. A Vantagem pode afetar vários alvos e pode ser combinada com a Vantagem Agitador.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Réplica*]
+*Requisitos:* Novato, Provocar d6.
+
+Se a personagem conseguir uma Ampliação quando resiste a um Desafio de Intimidar ou Provocar, o adversário fica Distraído.
 
 
 === Vantagens de Liderança<def:vantagem_lideranca>
 
-Raio de Comando: Para se beneficiar
-dessas vantagens, as personagens aliadas
-devem estar dentro de um raio de 5 quadros
-(10 metros). Isso é chamado de "Raio
-de Comando".
+*Raio de Comando:* Para se beneficiar das Vantagens de Liderança, os aliados da personagem devem estar dentro de um raio de 10 metros, chamado de Raio de Comando. O Raio de Comando pode ser ampliado por meio de Vantagens, Equipamentos ou Poderes.
 
-COMANDO
-REQUISITOS: Novato, Astúcia d6+
-Comando é a habilidade básica de dar
-instruções claras e suporte aos aliados no
-calor da batalha. Extras dentro do Raio de
-Comando adicionam +1 para suas rolagens
-de Espírito quando tentam se recuperar do
-Estado Abalado e de Vigor para Atordoado.
 
-PRESENÇA DE COMANDO
-REQUISITOS: Experiente, Comando
-Uma voz firme, comandos eficientes,
-carisma natural ou simplesmente treino
-resultam em um elemento de combate
-mais eficiente. Quem tem esta Vantagem
-tem um Raio de Comando de 10 quadros
-(20 metros).
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Comando (1)* #sym.mercury]
+*Requisitos:* Novato, Astúcia d6, Conhecimento de Batalha d4.
 
-ESTRATEGISTA
-REQUISITOS: Experiente, Astúcia d8+,
-Comando, Conhecimento Batalha d6+
-A personagem tem um talento natural para
-lidar com pequenas unidades táticas e
-frequentemente pode tirar proveito de uma
-mudança rápida de situação.
-Quem tem Estrategista saca uma Carta
-de Ação extra a cada rodada de combate ou
-perseguição — mantida em separado das
-suas próprias cartas. No começo da rodada,
-pode descartá-la ou dá-la a qualquer Extra
-(ou grupo de Extras compartilhando uma
-Carta de Ação) no Raio de Comando. A
-carta é recebida por quem controla tal Extra
-(Mestre ou não) que pode decidir aceitá-la
-e substituir sua Carta de Ação atual, ou
-descartá-la.
+Extras aliados dentro do Raio de Comando adicionam +1 em suas rolagens para se recuperar de Abalado ou Atordoado. Além disso, como uma Ação Limitada, a personagem pode rolar a Perícia Conhecimento de Batalha com penalidade de -2. Com Sucesso, todos os Extras aliados dentro do seu Raio de Comando recebem adicionalmente +1 de Suporte para se recuperar de Abalado ou Atordoado até o fim da rodada. Com Ampliação, o bônus de Suporte aumenta para +2.
 
-MESTRE ESTRATEGISTA
-REQUISITOS: Veterano, Estrategista
-Como o anterior, porém agora recebe
-duas Cartas de Ação extra para distribuir
-a cada rodada.
 
-FERVOR
-REQUISITOS: Veterano, Espírito d8+,
-Comando
-Uma simples frase proferida por grandes
-líderes às vezes pode ter grandes resultados.
-Quem comanda com esta habilidade pode
-inspirar sua tropas a um fervor sanguinário
-bradando um tema, slogan ou outras
-palavras inspiradoras.
-Extras no Raio de Comando adicionam +1
-nas rolagens de dano com Lutar.
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Comando (2)*]
+*Requisitos:* Experiente, Vantagem Comando, Conhecimento de Batalha d6.
 
-INSPIRAR
-REQUISITOS: Experiente, Comando
-Líderes excepcionais inspiram aqueles
-ao seu redor a grandes feitos de valor e
-determinação. Uma vez por turno, essa
-habilidade permite rolar sua perícia
-Conhecimento Batalha para dar Suporte
-a um tipo de rolagem de Característica e
-aplicar a quaisquer Extras aliados no Raio de
-Comando. Um líder pode prover Suporte
-a todos os ataques com Atirar no raio, por
-exemplo, ou todas as rolagens de Espírito
-para se recuperarem de Abalado.
-Inspirar é uma ação limitada e requer
-algum tipo de comunicação com aqueles
-que pretende afetar.
+A personagem aumenta o seu Raio de Comando para 20 metros.
 
-LÍDER NATO
-REQUISITOS: Experiente, Espírito d8+,
-Comando
-Esta liderança provou seu valor várias vezes,
-ganhando o respeito de todas as pessoas que
-lutam ao seu lado.
-Todas as Vantagens de Liderança que o
-texto diz se aplicarem apenas a Extras agora
-também se aplicam a Cartas Selvagens.
 
-MANTENHAM A FORMAÇÃO!
-REQUISITOS: Experiente, Astúcia d8+,
-Comando
-Mantenham a Formação! fortalece a vontade
-de Extras sob este comando, adicionando +1
-em sua Resistência.
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Estrategista (1)*]
+*Requisitos:* Experiente, Vantagem Comando (1), Astúcia d8, Conhecimento de Batalha d6.
 
-LÍDER DE EQUIPE
-REQUISITOS: Experiente, Comando, Elo
-Comum, Líder Nato
-Líderes de Equipe são excelentes em fazer as
-pessoas trabalharem juntas como as engre-
-nagens lubrificadas de uma máquina. Com
-esta Vantagem, todos os aliados em seu Raio
-de Comando (veja Vantagens de Liderança
-em Savage Worlds Edição Aventura) podem
-trocar seus Benes como se todos tivessem a
-Vantagem Elo Comum.
+A personagem saca uma Carta de Ação extra a cada rodada de combate ou Perseguição — mantida em separado das suas próprias cartas. No começo da rodada, pode descartá-la ou dá-la a qualquer Extra (ou grupo de Extras compartilhando uma Carta de Ação) no Raio de Comando. A carta é recebida por quem controla tal Extra (Mestre ou não) que pode decidir aceitá-la e substituir sua Carta de Ação atual, ou descartá-la.
 
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Estrategista (2)*]
+*Requisitos:* Veterano, Vantagem Estrategista (1), Conhecimento de Batalha d8.
+
+A personagem recebe duas Cartas de Ação extra para distribuir a cada rodada.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Fervor* #sym.mercury]
+*Requisitos:* Veterano, Vantagem Comando (1), Conhecimento de Batalha d8.
+
+Extras aliados no Raio de Comando adicionam +1 nas rolagens de dano com Atletismo, Atirar ou Lutar. Além disso, como uma Ação Limitada, a personagem pode dar Suporte com Conhecimento Batalha para rolagens de dano e aplicar a quaisquer Extras aliados no Raio de Comando. Esse bônus não acumula com outras instâncias da Vantagem Fervor.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Inspirar* #sym.mercury]
+*Requisitos:* Experiente, Vantagem Comando (1), Conhecimento de Batalha d6.
+
+Uma vez por turno, a personagem pode dar Suporte com Conhecimento Batalha a um tipo de rolagem de Característica e aplicar a quaisquer Extras aliados no Raio de Comando. Inspirar é uma Ação Limitada e requer algum tipo de comunicação com aqueles que pretende afetar.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Líder de Equipe*]
+*Requisitos:* Experiente, Vantagem Comando (1), Vantagem Elo Comum, Vantagem Líder Nato.
+
+Todos os aliados no Raio de Comando da personagem podem trocar seus Benes como se todos tivessem a Vantagem Elo Comum.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Líder Nato*]
+*Requisitos:* Experiente, Vantagem Comando (1), Espírito d8.
+
+Todas as Vantagens de Liderança que se aplicarem apenas a Extras aliados agora também se aplicam a Cartas Selvagens aliados.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Mantenham a Formação!* #sym.mercury]
+*Requisitos:* Experiente, Vantagem Comando (1), Astúcia d8.
+
+Extras aliados no Raio de Comando ganham +1 de Resistência e em rolagens para resistir Desafios de Intimidar ou Provocar.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Momento de Virada*]
+*Requisitos:* Experiente, Vantagem Comando (1), Conhecimento de Batalha d8.
+
+Se a personagem ou um Extra aliado dentro do seu Raio de Comando sacar um Curinga, então todos os demais ganham +1 em todas as rolagens de Características ou dano nesta rodada.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Ordem-unida*]
+*Requisitos:* Novato, Vantagem Comando (1), Conhecimento de Batalha d6.
+
+Como uma Ação Limitada, a personagem pode rolar sua Perícia Conhecimento de Batalha. Com Sucesso, todos os Extras aliados dentro do seu Raio de Comando aumentam o seu Movimentação em 2 e ganham uma rerrolagem gratuita do seu dado de Corrida. Com Ampliação, também ignoram até 2 pontos de penalidade devido à Corrida nesta rodada.
 
 
 === Vantagens Profissionais<def:vantagem_profissional>
 
-ACROBATA
-REQUISITOS: Novato, Agilidade d8+,
-Atletismo d8+
-Acrobatas ganham uma rerrolagem gratuita
-em Atletismo que envolva equilíbrio,
-acrobacias ou agarrões. Não afeta rolagens
-para interromper ações, escalar, nadar ou
-arremessar.
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Acrobata (1)*]
+*Requisitos:* Novato, Agilidade d8, Atletismo d8.
 
-ADAPTAÇÃO GRAVITACIONAL
-REQUISITOS: Novato, Agilidade d6+
-Você sabe como operar em diferentes gravi-
-dades. Você ignora a penalidade de -2 para
-Agilidade e perícias baseadas em Agilidade
-ao agir em uma gravidade diferente da sua
-(veja Gravidade na p. 91).
-
-COMBATENTE ACROBATA
-REQUISITOS: Experiente, Acrobata
-Desde que estejam cientes, possam se
-mover e não sofram penalidades por
-Sobrecarga ou Força Mínima, ataques
-desferidos contra Combatentes Acrobatas
-são feitos com –1.
-
-ÁS
-REQUISITOS: Novato, Agilidade d8+
-Ases são pilotos e motoristas que têm uma
-afinidade especial com seu carro, barco,
-avião ou outro veículo. Ignoram dois pontos
-por penalidades para qualquer rolagem de
-Navegar, Dirigir ou Pilotar e podem gastar
-Benes para Absorver dano para qualquer
-veículo que eles controlem ou comandem
-usando a perícia apropriada entre Navegar,
-Dirigir ou Pilotar em vez de Vigor. Cada
-sucesso e ampliação negam um Ferimento.
-
-ASSASSINO
-REQUISITOS: Novato, Agilidade d8+,
-Lutar d6+, Furtividade d8+
-São personagens com treinamento para
-matar quaisquer oponentes, por mais fortes
-que sejam. Adicionam +2 em rolagens de
-dano contra rivais em Estado Vulnerável, ou
-quando usam a manobra Finalização.
-
-ATAQUE FURTIVO
-REQUISITOS: Experiente, Assas-
-sino
-O bônus de +2 da Vantagem As-
-sassino é substituído por um d6,
-que pode gerar Ases como de
-costume. Isso se aplica a ata-
-ques de Atletismo (arremes-
-sar), Lutar ou Atirar.
-
-ATAQUE FURTIVO APRIMORADO
-REQUISITOS:
- Ve t e r a n o ,
-Ataque Furtivo
-O bônus de Ataque Fur-
-tivo da personagem agora
-também se aplica se o ini-
-migo estiver Distraído.
+A personagem ganha uma rerrolagem gratuita em Atletismo que envolva equilíbrio, acrobacias ou agarrões. Não afeta rolagens para interromper ações, escalar, nadar ou arremessar.
 
 
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Acrobata (2)*]
+*Requisitos:* Experiente, Vantagem Acrobata (1).
 
-CONTROLE FINO
-REQUISITOS: Novato, Navegar d4+ ou Diri-
-gir d4+ ou Pilotar d4+
-Alguns pilotos aprenderam como extrair o
-melhor de cargueiros volumosos e transpor-
-tes desajeitados. Eles ignoram até 2 pontos
-de penalidades de Manobrabilidade.
+Se a personagem conseguir se mover e não sofrer penalidades por Sobrecarga ou Força Mínima, rolagens de Ataques desferidos contra ela são feitos com uma penalidade de –1.
 
 
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Adaptação Gravitacional*]
+*Requisitos:* Novato, Agilidade d6.
 
-ERUDITO
-REQUISITOS: Novato, Pesquisar d8+
-Mestres inteligentes, estudantes que se dedi-
-cam ou entusiastas informais gastam muito
-tempo e energia pesquisando sobre campos
-específicos. Tornam-se especialistas nesses
-campos e raramente falham ao responder
-questões em suas áreas de especialização.
-Escolha uma das perícias a seguir:
-Conhecimento Acadêmico, Conhecimento
-Batalha, Ocultismo, Ciência ou uma perícia
-de “conhecimento” baseada em Astúcia
-permitida no seu cenário e adicione +2 ao
-total quando elas forem usadas. Esta Vantagem pode ser escolhida diversas
-vezes se aplicada a perícias diferentes.
-
-EXOCIENTISTA
-REQUISITOS: Novato, Ciência d8+
-Este intelectual estudou profundamente
-princípios científicos exóticos e os usa facil-
-mente. Você ignora até 2 pontos de penali-
-dades por equipamentos muito avançados,
-muito alienígenas ou muito primitivos em
-comparação com a tecnologia padrão do
-cenário.
-
-FITA ADESIVA E CHICLETE
-REQUISITOS: Experiente, Consertar d8+
-Você sabe como redirecionar energia, co-
-locar fita adesiva e manter um veículo em
-movimento sob pressão. Como uma ação
-limitada, pode fazer um rolagem de Con-
-sertar para remover o status Distraído ou
-Vulnerável de um veículo. Com uma am-
-pliação, pode remover ambos.
-
-HACKER SOB PRESSÃO
-REQUISITOS: Novato, Hackear d8+
-Esta personagem está acostumada a codifi-
-car sob alta pressão e a lidar com os sistemas
-mais protegidos. Ela ganha uma rerrola-
-gem gratuita quando falhar em um teste de
-Hackear. Também pode ignorar o conselho sobre fazer rolagens repetitivas de Suporte
-ou Desafio se estiver usando Hackear para
-controlar o ambiente local (e tiver a habili-
-dade de se conectar a ele).
+A personagem ignora a penalidade de -2 para Agilidade e perícias baseadas em Agilidade ao agir em uma gravidade diferente da sua.
 
 
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Ás (1)*]
+*Requisitos:* Novato, Agilidade d8, Dirigir d4 ou Navegar d4 ou Pilotar d4.
 
-INVESTIGADOR
-REQUISITOS: Novato, Astúcia d8+,
-Pesquisar d8+
-Tais profissionais passam bastante tempo
-pesquisando lendas antigas, angariando
-informações nas ruas ou deduzindo
-mistérios diabólicos. Podem trabalhar como
-detetives particulares, pesquisar magia em
-um mundo de fantasia, ou estar lecionando
-em universidades quando seus espíritos
-inquisitivos os levam a esbarrar em “Coisas
-Que o Homem Não Deveria Saber”.
-Adicione +2 em rolagens de Pesquisar
-e Perceber feitas para buscar papéis
-importantes em uma mesa, olhar pilhas de
-correspondência inútil atrás de algo digno
-de nota, ou notar itens escondidos em meio
-a montes de lixo ou detritos.
-
-LADRÃO
-REQUISITOS: Novato, Agilidade d8+,
-Furtividade d6+, Ladinagem d6+
-Tais personagens são especialistas em
-enganação, traição e acrobacias e podem ser
-imprescindíveis onde armadilhas precisam
-ser detectadas, muros escalados e trancas
-arrombadas.
-Sabem como usar saliências em muros e
-beirais em janelas para escalar os prédios
-mais altos, correndo pelas ruas e vielas como
-gatos. Adicione +1 em rolagens de Atletismo
-feitas para escalar em áreas urbanas.
-Também podem usar as áreas escuras entre
-a iluminação das cidades para ocultar seus
-movimentos e adicionam +1 para rolagens
-de Furtividade em ambientes urbanos.
-Por fim, são obviamente adeptos da
-Ladinagem em si, adicionando +1 a essas
-rolagens em todas as circunstâncias.
-
-MANOBRAS EVASIVAS
-REQUISITOS: Veterano, Ás
-Você corre em círculos ao redor de seus opo-
-nentes. Esta Vantagem só pode ser usada
-quando a personagem estiver operando um
-veículo. No início de uma rodada, depois que
-todos tiverem recebido Cartas de Ação e todas
-as Vantagens, Benes e outras habilidades (ex-
-ceto poderes) tiverem sido contabilizados, a
-personagem pode gastar um Bene para trocar
-sua Carta de Ação com a de qualquer veículo
-inimigo no encontro (ou grupo, se vários veí-
-culos estiverem agindo em uma única carta).
-
-MATEIRO
-REQUISITOS: Novato, Espírito d6+,
-Sobrevivência d8+
-Mateiros são rangers, batedores e caçadores
-que se sentem mais em casa na natureza do
-que em áreas urbanas. Eles são rastreadores
-e batedores habilidosos e sabem como viver
-da terra por meses. Mateiros somam +2 nas rolagens de
-Sobrevivência e Furtividade feitas na
-natureza (mas não em cidades, em ruínas
-ou no subterrâneo).
-
-MCGYVER
-REQUISITOS: Novato, Astúcia d6+,
-Perceber d8+, Consertar d6+
-McGyvers podem improvisar um
-dispositivo a partir de recursos comuns
-quando surgir a necessidade. Com alguns
-itens simples podem fazer uma rolagem de
-Consertar para criar armas improvisadas,
-explosivos ou ferramentas que duram até
-que sejam usadas ou até o fim do encontro
-(critério do Mestre). Isso leva um turno
-inteiro e eles não podem se mover ou
-realizar quaisquer outras ações enquanto
-estão construindo o dispositivo.
-Uma falha indica que o dispositivo não
-fica pronto. Uma Falha Crítica significa que
-eles não têm os materiais certos e não podem
-criar o dispositivo neste encontro.
-Sucesso cria um explosivo menor (Dano
-2d4 explosivo em um Modelo Pequeno de
-Explosão), uma arma de projétil de tiro
-único tipo uma “zip gun” (Distância 5/10/20,
-Dano 2d6), uma jangada, fonte elétrica, etc.
-Uma ampliação cria um explosivo
-maior (Dano 2d6 em um Modelo Médio
-de Explosão ou 2d4 em um Grande), uma
-arma de combate à distância melhor (cinco
-tiros, 2d8 de dano, Distância 10/20/40), uma
-jangada mais estável, uma bateria mais
-potente, etc.
-A qualidade ou poder da criação fica
-completamente a critério do Mestre, a
-criatividade deve ser recompensada, par-
-ticularmente nas situações mais difíceis e
-dramáticas.
-
-PAU PRA TODA OBRA
-REQUISITOS: Novato, Astúcia d10+
-Devido a sua escolaridade avançada,
-aprendizagem através dos livros, programas
-de computador para aprimoramento de
-perícia ou apenas uma percepção intuitiva
-incrível, esta figura tem um talento para
-aprender perícias na hora. Poucas são as
-coisas que não consegue descobrir com um
-pouco de tempo e uma pitada de sorte.
-A personagem faz uma rolagem de
-Astúcia como uma ação depois de observar
-ou estudar algum assunto. Ela ganha um
-d4 na perícia relevante com um sucesso ou
-um d6 com uma ampliação. Se falhar ou
-quiser tentar uma ampliação, pode tentar
-novamente depois de uma hora de estudo,
-tentativa e erro ou imersão. Isso dura até que
-a personagem tente aprender um assunto
-diferente, seja bem-sucedida ou não.
-
-PILOTO ATIRADOR
-REQUISITOS: Experiente, Ás
-A personagem ignora a penalidade de Ações
-Múltiplas por fazer uma rolagem de Nave-
-gar, Dirigir ou Pilotar e realizar outra ação
-na mesma rodada. Esta Vantagem é essencial
-para pilotos de caças de tripulação única que
-precisem manobrar e atacar no mesmo turno.
+A personagem ignora até 2 pontos de penalidades para qualquer rolagem de Navegar, Dirigir ou Pilotar e podem gastar
+Benes para Absorver dano para qualquer veículo que eles controlem ou comandem usando a perícia apropriada entre Navegar, Dirigir ou Pilotar em vez de Vigor. Cada Sucesso ou Ampliação negam um Ferimento.
 
 
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Ás (2)*]
+*Requisitos:* Experiente, Ás (1).
 
-SENHOR CONSERTA TUDO
-REQUISITOS: Novato, Consertar d8+
-Esta habilidade soma +2 em rolagens de
-Consertar. Com uma ampliação, ela diminui
-à metade o tempo normalmente requerido
-para se consertar algo. Isso significa que se
-um Conserto em particular diz que uma
-ampliação diminui o tempo à metade, um
-Senhor Conserta Tudo pode finalizá-lo em
-um quarto do tempo com uma ampliação.
-
-SOLDADO
-REQUISITOS: Novato, Força d6+,
-Vigor d6+
-Soldados profissionais se acostumam
-a carregar muito peso e a suportar
-condições difíceis. Depois de alguns dias se
-acostumando com seu equipamento (critério
-do Mestre), podem tratar sua Força como
-um tipo de dado maior quando determinam
-Sobrecarga (pág. 77) e Força Mínima para
-usar armaduras, armas e equipamento
-sem uma penalidade (pág. 76) — isso se
-acumula com a Vantagem Musculoso.
-Também ganham uma rerrolagem gratuita
-em rolagens de Vigor feitas para se evitar
-perigos ambientais (veja Perigos, pág. 142).
+A personagem ignora a penalidade de Ações Múltiplas por fazer uma rolagem de Navegar, Dirigir ou Pilotar e realizar outra Ação na mesma rodada.
 
 
-CURANDEIRO
-REQUISITOS: Novato, Espírito d8+
-Quem conta com esta Vantagem adiciona +2
-em todas as rolagens de Curar, seja natural
-ou mágica.
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Ás (3)*]
+*Requisitos:* Veterano, Vantagem Ás (2).
+
+No início de uma rodada, depois que todos tiverem recebido Cartas de Ação e todas as Vantagens, Benes e outras Habilidades (exceto Poderes) tiverem sido contabilizados, a personagem pode gastar um Bene para trocar sua Carta de Ação com a de qualquer veículo adversário no encontro (ou grupo, se vários veículos estiverem agindo em uma única carta). Esta Vantagem só pode ser usada quando a personagem estiver operando um veículo.
 
 
-CUTTER
-Requirements: Seasoned, Hacking d8+, Hacker
-You have broad familiarity of exploits common to all
-Intrusion Defense Systems and use that knowledge to
-great effect. You may ignore 2 points of penalties—or
-gain a +1 bonus if there are no penalties—to Hacking
-rolls when attempting to gain access to a computer
-system. This bonus does not apply after you have
-accessed the system.
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Assassino (1)*]
+*Requisitos:* Novato, Agilidade d8, Lutar d6, Furtividade d8.
 
-GHOST
-Requirements: Veteran, Hacking d10, Hacker
-They call you a ghost because you’re adept at covering
-your tracks after you’ve completed your hacks. You
-gain a +2 bonus to Hacking skill rolls when attempting
-to securely log out of a system.
+A personagem adiciona +2 em rolagens de dano contra alvo Vulnerável, ou quando usam a manobra Finalização.
 
-MACRO
-Prerequisite: Hacker, Smarts d8, Hacking
-(Programming) d8
-You are able to program macros; short scripts that
-collate hacking commands and allow you to use them
-Character Creation
-all at once. At Seasoned Rank, a macro reduces Multi-
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Assassino (2)*]
+*Requisitos:* Experiente, Vantagem Assassino (1).
+
+O bônus é substituído por +1d6 de dano, que pode gerar Ases como de costume.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Assassino (3)*]
+*Requisitos:* Veterano, Vantagem Assassino (2).
+
+O bônus também é aplicado se o alvo estiver Distraído.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Controle Fino*]
+*Requisitos:* Novato, Dirigir d4 ou Navegar d4 ou Pilotar d4.
+
+A personagem ignora até 2 pontos de penalidade de Manobrabilidade.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Erudito*]
+*Requisitos:* Novato, Pesquisar d8.
+
+Escolha uma Perícia entre Conhecimento Acadêmico, Conhecimento de Batalha, Ocultismo ou Ciência. A personagem ganhaa +2 nas rolagens da Perícia. Pode-se adquirir esta Vantagem mais de uma vez, escolhendo uma nova Perícia.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Exocientista*]
+*Requisitos:* Novato, Ciência d8.
+
+A personagem ignora até 2 pontos de penalidades por equipamentos muito avançados, muito alienígenas ou muito primitivos em comparação com a tecnologia padrão do cenário.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Fita Adesiva e Chiclete*]
+*Requisitos:* Experiente, Consertar d8.
+
+Como uma Ação Limitada, a personagem pode fazer um rolagem de Consertar para remover o status Distraído ou Vulnerável de um veículo. Com uma Ampliação, pode remover ambos.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Hacker sob Pressão*]
+*Requisitos:* Novato, Hackear d8.
+
+A personagem ganha uma rerrolagem gratuita quando falhar em um teste de Hackear. Também pode ignorar o conselho sobre fazer rolagens repetitivas de Suporte ou Desafio se estiver usando Hackear para controlar o ambiente local (e tiver a habilidade de se conectar a ele).
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Investigador* #sym.mercury]
+*Requisitos:* Novato, Astúcia d8, Pesquisar d8.
+
+A personagem adiciona +2 em rolagens de Pesquisar e Perceber feitas para buscar papéis importantes em uma mesa, olhar pilhas de correspondência inútil atrás de algo digno de nota, ou notar itens escondidos em meio a montes de lixo ou detritos. Também se aplica em rolagens de Minerar Dados e Identificar o Sinal ou Rede.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Ladrão* #sym.mercury]
+*Requisitos:* Novato, Agilidade d6, Furtividade d6, Ladinagem d6.
+
+A personagem adiciona +1 em rolagens de Atletismo (mobilidade), Furtividade, Ladinagem e Sobrevivência em áreas urbanas.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Mateiro*]
+*Requisitos:* Novato, Espírito d6, Sobrevivência d8.
+
+A personagem ganha +2 nas rolagens de Sobrevivência e Furtividade feitas na natureza (mas não em cidades, em ruínas ou no subterrâneo).
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Pau Pra Toda Obra*]
+*Requisitos:* Novato, Astúcia d10.
+
+A personagem faz uma rolagem de Astúcia como uma Aação depois de observar ou estudar algum assunto. Ela ganha um d4 na Perícia relevante com um Sucesso ou um d6 com uma Ampliação. Se Falhar ou quiser tentar Ama ampliação, pode tentar novamente depois de uma hora de estudo, tentativa e erro ou imersão. Isso dura até que a personagem tente aprender um assunto diferente, seja bem-sucedida ou não.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Senhor Conserta Tudo*]
+*Requisitos:* Novato, Consertar d8.
+
+A personagemm soma +2 em rolagens de Consertar. Com uma Ampliação, ela diminui à metade o tempo normalmente requerido para se consertar algo.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Soldado*]
+*Requisitos:* Novato, Força d6, Vigor d6.
+
+Depois de alguns dias se acostumando com seu equipamento (critério do Diretor), a personagem pode tratar sua Força como um tipo de dado maior quando determinam Sobrecarga e Força Mínima para usar armaduras, armas e equipamento sem uma penalidade — isso se acumula com a Vantagem Musculoso. Também ganham uma rerrolagem gratuita em rolagens de Vigor feitas para se evitar perigos ambientais.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Curandeiro*]
+*Requisitos:* Novato, Espírito d8, Curar d6.
+
+A personagem adiciona +2 em todas as rolagens de Curar, seja a Perícia ou o Poder.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Hacker (1)*]
+*Requisitos:* Novato, Astúcia d6, Hacking d6.
+
+A personagem recebe +2 em rolagens de Hacking e +1 de Resistência contra ICE. Além disso, uma vez por sessão, pode gastar 1 Bene para automaticamente ser bem-sucedida em Saída Segura.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Hacker (2)*]
+*Requisitos:* Experiente, Vantagem Hacker (1), Hacking d8.
+
+A personagem ganha +1 em Hacking ou ignora até 2 pontos de penalidade nas rolagens de Hacking para invadir sistemas eletrônicos. Esse bônus não se aplica nas Ações de Manipulação de Sistemas Eletrônicos.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Hacker (3)*]
+*Requisitos:* Veterano, Vantagem Hacker (2), Hacking d10.
+
+A personagem recebe +2 em Hacking quando Saíndo de Sistemas Eletrônicos.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Macro*]
+*Requisitos:* Experiente, Vantagem Hacker (1), Astúcia d8, Hacking d8.
+
+At Seasoned Rank, a macro reduces Multi-
 Action Penalties by 1 for up to two actions. At Heroic
 rank, a macro reduces multi-action penalties by 2 for
 up to three actions.
+
 
 BIO–HUNTER
 Requirements: Novice, Fighting d6+, Research d6+,
@@ -2656,30 +1891,6 @@ can also repair damaged implants.
 +2 to Repair (Cybernetics) rolls when attempting
 to fix or install cybernetic implants.
 
-HACKER
-Requirements: Novice, Smarts d6, Hacking d6
-As a hacker, you are committed to learning
-everything you can about the science (or art) of
-cracking into secure systems. Your skills give
-you an edge in many situations, whether you
-are using your TAP to shut down an opponent’s
-Cybertech, or when you use a hacking rig to
-invade corporate mainframes.
-You gain a +2 to Hacking skill rolls and you
-may also spend a Benny to automatically
-succeed on a Hacking roll to log out of a system.
-This may only be used once per game session.
-You may also choose one of the following benefits.
-Program Specialist: If you are using the
-Programs Plugin, you gain the use of programs
-and begin play with two programs of your choice.
-You must meet the requirements to use the
-program, however. Hacking is the skill you use
-to launch your programs. You may obtain more
-programs by choosing the “New Power” Edge.
-Hard Hat Hacker: If using the Bring the Pain
-plugin you get +1 Toughness to resist Intrusion
-Countermeasures.
 
 
 MIRACLE WORKER
@@ -2772,6 +1983,8 @@ Naturais (pode gerar um Ás).
 Chi não gasto é perdido no fim
 do encontro.
 
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Noção do Perigo (1)* #sym.mercury]
+*Requisitos:* Novato, Astúcia d8, Perceber d6.
 NOÇÃO DO PERIGO
 REQUISITOS: Novato
 Esta pessoa pode sentir quando alguma
@@ -2793,17 +2006,34 @@ Perceber, o adversário não consegue uma
 Finalização contra ela.
 
 
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Noção do Perigo (2)*]
+*Requisitos:* Experiente, Vantagem Antecedente Arcano (Psiônico), Vantagem Noção do Perigo (1).
+
+Uma vez por cena, a personagem pode usar uma Ativação de Poder com penalidade de -2 como uma Reação Livre contra um perigo súbito ou inesperado contra si ou algum aliado dentro de um raio do seu dado de Astúcia em metros. Os Poderes que podem ser usados com essa Vantagem são:
+
+- *Gerais:* Deflexão, Dissipar, Lampejo, Proteção, Proteção Arcana, Santuário, Teleporte.
+- *Telecinese:* Barreira, Bolha, Levitar, Proteção Ambiental.
+- *Biocinese:* Andar nas Paredes, Invisibilidade, Mudança de Forma, Voar.
+- *Telepatia:* Confusão, Contra-Ataque Mental, Isca, Medo.
+- *PES:* Fantasma na Máquina, Intagibilidade, Parar o Tempo, Previsão.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Noção do Perigo (3)*]
+*Requisitos:* Veterano, Vantagem Antecedente Arcano (PES), Vantagem Noção do Perigo (2).
+
+Uma vez por cena, se a personagem ou um aliado dentro de um raio do seu dado de Astúcia em metros sofrer ao menos 1 Ferimento, então a personagem pode gastar um Bene e forçar a rerrolagem da Ação que ensejou o Ferimento do alvo (p.e. um Ataque ou a Ativação de um Poder). O alvo recebe +2 no Aparar, Resistência e em qualquer rolagem para evitar o desfecho anterior.
+
 
 #heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Ciber-monge*]
-*Requisitos:* Novato, Vantagem Artista Marcial, Agilidade $d 6$, Pontos de Implante $4$.
+*Requisitos:* Novato, Vantagem Artista Marcial, Agilidade d6, Pontos de Implante 4.
 
-O ciber-monge é capaz de Ultrapassar o Limite [@def:ultrapassar_limite] dos seus implantes cibernéticos por uma ou mais rodadas adicionais sem ter que fazer a rolagem para evitar o acúmulo de Fadiga, a depender de seu Estágio. Quando Novato, Ultrapssar o Limite dura por $2$ rodadas; em Veterano, $3$ rodadas; e em Lendário, $4$ rodadas.
+O ciber-monge é capaz de Ultrapassar o Limite [@def:ultrapassar_limite] dos seus implantes cibernéticos por uma ou mais rodadas adicionais sem ter que fazer a rolagem para evitar o acúmulo de Fadiga, a depender de seu Estágio. Quando Novato, Ultrapssar o Limite dura por 2 rodadas; em Veterano, 3 rodadas; e em Lendário, 4 rodadas.
 
 
 #heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Mestre Cibernético*]
 *Requisitos:* Veterano, Vantagem Ciber-monge, Vantagem Chi.
 
-O ciber-monge ganha $1$ Chi adicional por encontro.
+O ciber-monge ganha 1 Chi adicional por encontro.
 
 
 IMPROVED CHI
@@ -2910,9 +2140,9 @@ normalmente exija uma
 oficina, doca etc.
 
 #heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Fantasma na Máquina*]
-*Requisitos:* Lendário, Espírito $d 10$, Vigor $d 10$.
+*Requisitos:* Lendário, Espírito d10, Vigor d10.
 
-O número de Pontos de Implante aumenta em $2$.
+O número de Pontos de Implante aumenta em 2.
 
 
 
@@ -3815,6 +3045,221 @@ No início de cada rodada, todos os envolvidos sorteiam uma Carta de Ação de I
 #heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Exemplo da Fase de Perseguição*]
 
 EM DESENVOLVIMENTO
+
+== Ambientes Extremos<def:ambiente_extremo>
+
+=== Atmosfera<def:atmosfera>
+
+Atmosfera descreve a composição química
+do gás ou líquido de um planeta. A maio-
+ria das principais formas de vida respira
+nitrogênio, oxigênio ou uma mistura dos
+dois. Saber que tipo de atmosfera um pla-
+neta contém e se o ar é respirável ou não é
+literalmente uma questão de vida ou morte.
+R ESPIRÁVEL
+Atmosferas semelhantes à da Terra são con-
+sideradas “normais” ou Respiráveis e não
+apresentam efeitos especiais. Personagens
+podem sobreviver sem equipamento espe-
+cial.
+R AREFEITA
+O ar tem os elementos necessários para a
+vida, mas não em quantidade suficiente.
+Personagens devem fazer uma rolagem de
+Vigor a cada quatro horas passadas no ar.
+Subtraia 2 da rolagem para oxigênio escas-
+so, até um máximo de 4 para uma mistura
+extremamente rarefeita. Além disso, é im-
+possível respirar. É possível prender a res-
+piração por um número de rodadas igual a
+2 + Vigor, então fazer uma rolagem de Vi-
+gor a cada rodada ou receber Fadiga, que
+pode levar à Incapacitação e inconsciência
+por 2d6 horas. Vítimas recuperam um nível
+de Fadiga após uma hora de descanso, ou
+após apenas 10 minutos de descanso com
+um aparelho de respiração.
+Atmosfera Respirável torna-se rarefeita a
+cerca de 1.500 metros acima do nível do mar.
+As rolagens são feitas em -2 a 3.000 metros
+de altitude e -4 acima de 4.500 metros.
+P ERIGOSA
+O conteúdo gasoso dessas atmosferas não
+suporta vida humana, independentemente
+da pressão. Elas podem ser ricas em dióxido
+de carbono ou compostas de gases mais pri-
+mitivos, como metano, hidrogênio e amô-
+nia, como as de Júpiter e outros gigantes
+gasosos.
+Aqueles sem equipamento de respiração
+devem testar Vigor a cada rodada (ou mi-
+Fausto Marques Pinheiro JuniorRegras De Ambientação
+nuto ou hora para ambientes menos tóxi-
+cos, conforme determinado pelo Mestre) ou
+receberão Fadiga que pode levar à morte.
+A recuperação só é possível quando a per-
+sonagem receber ar respirável, e um nível
+de Fadiga é recuperado a cada 10 minutos.
+TÓXICA
+As atmosferas mais nocivas são compostas
+de monóxido de carbono, enxofre ou com-
+postos ativamente venenosos. Qualquer
+pessoa que não esteja em um traje espacial
+selado deve fazer uma rolagem de Vigor a
+cada rodada ou fica Atordoada e sofre um
+Ferimento até morrer ou conseguir sair do
+ambiente de alguma forma.
+
+=== Gravidade<def:gravidade>
+
+As personagens jogadoras podem visitar
+tudo, desde mundos de alta gravidade até
+naves espaciais à deriva. Abaixo estão os
+efeitos do jogo para esses ambientes.
+Todos os indivíduos sofrem alguma de-
+sorientação física em gravidades diferentes
+das quais estão acostumados. Isso inflige
+uma penalidade de -2 em Agilidade e rola-
+gens de perícias baseadas em Agilidade até
+que se adaptem (veja acima). Aqueles com
+a Vantagem Adaptação Gravitacional (. 30)
+sempre ignoram essa penalidade.
+Personagens também recebem um bônus
+de Força, Movimentação e habilidade de
+salto em planetas com gravidade mais baixa,
+e o inverso naqueles com gravidade mais
+alta, conforme mostrado na tabela Efeitos
+Gravitacionais.
+
+EFEITOS GRAVITACIONAIS
+GRAVIDADE
+ SALTO
+ FOR
+ MOV.
+Superpesada
+ ×0,5
+ -2
+ -4
+Pesada
+ ×0,5
+ -1
+ -2
+Normal
+ —
+ —
+ —
+Baixa
+ ×2
+ +1
+ +2
+Zero-G
+Veja a seguir
+ +2
+ +4
+
+Movimento e combate em gravidade zero
+são especialmente complicados devido ao
+impulso e à desorientação. Personagens que
+rolarem uma Falha Crítica em uma rolagem
+de Característica física enquanto operam
+em Gravidade Zero perdem o controle e
+caem. É possível se recuperar fazendo uma
+rolagem de Agilidade como uma ação livre
+em qualquer turno subsequente, supondo
+que tenham alguma maneira de se estabi-
+lizar. Uma personagem caindo fica em Es-
+tado Distraído e não pode se recuperar até
+parar de cair.
+Personagens que saltarem de uma plata-
+forma estável impulsionam-se a uma Movi-
+mentação igual à sua Força em quadros (no
+mapa de combate) por rodada até entrarem
+em contato com um objeto maior ou aplica-
+rem impulso de outra fonte. Ataques físi-
+cos e tiros de armas de fogo (exceto lasers
+e girofoguetes) empurram o atirador para
+trás 1 quadro (dois metros) de distância da
+explosão, e 2 quadros (quatro metros) com
+armas de grande calibre ou altas rolagens
+de dano corpo a corpo, a critério do Mestre.
+
+
+=== Pressão<def:pressao>
+
+VÁCUO
+Vácuo contém pouco ou nenhum ar ou at-
+mosfera, o que significa que a maioria dos
+seres orgânicos precisa respirar por meios
+artificiais (como trajes espaciais). A falta de
+atmosfera também significa que a pressão
+é extremamente baixa ou inexistente. Isso
+faz com que os vasos sanguíneos explodam
+e os pulmões se rompam. Se uma persona-
+gem não tiver um traje selado (ou se estiver
+violado), é necessário fazer uma rolagem de
+Vigor a cada rodada ou sofrerá um Ferimen-
+to por descompressão.
+
+BAIXA
+A Pressão Baixa pode causar trauma físico à
+medida que os vasos sanguíneos se expan-
+dem e se rompem. Seres vivos precisam de
+trajes espaciais pressurizados para operar
+com segurança em tal ambiente. Qualquer
+violação do traje força o indivíduo a fazer
+uma rolagem de Vigor a cada minuto para
+evitar receber um nível de Fadiga. Isso pode
+levar a morte. A vítima recupera um nível
+de fadiga a cada 10 minutos se retornar à
+pressão padrão.
+
+ALTA
+Atmosferas densas são quase tão difíceis de
+respirar quanto atmosferas rarefeitas. Seres
+vivos devem usar algum tipo de aparelho
+de respiração ou fazer uma rolagem de Vi-
+gor a cada hora. Falha resulta em Fadiga
+que pode levar à Incapacitação, mas não
+morte. A vítima recupera um nível de Fa-
+diga a cada 10 minutos se retornar à pressão
+padrão.
+
+ESMAGAMENTO
+Sob esta pressão, veículos e pessoas devem
+resistir à força exercida pela atmosfera ou
+implodem. Qualquer coisa com um bônus
+de Resistência de +4 ou +4 de Armadura Pe-
+sada pode sobreviver; qualquer outra coisa
+sofre um Ferimento a cada rodada enquan-
+to estiver exposta à pressão.
+
+
+=== Adaptação<def:ambiente_extremo_adaptacao>
+
+As personagens podem se adaptar a dife-
+rentes atmosferas, gravidades e condições
+de pressão ao longo do tempo. A adaptação
+leva uma semana de exposição constante a
+esse ambiente, ou menos (apenas um dia)
+com treinamento intenso, exposição prévia
+ou atividade especial (a critério do Mestre).
+Uma vez adaptadas, reduza a penalida-
+de associada à condição em 2. Assim, para
+gravidade, o -2 em Agilidade e rolagens de
+perícias baseadas em Agilidade cai para 0.
+Para uma Atmosfera Rarefeita, uma penali-
+dade de -4 na rolagem de Vigor cai para -2,
+e assim por diante.
+Após a adaptação, a condição se torna o
+novo “normal” da personagem, não impor-
+tando o ambiente nativo, até que se adapte
+ao seu antigo normal (ou a outro tipo). As-
+sim, personagens que se adaptam à nova
+gravidade sofrem uma penalidade de -2
+quando retornam à gravidade normal, um
+ser acostumado à baixa pressão trata a Pres-
+são Padrão como Alta, e assim por diante.
 
 == Micro-climas<def:microclima>
 
