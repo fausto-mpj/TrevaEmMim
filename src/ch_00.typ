@@ -214,83 +214,543 @@ Hecate. Sua forma preferida de interação é a oferenda.
 
 = Regras
 
-== Estados
+
+
+== Ações<def:acao>
+
+A personagem realiza ao menos 1 Ação em toda rodada, no turno determinado por sua Carta de Ação. A personagem pode se Mover e realizar outra Ação a qualquer momento do seu Movimento, sem penalidades. Ações mais complexas como acender uma tocha ou procurar um item pequeno em uma mochila podem requerer um valor aleatório de tempo (como 1d6 rodadas ou ao critério do Diretor).
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.penta.filled Ação Limitada*]<def:acao_limitada>
+
+A personagem só pode realizar uma Ação Limitada em seu turno, quer sejam a mesma Ação ou diferentes.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.penta.filled Ação Livre*]<def:acao_livre>
+
+A personagem pode realizar várias Ações Livres simultaneamente dentro e fora do seu turno. Algumas Ações Livres ocorrem automaticamente no começo do turno da personagem e só podem ser tentadas uma vez naquele turno, como Recuperar. Outras Ações Livres podem ocorrer fora do turno da personagem, como Resistir ou Reagir, que podem surgir múltiplas vezes quando a situação demandar. Penalidades por Ações Múltiplas não se aplicam a Ações Livres. Ações Livres nunca infligem penalidades em outras ações e nem contam no limite de 3 Ações por turno.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.penta.filled Ação Livre Limitada*]<def:acao_livre_limitada>
+
+A personagem só pode realizar uma Ação Livre Limitada em seu turno, quer sejam a mesma Ação ou diferentes.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.penta.filled Ação Múltipla*]<def:acao_multipla>
+
+A personagem pode realizar até 3 Ações em seu turno. Cada Ação adicional além da primeira inflige uma penalidade de -2 a todas as Ações feitas naquele turno. Cartas Selvagens rolam o seu Dado Selvagem em cada uma das Ações. Todas as Ações devem ser declaradas no início do turno e antes que qualquer dado seja rolado. As penalidades permanecem mesmo que uma Ação posterior não aconteça. Uma personagem pode realizar Ações Múltiplas em diferentes pontos do seu Movimento.
+
+
+#heading(level: 3, numbering: (..,it) => "Ação " + str(it) + ".")[*Absorver*]<def:acao_absorver>
+- *Tipo:* Ação Livre
+
+Ação Livre. A personagem pode gastar 1 Bene para fazer 1 Absorver contra uma fonte de dano que causaria Ferimento. Para tal, deve rolar Vigor. Com Sucesso e para cada Ampliação, reduz-se em 1 o número de Ferimentos sofridos por essa fonte de dano. Caso consiga Absorver todos os Ferimentos causados pela fonte, então também remove #link(<def:estado_abalado>)[Abalado].
+
+
+#heading(level: 3, numbering: (..,it) => "Ação " + str(it) + ".")[*Agarrar*]<def:acao_agarrar>
+- *Tipo:* Ação
+
+Ação. 
+
+#heading(level: 3, numbering: (..,it) => "Ação " + str(it) + ".")[*Aguardar*]<def:acao_aguardar>
+- *Tipo:* Especial
+
+Especial. A personagem fica Aguardando. Aguardar faz com que o seu turno inteiro seja resolvido em outro momento, escolhido a qualquer tempo pela personagem. Em um mesmo turno, a personagem não pode realizar parcialmente algumas de suas Ações e Aguardar com as restantes, ainda que sejam Ações Livres.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Interromper Ações*]<def:acao_aguardar_interromper>
+
+Se uma personagem Aguardando quiser interromper uma Ação (incluindo a de rivais que também estão Aguardando), ela e o alvo fazem rolagens resistidas de Atletismo. Quem tirar o maior resultado age primeiro. No caso raro de um empate, as ações são simultâneas. Se a personagem falhar em interromper, ela deixa de estar Aguardando, mas ganha um turno depois que seu adversário terminar o seu. Ela pode realizar quaisquer ações que quiser quando for seu turno — ela não fica atrelada ao que estava tentando fazer quando falhou em interromper.
+
+
+#heading(level: 3, numbering: (..,it) => "Ação " + str(it) + ".")[*Apoiar*]<def:acao_apoiar>
+- *Tipo:* Ação
+
+Às vezes, personagens podem querer cooperar
+ou ajudar um aliado em uma tarefa. Se for o caso,
+e o Mestre decidir que é possível, personagens
+dando suporte rolam a perícia relevante (na
+sua ação se o jogo estiver divido em rodadas)
+e declaram a qual das Características dos seus
+aliados estão tentando dar Suporte.
+Sucesso concede ao aliado +1 ao total de
+uma Característica nesta rodada e +2 com uma
+ampliação. Uma Falha Crítica na rolagem de
+suporte subtrai 2 do total da ação — às vezes,
+uma ajuda extra pode acabar atrapalhando!
+Remova todos os bônus por Suporte no
+fim do turno de quem os recebeu, mesmo
+que não tenham sido usados (talvez
+realizando uma ação diferente daquela para
+qual recebeu Suporte).
+O bônus máximo para todas as rolagens
+de Suporte é de +4. Testes de Força são uma
+exceção e não têm um bônus máximo, já que
+mais músculos sempre podem lidar com
+mais massa.
+O grupo deve usar sua criatividade
+quando fizer rolagens de Suporte. Um
+aventureiro com Sobrevivência, por exem-
+plo, pode fazer uma rolagem para encontrar
+ervas úteis para outra pessoa tentando um
+teste de Curar, ou uma exploradora galática
+com Ciência pode calcular os vetores de atra-
+ção gravitacional que ajudam um aliado a
+fazer uma rolagem de Pilotar complicada.
+Encorajamento (uma rolagem de Persuadir)
+como “Você consegue!” ou “Fique esperto!”
+são perfeitamente aceitáveis, mas perde a efe-
+tividade se for repetido (critério do Mestre).
+
+A vantagem em fazer uma rolagem de
+Suporte em vez de um Desafio é ajudar
+alguém e evitar uma rolagem resistida mais
+difícil no Desafio (mesmo narrativamente
+deve ser uma rolagem resistida).
+
+
+#heading(level: 3, numbering: (..,it) => "Ação " + str(it) + ".")[*Atacar*]<def:acao_atacar>
+- *Tipo:* Ação
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Ataque com Mão Inábil*]<def:acao_atacar_inabil>
+
+A personagem sofre uma penalidade de -2 quando realizar Ações que exigem boa coordenação mão-olho como Atirar ou Lutar com a sua a mão inábil. Armas empunhadas com a mão inábil não somam seu bônus de Aparar a menos que a personagem tenha a Vantagem Ambidestro.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Tamanho e Escala*]<def:acao_atacar_tamanho>
+
+Quando criaturas de Escalas diferentes
+se atacam, a criatura menor soma a
+diferença entre a sua Escala e a do alvo
+em seus ataques. Uma fada Minúscula
+(modificador de Escala -6), por exemplo,
+soma +10 para disparar um raio em um
+dragão Enorme (+4).
+A criatura maior subtrai a diferença dos
+seus ataques.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Manobra: Ataque Localizado*]<def:acao_atacar_local>
+
+Quando realizar ataques localizados, use
+a Escala do alvo, não da criatura.
+
+
+#heading(level: 4, numbering: (..,it) => "Subtipo " + str(it) + ".")[*Atacar no Corpo-a-Corpo*]<def:acao_atacar_corpo>
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.hexa.filled Agrupar*]<def:acao_atacar_agrupar>
+
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.hexa.filled Armas Improvisadas*]<def:acao_atacar_improvisada>
+
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.hexa.filled Armas Naturais*]<def:acao_atacar_natural>
+
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.hexa.filled Dano Não-Letal*]<def:acao_atacar_naoletal>
+
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.hexa.filled Duas Armas*]<def:acao_atacar_armas>
+
+
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.hexa.filled Manobra: Ataque Desesperado*]<def:acao_atacar_desesperado>
+
+A personagem adiciona +2 ou +4 a qualquer Ataque com Lutar e subtrai o dobro da mesma quantidade de seu dano se atingir. Isso pode ser determinado por Ataque (antes de rolar) e não pode ser combinado com Ataque Selvagem ou com Ataque de Toque.
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.hexa.filled Manobra: Ataque de Toque*]<def:acao_atacar_toque>
+
+A personagem adiciona +2 em Lutar se simplesmente deseja tocar no adversário.
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.hexa.filled Manobra: Ataque Selvagem*]<def:acao_atacar_selvagem>
+
+A personagem adiciona +2 aos Ataques de Lutar e nas rolagens de dano resultantes, mas a deixa Vulnerável até o fim do seu próximo turno. Ataques Selvagens podem ser usados com ataques múltiplos, como em Ações Múltiplas ou Vantagens Frenesi e Varredura.
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.hexa.filled Manobra: Frenesi*]<def:acao_atacar_frenesi>
+
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.hexa.filled Manobra: Varredura*]<def:acao_atacar_varredura>
+
+
+
+
+#heading(level: 4, numbering: (..,it) => "Subtipo " + str(it) + ".")[*Atacar à Distância*]<def:acao_atacar_distancia>
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.hexa.filled Armas de Combate à Distância em Corpo-a-Corpo*]<def:acao_atacar_engajado>
+
+A personagem pode disparar armas de combate à distância quando Engajada com algumas ressalvas:
+
+- Só pode usar Poderes ou armas de uma mão (como uma arma de fogo do tamanho de uma pistola) quando Engajada. Além disso, a Dificuldade é o Aparar do alvo.
+
+- Se atacar um alvo não-adjacente com a arma de combate à distância enquanto estiver Engajada, a personagem se torna Vulnerável até o fim do seu próximo turno.
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.hexa.filled Arma Guiada*]<def:acao_atacar_guiada>
+
+Armas Guiadas são disparadas usando
+Eletrônica em vez de Atirar. Elas ignoram 2
+pontos de penalidades de Distância ou Co-
+bertura, mas, de resto, usam todas as regras
+padrão para ataques à distância.
+Se atingirem, os alvos que estiverem cien-
+tes do ataque recebem uma rolagem de Eva-
+são para evitá-los (os veículos fazem testes
+de manobra com -2).
+
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.hexa.filled Atirando Corpo-a-Corpo*]<def:acao_atacar_engajado>
+
+A personagem ao disparar em um alvo Engajado não-adjacente, pode acertar Espectadores Inocentes.
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.hexa.filled Cadência de Tiro*]<def:acao_atacar_cadencia>
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.hexa.filled Distância*]<def:acao_atacar_distancia>
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.hexa.filled Espectadores Inocentes*]<def:acao_atacar_espectadores>
+
+
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.hexa.filled Plataforma Instável*]<def:acao_atacar_plataforma>
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.hexa.filled Recuo*]<def:acao_atacar_recuo>
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.hexa.filled Velocidade*]<def:acao_atacar_velocidade>
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.hexa.filled Manobra: Disparo Duplo*]<def:acao_atacar_disparo_duplo>
+- *Requisito:* Vantagem Disparo Duplo (1)
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.hexa.filled Manobra: Disparo Rápido*]<def:acao_atacar_disparo_rapido>
+- *Requisito:* Vantagem Disparo Rápido (1)
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.hexa.filled Manobra: Rajada de Três Balas*]<def:acao_atacar_rajada>
+- *Requisito:* 
+
+
+
+#heading(level: 3, numbering: (..,it) => "Ação " + str(it) + ".")[*Ativar Poder*]<def:acao_ativar>
+- *Requisito:* Vantagem Antecedente Arcano (Psiônico)
+- *Tipo:* Ação
+
+
+
+#heading(level: 3, numbering: (..,it) => "Ação " + str(it) + ".")[*Defender*]<def:acao_defender>
+- *Tipo:* Ação Limitada
+
+Ação Limitada. A personagem aumenta em +4 seu Aparar e não pode realizar Ações Múltiplas neste turno. É permitido se Mover, mas não Correr. O bônus dura até o começo do seu próximo turno.
+
+
+#heading(level: 3, numbering: (..,it) => "Ação " + str(it) + ".")[*Derrubar*]<def:acao_derrubar>
+- *Tipo:* Ação
+
+
+
+#heading(level: 3, numbering: (..,it) => "Ação " + str(it) + ".")[*Desafiar*]<def:acao_desafiar>
+- *Tipo:* Ação
+
+
+
+#heading(level: 3, numbering: (..,it) => "Ação " + str(it) + ".")[*Desarmar*]<def:acao_desarmar>
+- *Tipo:* Ação
+
+
+
+#heading(level: 3, numbering: (..,it) => "Ação " + str(it) + ".")[*Desengajar*]<def:acao_desengajar>
+- *Tipo:* Ação Livre
+
+Ação Livre. A personagem que está Engajada pode se Mover para fora do Alcance dos adversários com quem está engajada, no entanto adversários engajados, que não estejam #link(<def:estado_abalado>)[Abalados] ou Atordoados, recebem um Ataque Livre imediato.
+
+
+#heading(level: 3, numbering: (..,it) => "Ação " + str(it) + ".")[*Empurrar*]<def:acao_empurrar>
+- *Tipo:* Ação
+
+
+
+#heading(level: 3, numbering: (..,it) => "Ação " + str(it) + ".")[*Finalizar*]<def:acao_finalizar>
+- *Tipo:* Ação
+
+A Finalização nor-
+malmente acontece de perto, mas o Mestre
+também pode permitir em outras situações
+que considerar apropriadas (atacando com
+um rifle sniper um alvo parado que não
+está ciente, por exemplo).
+A Finalização adiciona +4 às rolagens de
+ataque e dano de qualquer personagem
+contra aquele alvo em uma ação.
+Golpe Nocauteador: Quando um alvo
+recebe, durante a manobra Finalização,
+dano suficiente ou superior ao necessário
+para ficar em Estado Abalado, deve fazer
+um teste de Vigor (com -2 se o ataque foi na
+cabeça) ou é nocauteado.
+Personagens nocauteadas ficam assim
+por cerca de meia hora ou até que o
+Mestre decida que é dramaticamente
+apropriado que acordem. Note que Golpes
+Nocauteadores podem acontecer a partir
+de qualquer tipo de dano, não apenas de
+golpes na cabeça!
+
+
+#heading(level: 3, numbering: (..,it) => "Ação " + str(it) + ".")[*Meditar*]<def:acao_meditar>
+- *Requisito:* Vantagem Antecedente Arcano (Psiônico)
+- *Tipo:* Ação
+
+
+A personagem passa seu turno inteiro Meditando. No seu próximo turno, a personagem ignora até 2 pontos de penalidade ou soma +1 no resultado final de todas as rolagens de Ativar Poder. Se a personagem fizer qualquer outra Ação que não Ativar Poder, o bônus é perdido. Não é permitido Mover, Correr ou realizar qualquer outro Movimento por força própria. É possível Meditar de um veículo trafegando em uma superfície plana ou usando a manobra de Perseguição Manter Firme.
+
+
+#heading(level: 3, numbering: (..,it) => "Ação " + str(it) + ".")[*Mirar*]<def:acao_mirar>
+- *Tipo:* Ação
+
+A personagem passa seu turno inteiro Mirando com uma arma de combate à distância em um alvo em particular. No seu próximo turno, a personagem ignora até 4 pontos de penalidade por Distância, Cobertura, Ataques Localizados, Escala ou Velocidade ou soma +2 no resultado final em sua primeira rolagem de Ataque à Distância com Atirar ou Atletismo (Arremessar). O Ataque à Distância deve ser usado na primeira Ação ou o bônus é perdido. Não é permitido Mover, Correr ou realizar qualquer outro Movimento por força própria. É possível Mirar de um veículo trafegando em uma superfície plana ou usando a manobra de Perseguição Manter Firme.
+
+
+#heading(level: 3, numbering: (..,it) => "Ação " + str(it) + ".")[*Mover*]<def:acao_mover>
+- *Tipo:* Ação Livre
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Manobra: Correr*]<def:acao_mover_correr>
+
+
+
+
+#heading(level: 3, numbering: (..,it) => "Ação " + str(it) + ".")[*Preparar*]<def:acao_preparar>
+- *Tipo:* Ação Livre
+
+
+
+#heading(level: 3, numbering: (..,it) => "Ação " + str(it) + ".")[*Reagir*]<def:acao_reagir>
+- *Tipo:* Ação Livre
+
+Ação Livre. A personagem pode fazer 1 Reação por Ação que a enseje, até o máximo de 3 Reações por turno.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Ataque Livre*]<def:acao_reagir_ataque>
+
+Um Ataque Livre não pode ser modificado por Manobras, exceto mediante Vantagem em contrário, mas é modificados por bônus ou penalidades situacionais (p.e. Agrupar, Vulnerável, Curinga etc.).
+
+
+
+
+
+#heading(level: 3, numbering: (..,it) => "Ação " + str(it) + ".")[*Recarregar*]<def:acao_recarregar>
+- *Tipo:* Ação
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Recarga Rápida*]<def:acao_recarregar_rapido>
+- *Tipo:* Ação Livre Limitada
+
+Se a personagem permanecer Parada até o começo do seu próximo turno, a Recarga Rápida equivale a 2 Ações de Recarregar. Caso contrário, contabiliza como 1 Ação de Recarregar.
+
+
+#heading(level: 3, numbering: (..,it) => "Ação " + str(it) + ".")[*Recuperar (Atributo)*]<def:acao_recuperar>
+- *Tipo:* Ação Livre
+
+Ação Livre. Durante um encontro, deve ser sempre feita no começo do seu turno.
+
+
+#heading(level: 3, numbering: (..,it) => "Ação " + str(it) + ".")[*Resistir (Atributo)*]<def:acao_resistir>
+- *Tipo:* Ação Livre
+
+Ação Livre. A personagem pode fazer 1 Resistir por Ação que a enseje, por um número ilimitado de Ações.
+
+
+#heading(level: 3, numbering: (..,it) => "Ação " + str(it) + ".")[*Suprimir*]<def:acao_suprimir>
+- *Tipo:* Ação
+
+Fogo de Supressão transforma uma arma
+de fogo ou outra arma de disparo rápido
+em um ataque de área. Troca-se a precisão
+por uma saraivada de munição para manter
+os inimigos de cabeça baixa.
+Uma arma deve ser capaz de disparar
+tão rapidamente quanto um revólver e
+não pode ter a necessidade de recarregar
+entre disparos.
+Fogo de Supressão usa três vezes o
+número normal de balas da sua Cadência
+de Tiro (veja pág. 108) e sempre incorre em
+Recuo, independentemente da Cadência
+de Tiro original da arma (a Vantagem Rock
+and Roll!, bipés e tripés anulam o Recuo
+como de costume).
+Para realizar o ataque, coloca-se um
+Modelo Médio de Explosão sobre a matriz
+de combate e então ocorre uma rolagem
+de Atirar (um único dado de Atirar
+independente da Cadência de Tiro — CdT
+entra em Máximo de Baixas, a seguir). Veja
+Distância, Iluminação, Recuo, etc., como de
+costume, para o centro do modelo.
+Depois, compare o total com cada
+alvo no modelo e considere quaisquer
+modificadores que se apliquem a cada um
+(Cobertura, a Vantagem Esquiva, o poder
+deflexão, etc.). Sucesso significa que o alvo
+sofreu Distração e uma ampliação significa
+que foi atingido (bônus de dano por Fogo
+Supressão não se aplicam).
+Máximo de Baixas: Todos os alvos sob o
+modelo podem ficar em Estado Distraído,
+mas fogo de supressão só pode causar dano
+em um número de alvos igual à Cadência
+de Tiro da arma. Quem ataca escolhe
+quais alvos são atingidos em meio às suas
+possíveis escolhas.
+
+
+
+== Estados<def:estado>
 
 Todas as condições aqui.
 
-#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Abalado*]<def:abalado>
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Abalado*]<def:estado_abalado>
+
+A personagem só pode realizar Ações Livres, como #link(<def:acao_mover>)[Mover] (incluindo #link(<def:acao_mover>)[Correr]). No começo do seu turno, a personagem deve tentar #link(<def:acao_resistir>)[Recuperar (Espírito)]. Caso Falhe, continua Abalada. Caso obtenha Sucesso, remove Abalado e pode agir normalmente no turno. É permitido gastar um Bene a qualquer momento para remover Abalado (mesmo que não seja seu turno).
+
+
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Aguardando*]<def:estado_aguardando>
+
+A personagem pode resolver o seu turno mais tarde na rodada. Se uma personagem estiver Aguardando quando uma nova rodada começa, ela não recebe uma nova Carta de Ação, mas pode agir a qualquer momento na rodada que ela escolher, inclusive usando o #link(<def:acao_aguardar_interromper>)[Interromper Ação]. Se a personagem ficar #link(<def:estado_abalado>)[Abalada] ou Atordoada enquanto estiver Aguardando, ela remove o Aguardando e perde o seu turno nesta rodada.
+
+
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Apavorado*]<def:estado_apavorado>
+
+A personagem está #link(<def:estado_abalado>)[Abalada] e deve usar imediatamente sua Movimentação máxima (mais o dado de Corrida) para ficar o mais distante do que ensejou essa condição, mesmo que não seja o seu turno. Enquanto não remover o #link(<def:estado_abalado>)[Abalado], a personagem deve continuar a se distanciar em cada um dos seus turnos subsequentes.
+
+
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Atordoado*]<def:estado_atordoado>
+
+A personagem não pode se Mover ou realizar Ações que não Recuperar (Vigor). Além disso, ela está Distraída até o final do seu próximo turno, Vulnerável e Prostrada enquanto não remover o Atordoado. Com Sucesso no Recuperar (Vigor), a personagem remove Atordoado, mas permanece Vulnerável até o fim do seu próximo turno. Com Ampliação, remove também o Vulnerável ao fim deste turno.
+
+
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Coberto*]<def:estado_coberto>
 
 
 
-#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Atordoado*]<def:atordoado>
 
-
-
-#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Desajustado*]<def:desajustado>
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Desajustado*]<def:estado_desajustado>
 
 Condição associada à Adaptação a diferentes gravidades, atmosferas e condições de pressão.
 
 
-#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Desarmado*]<def:desarmado>
+
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Desarmado*]<def:estado_desarmado>
+
+A personagem não possui uma arma ou escudo Preparados. Adversários engajados no corpo-a-corpo que estejam armados ganham +2 em Lutar nos seus Ataques. Isso não se acumula com o bônus de Finalizar.
+
+
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Distraído*]<def:estado_distraido>
+
+A personagem sofre -2 em todas as rolagens de Característica até o fim do seu próximo turno.
+
+
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Engajado*]<def:estado_engajado>
 
 
 
-#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Distraído*]<def:distraido>
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Enredado*]<def:estado_enredado>
 
 
 
-#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Enredado*]<def:enredado>
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Fatigado*]<def:estado_fatigado>
+
+A personagem sofre -1 de penalidade em todas as rolagens de Características por cada ponto de Fadiga sofrido (até o máximo de -2). Se a personagem acumular 3 pontos de Fadiga, então fica Incapacitada.
+
+
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Ferido*]<def:estado_ferido>
+
+A personagem sofre -1 de penalidade em sua Movimentação e todas as rolagens de Características para cada ponto de Ferimento sofrido (até o máximo de -3). Se a personagem acumular 4 pontos de Ferimento, então fica Incapacitada.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Cura Natural*]
+
+Caso possua Cura Natural, a personagem deve fazer Recuperar (Vigor) a cada 5 dias. Com Sucesso, remove 1 Ferimento. Com Ampliação, remove até 2 Ferimentos. Com Falha Crítica, recebe 1 Ferimento. Esse Ferimento adicional pode deixar a personagem Incapacitada.
 
 
 
-#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Fatigado*]<def:fatigado>
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Furioso*]<def:estado_furioso>
 
 
 
-#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Ferido*]<def:ferido>
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Incapacitado*]<def:estado_incapacitado>
+
+A personagem não pode realizar Ações, mas ainda recebe Carta de Ação pelo resto do encontro. A sua Carta de Ação não pode ser modificada por Vantagens, Complicações ou Poderes. Se a Incapacitação decorrer por Ferimento, a personagem deve fazer 
+
+
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Instigado*]<def:estado_instigado>
 
 
 
-#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Incapacitado*]<def:incapacitado>
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Parado*]<def:estado_parado>
+
+A personagem não usou a Ação Mover neste turno.
+
+
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Preso*]<def:estado_preso>
 
 
 
-#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Preso*]<def:preso>
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Prostrado*]<def:estado_prostrado>
 
 
 
-#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Prostrado*]<def:prostrado>
 
 
 
-#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Provocado*]<def:provocado>
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Queimando*]<def:estado_queimando>
 
 
 
-#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Queimando*]<def:queimando>
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Vulnerável*]<def:estado_vulneravel>
+
+Ações hostis e Ataques contra a personagem são feitos com +2 até o fim do seu próximo turno. Isso não se acumula com o bônus de Finalizar.
+
+
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Sangrando*]<def:estado_sangrando>
 
 
 
-#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Vulnerável*]<def:vulneravel>
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Sobrecarregado*]<def:estado_sobrecarregado>
 
 
 
-#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Sangrando*]<def:sangrando>
+#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Surpreso*]<def:estado_surpreso>
 
-
-
-#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Sobrecarregado*]<def:sobrecarregado>
-
-
-
-#heading(level: 3, numbering: (..,it) => "Estado " + str(it) + ".")[*Surpreso*]<def:surpreso>
-
-
-
-== Manobras
-
-Todos os modificadores de Ação ou Ações aqui.
-
+Quando isso acontece, as personagens
+emboscadoras estão automaticamente
+Aguardando. Ainda assim, distribua cartas
+para o caso de uma delas sacar um Curinga.
+As vítimas do ataque podem fazer uma
+rolagem de Perceber (se já não o fizeram,
+talvez pelos emboscadores estarem se
+esgueirando). Quem obtiver sucesso saca
+cartas normalmente. O restante do grupo não
+recebe uma Carta de Ação e não pode agir na
+primeira rodada do combate.
 
 
 == Ataques de Área<def:ataque_area>
@@ -320,11 +780,6 @@ Paralelepípedo retangular com as faces proximal e distal quadradas de lado com 
 #heading(level: 3, outlined: false, numbering: none)[*#sym.hexa.filled Retirada de Combate Corpo-a-Corpo*]
 
 A Retirada de Combate Corpo-a-Corpo é uma ação intencional, ainda que possa ser compulsória (p.e. por efeito de Medo). Se um personagem é empurrado ou movido à força, então não enseja Ataque Livre.
-
-
-#heading(level: 3, outlined: false, numbering: none)[*#sym.hexa.filled Ataque Livre*]
-
-No máximo 3 Ataques Livres por turno. Um Ataque Livre não pode ser modificado por Manobras, exceto mediante Vantagem em contrário, mas é modificados por bônus ou penalidades situacionais (p.e. Agrupar, Vulnerável, Curinga etc.).
 
 
 #heading(level: 3, outlined: false, numbering: none)[*#sym.hexa.filled Manobra: Agarrar*]
@@ -462,10 +917,4 @@ no say in its resolving, and it never deals any
 damage. Also, it doesn’t benefit from Edges like
 Two-Fisted, Frenzy, or Sweep!
 
-
-
-
-#heading(level: 3, outlined: false, numbering: none)[*#sym.hexa.filled Reação Livre*]
-
-No máximo 1 Reação Livre por Ação que a enseje.
 

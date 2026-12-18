@@ -8,14 +8,78 @@
 
 - Pré-requisito: Astúcia d6
 - Perícia Arcana: Psiônico (Astúcia)
-- Poderes Iniciais: 5, sendo ao menos 1 da especialização.
-- Poderes Disponíveis: Lista geral e da especialização.
+- Poderes Iniciais: 5, sendo ao menos 1 da Especialização.
+- Poderes Disponíveis: Lista geral e da Especialização.
 
 Os seres sencientes que conseguem canalizar o Caos em efeitos extra-físicos são chamados de *psiônicos*. Todos os seus Poderes estão associados a alguma das dimensões de Medo ou Desejo e ressoam a depender do desbalanço presente no ambiente ou alvo. Caso o alvo tenha alcançado o equilíbrio correto da dimensão associada, então qualquer tentativa de afetá-lo pelo Imaterial é dissonante. Nestes casos, a Ordem reage e torna qualquer violação da Fronteira mais difícil de ser efetivada.
 
-Todo psiônico possui a Vantagem Antecedente Arcano (Psiônico). Ao escolher a essa Vantagem, o personagem deve determinar também uma especialização dentre as opções abaixo. Cada especialização psiônica apresenta um conjunto de associação "padrão" para cada um dos tipos de Poderes, ofensivos e defensivos. No entanto, também existem psiônicos que possuem associações próprias para cada um de seus Poderes e toda forma de combinação entre estes extremos. Mecanicamente, cada Poder estabelece como parte da Manifestação necessária dos Poderes, optando entre 1 dimensão de um mesmo aspecto (p.e. Audácia) ou 2 dimensões de aspectos distintos (p.e. Audácia e Anestesia).
+Todo psiônico possui a Vantagem Antecedente Arcano (Psiônico). Ao escolher a essa Vantagem, o personagem deve determinar também uma Especialização [@def:especializacao]. Cada Especialização psiônica apresenta um conjunto de associação "padrão" para cada um dos tipos de Poderes, ofensivos e defensivos. No entanto, também existem psiônicos que possuem associações próprias para cada um de seus Poderes e toda forma de combinação entre estes extremos. Mecanicamente, cada Poder estabelece como parte da Manifestação necessária dos Poderes, optando entre 1 dimensão de um mesmo aspecto (p.e. Audácia) ou 2 dimensões de aspectos distintos (p.e. Audácia e Anestesia).
 
 Na maioria das legislações do sistema solar, psiônicos são submetidos a intenso escrutínio. Toda pessoa com habilidade psiônica deve ser registrada publicamente como tal, tornando-se um psiônico sancionado, sob pena de cometimento de crime. Ser sancionado implica em uma série de restrições e obrigações voltadas para o monitoramento de marcas de Oferendas [@def:liminaridade] e de manifestações extra-físicas. A sanção também é conhecida socialmente como *Coleira*. Um psiônico não-sancionado é automaticamente considerado como evadindo o sancionamento e deve ser detido a qualquer custo.
+
+Independente da Especialização, todo psiônico tem acesso aos Poderes e Vantagens gerais descritos nas Tabelas @table:poder_geral e @table:vantagem_geral.
+
+#let colorizar(name) = table.cell(fill: yellow.darken(10%), text(name));
+
+#let acinzentar(name) = table.cell(fill: gray.lighten(50%), text(name));
+
+#pad(
+  x: 0em,
+  [
+    #figure(
+      table(
+        columns: (1fr, 1fr, 1fr, 1fr),
+        stroke: none,
+        align: left,
+        [Novato], [Experiente], [Veterano], [Heróico],
+        colorizar[Amigo das Feras], acinzentar[Consagrar/Profanar Solo], colorizar[Âncora Planar], acinzentar[],
+        colorizar[Benção], acinzentar[Estase], colorizar[Banir], acinzentar[],
+        colorizar[Deflexão], acinzentar[Lampejo], colorizar[Drenar Pontos de Poder], acinzentar[],
+        colorizar[Detectar/Ocultar Arcano], acinzentar[Teleporte], colorizar[Exorcismo], acinzentar[],
+        colorizar[Dissipar], acinzentar[Visão Distante], colorizar[Suprimir Transformação], acinzentar[],
+        colorizar[Drenar Característica], acinzentar[Zona de Definhamento], colorizar[], acinzentar[],
+        colorizar[Glifo], acinzentar[], colorizar[], acinzentar[],
+        colorizar[Iluminar/Escurecer], acinzentar[], colorizar[], acinzentar[],
+        colorizar[Proteção Arcana], acinzentar[], colorizar[], acinzentar[],
+        colorizar[Proteção], acinzentar[], colorizar[], acinzentar[],
+        colorizar[Remendar/Reforçar], acinzentar[], colorizar[], acinzentar[],
+        colorizar[Santuário], acinzentar[], colorizar[], acinzentar[],
+        colorizar[Som/Silêncio], acinzentar[], colorizar[], acinzentar[],
+        colorizar[Visão Sombria], acinzentar[], colorizar[], acinzentar[],
+      ),
+      caption: [Poderes Psiônicos Gerais],
+    )<table:poder_geral>
+  ]
+)
+
+#pad(
+  x: 0em,
+  [
+    #figure(
+      table(
+        columns: (1fr, 1fr, 1fr, 1fr),
+        stroke: none,
+        align: left,
+        [Novato], [Experiente], [Veterano], [Heróico],
+        colorizar[Aura de Coragem], acinzentar[A Casa está Limpa], colorizar[Maestria Épica], acinzentar[Arquemago],
+        colorizar[Canalizador de Fronteira], acinzentar[A Hora das Bruxas], colorizar[Mago de Batalha], acinzentar[],
+        colorizar[Litania da Fúria], acinzentar[Canalização], colorizar[Metamágica], acinzentar[],
+        colorizar[Mago de Sangue], acinzentar[Concentração], colorizar[], acinzentar[],
+        colorizar[Novos Poderes], acinzentar[Drenar a Alma], colorizar[], acinzentar[],
+        colorizar[Surto de Poder], acinzentar[Esforço Extra], colorizar[], acinzentar[],
+        colorizar[Transferência], acinzentar[Flexibilidade Arcana], colorizar[], acinzentar[],
+        colorizar[], acinzentar[Guerreiro Sagrado/Profano], colorizar[], acinzentar[],
+        colorizar[], acinzentar[Mago], colorizar[], acinzentar[],
+        colorizar[], acinzentar[Mentalista], colorizar[], acinzentar[],
+        colorizar[], acinzentar[Poder Favorito], colorizar[], acinzentar[],
+        colorizar[], acinzentar[Proteção Universal], colorizar[], acinzentar[],
+        colorizar[], acinzentar[Reprovação], colorizar[], acinzentar[],
+        colorizar[], acinzentar[Surto de Fronteira], colorizar[], acinzentar[],
+      ),
+      caption: [Vantagens Psiônicas Gerais],
+    )<table:vantagem_geral>
+  ]
+)
 
 
 === Composição<def:composicao>
@@ -23,30 +87,35 @@ Na maioria das legislações do sistema solar, psiônicos são submetidos a inte
 Os Poderes podem ser combinados para produzir uma única manifestação em uma única rolagem de Ativação ou Ritual. O custo é sempre a soma dos Poderes individuais, acrescidos de +1 para cada Poder adicional depois do primeiro. Dessa forma, o Poder não é uma magia, mas uma mecânica que pode ser combinada e usada para gerar vários efeitos ou magias distintas. Isso não muda o fato da Manifestação básica ser necessária. O Poder de maior custo individual define o aspecto dominante em termos de ressonância.
 
 
+=== Concentração<def:concentracao>
+
+Caso o psiônico obtenha um Sucesso ou uma Falha na rolagem de Ativação simples, ele pode optar por tomar até 2 níveis de Fadiga para melhorar o resultado da rolagem, sendo cada nível de Fadiga responsável por aumentar um passo (p.e. de Falha para Sucesso, ou de Sucesso para Ampliação). Caso a rolagem de Ativação seja oposta, isso se traduz em +4 ou +8 para o resultado final após tomar 1 ou 2 níveis de Fadiga, respectivamente. Para produzir esse efeito, o psiônico precisa abandonar todos os demais Poderes que estejam sendo mantidos no momento da rolagem. Níveis de Fadiga obtidos dessa forma só podem ser reduzidos com descanso profundo, sem manter qualquer Poder e nem atividades leves, por 4 hora. Se o psiônico ficar Incapacitado devido aos níveis de Fadiga, o Poder é ativado antes dele ficar inconsciente. O psiônico que usar essa habilidade ganha 1 ponto de Liminaridade [@def:liminaridade].
+
+
+=== Corrupção<def:corrupcao>
+
+A Falha Crítica na rolagem de Ativação de um Poder é especialmente perigosa para os psiônicos. Além de causar 1 nível de Fadiga e todos os Poderes mantidos serem terminados, ainda causa uma poderosa ruptura na Fronteira. Essa ruptura se manifesta como um grito psíquico centrado no psiônico, seguido por uma distorção do Espaço-Tempo que deixa o ar com uma tonalidade roxa e densa, com as dimensões de um Modelo Grande de Explosão no qual todos os seres senciente sofrem 2d6 de dano que ignora toda e qualquer proteção não-psiônica (p.e. armadura), exceto pela Vantagem Resistência Arcana ou Poderes que protejam especificamente contra energia psíquica. Esse dano psíquico não é oposto pela Resistência dos alvos. Cada alvo faz uma rolagem oposta de Astúcia contra o dano causado e o resultado da rolagem funciona como se fosse sua Resistência para fins de Abalado ou Ferimento. O psiônico que falhou ganha 1 ponto de Liminaridade [@def:liminaridade] automaticamente, adicionado de mais 1 para cada Ferimento efetivamente sofrido com a Corrupção. Níveis de Fadiga obtidos dessa forma só podem ser reduzidos com descanso profundo, sem manter qualquer poder e nem atividades leves, por 4 hora.
+
+
 === Energização<def:energizacao>
 
 Ao invés de usar Pontos de Poder, os personagens com Antecedente Arcano (Psiônico) escolhem o Poder que querem ativar e fazem a rolagem de Ativação. Essa rolagem recebe uma penalidade igual ao custo total do poder em Pontos de Poder (após calcular Limitações ou Modificações) dividido por 2 e arredondado para cima. Sucesso significa que o Poder é ativado e a Ampliação garante os mesmo benefícios usuais. No entanto, a Falha faz com que todos os Poderes mantidos sejam terminados e o personagem fique Abalado. Além do mais valem as seguintes regras:
 
-- *Falha Crítica*. Caso o personagem obtenha na rolagem de Ativação 1 tanto no Dado de Característica quanto no Dado Selvagem ou caso o resultado final da rolagem, após contabilizarem as penalidades, seja menor ou igual a -5, então a Ativação é uma Falha Crítica e incorre em Reação [@def:reacao]. Note que isso só leva em consideração a Ativação, não outras penalidades aplicáveis para acertar alvos com Raio atrás de Cobertura.
+- *Falha Crítica*. Caso a personagem obtenha na rolagem de Ativação 1 tanto no Dado de Característica quanto no Dado Selvagem ou caso o resultado final da rolagem, após contabilizarem as penalidades, seja menor ou igual a -5, então a Ativação é uma Falha Crítica e incorre em Corrupção [@def:corrupcao]. Note que isso só leva em consideração a Ativação, não outras penalidades aplicáveis para acertar alvos com Raio atrás de Cobertura.
 
-- *Manutenção*. O personagem pode manter os Poderes não-instantâneos por quanto tempo quiser, mas cada Poder mantido causa uma penalidade adicional de -1 nas rolagens de Ativação. Poderes compostos contabilizam pelo número de seus componentes individuais.
+- *Manutenção*. A personagem pode manter os Poderes não-instantâneos por quanto tempo quiser, mas cada Poder mantido causa uma penalidade adicional de -1 nas rolagens de Ativação. Poderes compostos contabilizam pelo número de seus componentes individuais.
 
-- *Preparação*. O personagem pode se preparar para a manifestação de seus Poderes ao focar no fluxo do Caos no seu entorno por uma rodada inteira, não podendo se mover ou realizar qualquer ação que não Ação Livre, e nem estar Abalado ou Atordoado. Caso bem-sucedido no preparo, o personagem ignora até 2 pontos de penalidade em todos os Poderes ativados no seu próximo turno. No entanto, se o personagem não realizar nenhuma Ativação no próximo turno, o preparo é perdido.
+- *Meditar*. A personagem pode se preparar para a manifestação de seus Poderes ao focar no fluxo do Caos no seu entorno por uma rodada inteira, não podendo se mover ou realizar qualquer ação que não Ação Livre, e nem estar Abalado ou Atordoado. Caso bem-sucedido, a personagem ignora até 2 pontos de penalidade ou soma +1 no resultado final de todas as rolagens de Ativar Poder no seu próximo turno. No entanto, se a personagem fizer qualquer outra Ação que não Ativar Poder, o bônus é perdido.
 
    
-=== Corrupção<def:corrupcao>
-
-Psiônicos utilizam a energia do Imaterial, o que podem trazer a ruína para seus corpos e mentes. Todos os psiônicos possuem a Complicação Corrupção (SWADE-HC, p.6).
-
-
-=== Reação<def:reacao>
-
-A Falha Crítica na rolagem de Ativação de um Poder é especialmente perigosa para os psiônicos. Além de causar 1 nível de Fadiga e todos os Poderes mantidos serem terminados, ainda causa uma poderosa ruptura na Fronteira. Essa ruptura se manifesta como um grito psíquico centrado no psiônico, seguido por uma distorção do Espaço-Tempo que deixa o ar com uma tonalidade roxa e densa, com as dimensões de um Modelo Grande de Explosão no qual todos os seres senciente sofrem 2d6 de dano que ignora toda e qualquer proteção não-psiônica (p.e. armadura), exceto pela Vantagem Resistência Arcana ou Poderes que protejam especificamente contra energia psíquica. Esse dano psíquico não é oposto pela Resistência dos alvos. Cada alvo faz uma rolagem oposta de Astúcia contra o dano causado e o resultado da rolagem funciona como se fosse sua Resistência para fins de Abalado ou Ferimento. O psiônico que falhou ganha 1 ponto de Liminaridade [@def:liminaridade] automaticamente, adicionado de mais 1 para cada Ferimento efetivamente sofrido com a Reação. Níveis de Fadiga obtidos dessa forma só podem ser reduzidos com descanso profundo, sem manter qualquer poder e nem atividades leves, por 4 hora.
-
-
 === Mentalização<def:mentalizacao>
 
 O uso dos Poderes é um processo mental e não requer que o psiônico fale, de modo que o Poder Silêncio não impede o uso de Poderes. No entanto, ainda é necessário alguns gestos para focar e centrar a vontade do psiônico. Se estiver Preso ou incapaz de usar qualquer uma das mãos, um psiônico ainda pode ativar um Poder, mas com uma penalidade de -2.
+
+
+=== Ondulação Capilar<def:ondulacao>
+
+O uso de Poder causa ondulações capilares de energia que propagam pelo espaço. Sensores permitem identificar usos próximos, mas somente quando não há muita interferência de ondulações mais distantes. Por isso, existem as *Horas das Bruxas* (nascer do sol, meio-dia, pôr-do-sol, meia-noite), em ocorrem ondulações naturais e, em decorrência disso, muitos usuários preferem fazer seus rituais nestes momentos. Quanto mais energia for necessária, maior é a ondulação. Além disso, em Tarefas Dramáticas, caso a carta seja um Curinga, então ocorreu um evento ou uso forte o suficiente nos arredores para causar uma ondulação significativa no local. Sistemas de sensores permitem que se note o uso de Poderes por meio de uma rolagem de Ocultismo, com redutor de -2 quando feito na presença de muita interferência. O TN dessa rolagem é o menor entre a rolagem de Psiônico que gerou o efeito e o valor absoluto da diferença entre o resultado da rolagem e o TN associado. Note que isso é só para a ativação de um Poder. Caso alguém esteja sob efeito de um Poder como Disfarce, a maneira de identificar é via Detectar Arcano. Analogamente, Ocultar Arcano não é capaz de ocultar a ondulação causada pela ativação de um Poder.
 
 
 === Percepção<def:percepcao>
@@ -59,222 +128,9 @@ Psiônicos conseguem sentir mentes sencientes na sua proximidade. Todos os psiô
 Dependendo da ressonância emocional entre um Poder e o entorno do seu alvo, o psiônico recebe um bônus ou uma penalidade na sua Ativação: +2 da rolagem de ativação, se harmônico; ou -1 na rolagem de Ativação, se dissonante. Quando o alvo é senciente, o bônus/penalidade depende do alvo. Quando o alvo não é senciente, o bônus/penalidade depende do ser senciente mais próximo do alvo que não o próprio psiônico dentro de um Modelo Médio de Explosão. Se o ambiente onde o Poder for ativado estiver significativamente carregado com a dimensão associada, o bônus ou penalidade são dobrados.
 
 
-=== Concentração<def:concentracao>
+== Especialização Arcana<def:especializacao>
 
-Caso o psiônico obtenha um Sucesso ou uma Falha na rolagem de Ativação simples, ele pode optar por tomar até 2 níveis de Fadiga para melhorar o resultado da rolagem, sendo cada nível de Fadiga responsável por aumentar um passo (p.e. de Falha para Sucesso, ou de Sucesso para Ampliação). Caso a rolagem de Ativação seja oposta, isso se traduz em +4 ou +8 para o resultado final após tomar 1 ou 2 níveis de Fadiga, respectivamente. Para produzir esse efeito, o psiônico precisa abandonar todos os demais Poderes que estejam sendo mantidos no momento da rolagem. Níveis de Fadiga obtidos dessa forma só podem ser reduzidos com descanso profundo, sem manter qualquer Poder e nem atividades leves, por 4 hora. Se o psiônico ficar Incapacitado devido aos níveis de Fadiga, o Poder é ativado antes dele ficar inconsciente. O psiônico que usar essa habilidade ganha 1 ponto de Liminaridade [@def:liminaridade].
-
-
-=== Ondulação Capilar<def:ondulacao>
-
-O uso de Poder causa ondulações capilares de energia que propagam pelo espaço. Sensores permitem identificar usos próximos, mas somente quando não há muita interferência de ondulações mais distantes. Por isso, existem as *Horas das Bruxas* (nascer do sol, meio-dia, pôr-do-sol, meia-noite), em ocorrem ondulações naturais e, em decorrência disso, muitos usuários preferem fazer seus rituais nestes momentos. Quanto mais energia for necessária, maior é a ondulação. Além disso, em Tarefas Dramáticas, caso a carta seja um Curinga, então ocorreu um evento ou uso forte o suficiente nos arredores para causar uma ondulação significativa no local. Sistemas de sensores permitem que se note o uso de Poderes por meio de uma rolagem de Ocultismo, com redutor de -2 quando feito na presença de muita interferência. O TN dessa rolagem é o menor entre a rolagem de Psiônico que gerou o efeito e o valor absoluto da diferença entre o resultado da rolagem e o TN associado. Note que isso é só para a ativação de um Poder. Caso alguém esteja sob efeito de um Poder como Disfarce, a maneira de identificar é via Detectar Arcano. Analogamente, Ocultar Arcano não é capaz de ocultar a ondulação causada pela ativação de um Poder.
-
-
-=== Especialização<def:especializacao>
-
-Independente da especialização, todo psiônico tem acesso aos Poderes e Vantagens gerais.
-
-#let colorizar(name) = table.cell(fill: yellow.darken(10%), text(name));
-
-#let acinzentar(name) = table.cell(fill: gray.lighten(50%), text(name));
-
-#pad(
-x: 0em,
-  figure(
-    table(
-      columns: (1fr, 1fr, 1fr, 1fr),
-      stroke: none,
-      align: left,
-      [Novato], [Experiente], [Veterano], [Heróico],
-      colorizar[Amigo das Feras], acinzentar[Consagrar/Profanar Solo], colorizar[Âncora Planar], acinzentar[],
-      colorizar[Benção], acinzentar[Estase], colorizar[Banir], acinzentar[],
-      colorizar[Deflexão], acinzentar[Lampejo], colorizar[Drenar Pontos de Poder], acinzentar[],
-      colorizar[Detectar/Ocultar Arcano], acinzentar[Teleporte], colorizar[Exorcismo], acinzentar[],
-      colorizar[Dissipar], acinzentar[Visão Distante], colorizar[Suprimir Transformação], acinzentar[],
-      colorizar[Drenar Característica], acinzentar[Zona de Definhamento], colorizar[], acinzentar[],
-      colorizar[Glifo], acinzentar[], colorizar[], acinzentar[],
-      colorizar[Iluminar/Escurecer], acinzentar[], colorizar[], acinzentar[],
-      colorizar[Proteção Arcana], acinzentar[], colorizar[], acinzentar[],
-      colorizar[Proteção], acinzentar[], colorizar[], acinzentar[],
-      colorizar[Remendar/Reforçar], acinzentar[], colorizar[], acinzentar[],
-      colorizar[Santuário], acinzentar[], colorizar[], acinzentar[],
-      colorizar[Som/Silêncio], acinzentar[], colorizar[], acinzentar[],
-      colorizar[Visão Sombria], acinzentar[], colorizar[], acinzentar[],
-    ),
-    caption: [Poderes Psiônicos Gerais],
-  ),
-)<table:poderes_geral>
-
-
-#pad(
-x: 0em,
-  figure(
-    table(
-      columns: (1fr, 1fr, 1fr, 1fr),
-      stroke: none,
-      align: left,
-      [Novato], [Experiente], [Veterano], [Heróico],
-      colorizar[Aura de Coragem], acinzentar[A Casa está Limpa], colorizar[Maestria Épica], acinzentar[Arquemago],
-      colorizar[Canalizador de Fronteira], acinzentar[A Hora das Bruxas], colorizar[Mago de Batalha], acinzentar[],
-      colorizar[Litania da Fúria], acinzentar[Canalização], colorizar[Metamágica], acinzentar[],
-      colorizar[Mago de Sangue], acinzentar[Concentração], colorizar[], acinzentar[],
-      colorizar[Novos Poderes], acinzentar[Drenar a Alma], colorizar[], acinzentar[],
-      colorizar[Surto de Poder], acinzentar[Esforço Extra], colorizar[], acinzentar[],
-      colorizar[Transferência], acinzentar[Flexibilidade Arcana], colorizar[], acinzentar[],
-      colorizar[], acinzentar[Guerreiro Sagrado/Profano], colorizar[], acinzentar[],
-      colorizar[], acinzentar[Mago], colorizar[], acinzentar[],
-      colorizar[], acinzentar[Mentalista], colorizar[], acinzentar[],
-      colorizar[], acinzentar[Poder Favorito], colorizar[], acinzentar[],
-      colorizar[], acinzentar[Proteção Universal], colorizar[], acinzentar[],
-      colorizar[], acinzentar[Reprovação], colorizar[], acinzentar[],
-      colorizar[], acinzentar[Surto de Fronteira], colorizar[], acinzentar[],
-    ),
-    caption: [Vantagens Psiônicas Gerais],
-  ),
-)<table:vantagens_geral>
-
-- Lista de Poderes:
-  - Novato
-    - Amigo das Feras (_Beast Friend_)
-    - Benção (_Blessing_)
-    - Deflexão (_Deflection_)
-    - Detectar/Ocultar Arcano (_Detect/Conceal Arcana_)
-    - Dissipar (_Dispel_)
-    - Drenar Característica (_Drain Trait_) (TP)
-    - Glifo (_Glyph_) (TP)
-    - Iluminar/Escurecer (_Light/Darkness_)
-    - Proteção Arcana (_Arcane Protection_)
-    - Proteção (_Protection_)
-    - Remendar/Reforçar (_Mend/Reinforce_) (TP)
-    - Santuário (_Sanctuary_) (FC)
-    - Som/Silêncio (_Sound/Silence_)
-    - Visão Sombria (_Darksight_)
-  - Experiente
-    - Consagrar/Profanar Solo (_Consecrate Ground_) (HC)
-    - Estase (_Stasis_) (TP)
-    - Lampejo (_Jaunt_) (PT)
-    - Teleporte (_Teleport_) (SC)
-    - Visão Distante (_Farsight_)
-    - Zona de Definhamento (_Withering Ground_) (TP)
-  - Veterano
-    - Âncora Planar (_Planar Binding_) (FC)
-    - Banir (_Banish_)
-    - Drenar Pontos de Poder (_Drain Power Points_) (\*)
-    - Exorcismo (_Exorcism_) (HC)
-    - Suprimir Transformação (_Suppress Transformation_) (HC)
-
-
-#heading(level: 3, outlined: false)[Telecinese]<def:telecinese>
-
-- *Nomes populares*: Mago; Cão do Inferno; _Kamikaze_; Vader ou Carrie.
-
-
-Telecinese é a capacidade de manipular energia e matéria através da mente. Os telecinestas são o tipo menos controlado e mais socialmente aceito de psiônico, gozando de algum prestígio social. Ainda assim, dificilmente alguém são se sentiria confortável ou seguro na presença de um telecinesta. O respeito que desfrutam advém principalmente do medo e da imagem social do estrago podem fazer quando saem do controle. Telecinestas sancionados majoritariamente trabalham para governos ou corporações nas áreas de segurança e pesquisa, e os poucos que se recusam são mantidos sob constante vigilância.
-
-Telecinestas são divididos de acordo com o seu Elemento primário: Hidromante para Água, Aeromante para Ar, Piromante para Fogo, e Geomante para Terra.
-
-
-#heading(level: 4, outlined: false, numbering: none)[*#sym.penta.filled Sinergia Elemental*]
-
-Escolha um Elemento entre Água (ὕδωρ), Ar (ἀήρ), Fogo (πῦρ) ou Terra (γῆ). Quando a personagem estiver perto de uma fonte significativa do Elemento escolhido da especialização, é possível fazer uma rerrolagem da Perícia Psiônico. Fontes significativas incluem uma fogueira para Fogo, um lago para Agua, ventos fortes para Ar ou pilhas de terra escavada, pedra e afins para Terra (simplesmente ficar no chão, em pedras naturais etc. não é suficiente). Por outro lado, se o Elemento estiver escasso, subtraem 2 de suas rolagens de Ativação. Se o Elemento estiver essencialmente ausente, não poderá ser conjurado.
-
-
-#heading(level: 4, outlined: false, numbering: none)[*#sym.penta.filled Gerenciamento de Massa*]
-
-A personagem trata sua Força como um tipo de dado maior ao determinar Sobrecarga e Força Mínima. Isso se acumula com outras Vantagens que fazem o mesmo, como Soldado e Musculoso.
-
-
-- Ressonância:
-  - Poderes Ofensivos
-    - Medo: Audácia.
-  - Poderes Defensivos
-    - Medo: Covardia.
-
-#pad(
-x: 0em,
-  figure(
-    table(
-      columns: (1fr, 1fr, 1fr, 1fr),
-      stroke: none,
-      align: left,
-      [Novato], [Experiente], [Veterano], [Heróico],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-    ),
-    caption: [Poderes Psiônicos: Telecinese],
-  ),
-)<table:poderes_telecinese>
-
-- Lista de Poderes:
-  - Novato
-    - Avanço (_Rush_) (TP)
-    - Bolha (_Bubble_) (TP)
-    - Devastação (_Havoc_)
-    - Enredar (_Entangle_)
-    - Ferir (_Smite_)
-    - Gancho (_Hook_) (TP)
-    - Gravidade (_Gravitate_) (SC)
-    - Levitar (_Levitate_) (TP)
-    - Manipulação Elemental (_Elemental Manipulation_)
-    - Obstruir (_Impede_) (TP)
-    - Proteção Ambiental (_Environmental Protection_)
-    - Raio (_Bolt_)
-    - Rajada (_Burst_)
-  - Experiente
-    - Aperto Telecinético (_Telekinetic Squeeze_) (SC)
-    - Barreira (_Barrier_)
-    - Campo de Dano (_Damage Field_)
-    - Explosão (_Blast_)
-    - Minas (_Mines_) (TP)
-    - Pilar (_Pillar_) (TP)
-    - Telecinese (_Telekinesis_) (SC)
-    - Tremor (_Tremor_) (TP)
-  - Veterano
-    - Buraco Negro (_Black Hole_) (SC)
-    - Corpo Elemental (_Elemental Body_) (TP)
-
-
-#pad(
-x: 0em,
-  figure(
-    table(
-      columns: (1fr, 1fr, 1fr, 1fr),
-      stroke: none,
-      align: left,
-      [Novato], [Experiente], [Veterano], [Heróico],
-      colorizar[Absorção Elemental], acinzentar[Fúria Infernal], colorizar[], acinzentar[],
-      colorizar[Armadura Infernal], acinzentar[Levantador], colorizar[], acinzentar[],
-      colorizar[Mestre da Gravidade], acinzentar[Maestria Elemental], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-    ),
-    caption: [Vantagens Psiônicas: Telecinese],
-  ),
-)<table:vantagens_telecinese>
-
-
-#heading(level: 3, outlined: false)[Biocinese]<def:biocinese>
+#heading(level: 3)[Biocinese]<def:biocinese>
 
 - *Nomes populares*: Monge; Metamorfo; _Yokai_; Proteu (Πρωτεύς) ou Matinta.
 
@@ -386,7 +242,229 @@ x: 0em,
 )<table:vantagens_biocinese>
 
 
-#heading(level: 3, outlined: false)[Telepatia]<def:telepatia>
+#heading(level: 3)[Percepção Extra-Sensorial (PES)]<def:pes>
+
+- *Nomes populares*: Necromante; Áugure; Navegador; Kardec ou Pítia (Πυθία).
+
+Percepção Extra-Sensorial (PES) é a capacidade de perceber eventos para além da capacidade sensorial ou precognição, projetando a consciência para diferentes pontos no espaço-tempo e permitindo a manipulação de probabilidades. Os clarividentes são os psiônicos sob o maior controle governamental e sofrem um completo desprezo social. Na cultura geral, são vistos como esquisitos e defiladores dos mortos. A principal utilidade dos clarividentes é sua capacidade de usar Teletransporte de modo mais consistente que os demais psiônicos, em especial para lugares distantes ou incertos. Assim, ainda mais que o biocinestas, todo clarividente sancionado trabalha para governos ou corporações, sendo o controle por estes um elemento necessário para o sancionamento. Como são considerados demasiadamente perigosos, então, no caso deles, a recusa da coleira é crime punível com a morte.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.penta.filled A Visão*]
+
+Depois que todas as Cartas de Ação tiverem sido sacadas e resolvidas, a personagem pode gastar um Bene para pegar todas as Cartas de Ação de aliados dispostos e redistribuir como desejar.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.penta.filled Eu Vejo Gente Morta*]
+
+A personagem pode sentir criaturas incorpóreas e invisíveis. Ela age como se estivesse sob os efeitos de Detectar Arcano para fins de Criaturas Invisíveis, rolando sua Perícia Psiônico apenas quando tenta ver através de Ocultar Arcano ou obscurecimentos similares.
+
+
+- Ressonância:
+  - Poderes Ofensivos
+    - Desejo: Licenciosidade.
+  - Poderes Defensivos
+    - Medo: Audácia.
+
+
+#pad(
+x: 0em,
+  figure(
+    table(
+      columns: (1fr, 1fr, 1fr, 1fr),
+      stroke: none,
+      align: left,
+      [Novato], [Experiente], [Veterano], [Heróico],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+    ),
+    caption: [Poderes Psiônicos: Percepção Extra-Sensorial],
+  ),
+)<table:poderes_pes>
+
+- Lista de Poderes:
+  - Novato
+    - Achar Substância (_Find Substance_) (TP)
+    - Controlar Máquina (_Control Machine_) (SC)
+    - Curto-circuito (_Haywire_) (SC)
+    - Localizar (_Locate_) (SC)
+    - Mau Agouro (_Jinx_) (TP)
+    - Sentir Cadaver (_Corpse Sense_) (HC)
+    - Trancar/Destrancar (_Lock/Unlock_) (SC)
+  - Experiente
+    - Adivinhação (_Divination_)
+    - Apodrecer (_Rot_) (PT)
+    - Ferrugem (_Rust_) (TP)
+    - Fortuna (_Fortune_) (TP)
+    - Leitura de Objeto (_Object Reading_) (SC)
+    - Maldição (_Curse_) (FC)
+    - Mortalha da Cova (_Grave Shroud_) (HC) (\*)
+    - Previsão (_Prediction_) (SC)
+    - Sentir Seres (_Sense Beings_) (TP)
+    - Sessão Espírita (_Seance_) (HC)
+    - Vidência (_Scrying_) (SC)
+  - Veterano
+    - Fantasma na Máquina (_Ghost in the Machine_) (SC)
+    - Intagibilidade (_Intangibility_)
+  - Heróico
+    - Parar o Tempo (_Time Stop_) (SC)
+  - Legendário
+    - Desejo (_Wish_)
+
+
+#pad(
+x: 0em,
+  figure(
+    table(
+      columns: (1fr, 1fr, 1fr, 1fr),
+      stroke: none,
+      align: left,
+      [Novato], [Experiente], [Veterano], [Heróico],
+      colorizar[Premonição], acinzentar[Aviso], colorizar[], acinzentar[Mestre do Tempo],
+      colorizar[], acinzentar[Disjuntor], colorizar[], acinzentar[],
+      colorizar[], acinzentar[Mau-olhado], colorizar[], acinzentar[],
+      colorizar[], acinzentar[Reorganizar Tempo], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+    ),
+    caption: [Vantagens Psiônicas: Percepção Extra-Sensorial],
+  ),
+)<table:vantagens_pes>
+
+
+#heading(level: 3)[Telecinese]<def:telecinese>
+
+- *Nomes populares*: Mago; Cão do Inferno; _Kamikaze_; Vader ou Carrie.
+
+
+Telecinese é a capacidade de manipular energia e matéria através da mente. Os telecinestas são o tipo menos controlado e mais socialmente aceito de psiônico, gozando de algum prestígio social. Ainda assim, dificilmente alguém são se sentiria confortável ou seguro na presença de um telecinesta. O respeito que desfrutam advém principalmente do medo e da imagem social do estrago podem fazer quando saem do controle. Telecinestas sancionados majoritariamente trabalham para governos ou corporações nas áreas de segurança e pesquisa, e os poucos que se recusam são mantidos sob constante vigilância.
+
+Telecinestas são divididos de acordo com o seu Elemento primário: Hidromante para Água, Aeromante para Ar, Piromante para Fogo, e Geomante para Terra.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.penta.filled Sinergia Elemental*]
+
+Escolha um Elemento entre Água (ὕδωρ), Ar (ἀήρ), Fogo (πῦρ) ou Terra (γῆ). Quando a personagem estiver perto de uma fonte significativa do Elemento escolhido da especialização, é possível fazer uma rerrolagem da Perícia Psiônico. Fontes significativas incluem uma fogueira para Fogo, um lago para Agua, ventos fortes para Ar ou pilhas de terra escavada, pedra e afins para Terra (simplesmente ficar no chão, em pedras naturais etc. não é suficiente). Por outro lado, se o Elemento estiver escasso, subtraem 2 de suas rolagens de Ativação. Se o Elemento estiver essencialmente ausente, não poderá ser conjurado.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.penta.filled Gerenciamento de Massa*]
+
+A personagem trata sua Força como um tipo de dado maior ao determinar Sobrecarga e Força Mínima. Isso se acumula com outras Vantagens que fazem o mesmo, como Soldado e Musculoso.
+
+
+- Ressonância:
+  - Poderes Ofensivos
+    - Medo: Audácia.
+  - Poderes Defensivos
+    - Medo: Covardia.
+
+#pad(
+x: 0em,
+  figure(
+    table(
+      columns: (1fr, 1fr, 1fr, 1fr),
+      stroke: none,
+      align: left,
+      [Novato], [Experiente], [Veterano], [Heróico],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+    ),
+    caption: [Poderes Psiônicos: Telecinese],
+  ),
+)<table:poderes_telecinese>
+
+- Lista de Poderes:
+  - Novato
+    - Avanço (_Rush_) (TP)
+    - Bolha (_Bubble_) (TP)
+    - Devastação (_Havoc_)
+    - Enredar (_Entangle_)
+    - Ferir (_Smite_)
+    - Gancho (_Hook_) (TP)
+    - Gravidade (_Gravitate_) (SC)
+    - Levitar (_Levitate_) (TP)
+    - Manipulação Elemental (_Elemental Manipulation_)
+    - Obstruir (_Impede_) (TP)
+    - Proteção Ambiental (_Environmental Protection_)
+    - Raio (_Bolt_)
+    - Rajada (_Burst_)
+  - Experiente
+    - Aperto Telecinético (_Telekinetic Squeeze_) (SC)
+    - Barreira (_Barrier_)
+    - Campo de Dano (_Damage Field_)
+    - Explosão (_Blast_)
+    - Minas (_Mines_) (TP)
+    - Pilar (_Pillar_) (TP)
+    - Telecinese (_Telekinesis_) (SC)
+    - Tremor (_Tremor_) (TP)
+  - Veterano
+    - Buraco Negro (_Black Hole_) (SC)
+    - Corpo Elemental (_Elemental Body_) (TP)
+
+
+#pad(
+x: 0em,
+  figure(
+    table(
+      columns: (1fr, 1fr, 1fr, 1fr),
+      stroke: none,
+      align: left,
+      [Novato], [Experiente], [Veterano], [Heróico],
+      colorizar[Absorção Elemental], acinzentar[Fúria Infernal], colorizar[], acinzentar[],
+      colorizar[Armadura Infernal], acinzentar[Levantador], colorizar[], acinzentar[],
+      colorizar[Mestre da Gravidade], acinzentar[Maestria Elemental], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+      colorizar[], acinzentar[], colorizar[], acinzentar[],
+    ),
+    caption: [Vantagens Psiônicas: Telecinese],
+  ),
+)<table:vantagens_telecinese>
+
+
+#heading(level: 3)[Telepatia]<def:telepatia>
 
 - *Nomes populares*: Bardo; Titereiro; Devorador de Mentes; Xavier ou Sereia.
 
@@ -498,117 +576,6 @@ x: 0em,
 )<table:vantagens_telepatia>  
 
 
-#heading(level: 3, outlined: false)[Percepção Extra-Sensorial (PES)]<def:pes>
-
-- *Nomes populares*: Necromante; Áugure; Navegador; Kardec ou Pítia (Πυθία).
-
-Percepção Extra-Sensorial (PES) é a capacidade de perceber eventos para além da capacidade sensorial ou precognição, projetando a consciência para diferentes pontos no espaço-tempo e permitindo a manipulação de probabilidades. Os clarividentes são os psiônicos sob o maior controle governamental e sofrem um completo desprezo social. Na cultura geral, são vistos como esquisitos e defiladores dos mortos. A principal utilidade dos clarividentes é sua capacidade de usar Teletransporte de modo mais consistente que os demais psiônicos, em especial para lugares distantes ou incertos. Assim, ainda mais que o biocinestas, todo clarividente sancionado trabalha para governos ou corporações, sendo o controle por estes um elemento necessário para o sancionamento. Como são considerados demasiadamente perigosos, então, no caso deles, a recusa da coleira é crime punível com a morte.
-
-
-#heading(level: 4, outlined: false, numbering: none)[*#sym.penta.filled A Visão*]
-
-Depois que todas as Cartas de Ação tiverem sido sacadas e resolvidas, a personagem pode gastar um Bene para pegar todas as Cartas de Ação de aliados dispostos e redistribuir como desejar.
-
-
-#heading(level: 4, outlined: false, numbering: none)[*#sym.penta.filled Eu Vejo Gente Morta*]
-
-A personagem pode sentir criaturas incorpóreas e invisíveis. Ela age como se estivesse sob os efeitos de Detectar Arcano para fins de Criaturas Invisíveis, rolando sua Perícia Psiônico apenas quando tenta ver através de Ocultar Arcano ou obscurecimentos similares.
-
-
-- Ressonância:
-  - Poderes Ofensivos
-    - Desejo: Licenciosidade.
-  - Poderes Defensivos
-    - Medo: Audácia.
-
-
-#pad(
-x: 0em,
-  figure(
-    table(
-      columns: (1fr, 1fr, 1fr, 1fr),
-      stroke: none,
-      align: left,
-      [Novato], [Experiente], [Veterano], [Heróico],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-    ),
-    caption: [Poderes Psiônicos: Percepção Extra-Sensorial],
-  ),
-)<table:poderes_pes>
-
-- Lista de Poderes:
-  - Novato
-    - Achar Substância (_Find Substance_) (TP)
-    - Controlar Máquina (_Control Machine_) (SC)
-    - Curto-circuito (_Haywire_) (SC)
-    - Localizar (_Locate_) (SC)
-    - Mau Agouro (_Jinx_) (TP)
-    - Sentir Cadaver (_Corpse Sense_) (HC)
-    - Trancar/Destrancar (_Lock/Unlock_) (SC)
-  - Experiente
-    - Adivinhação (_Divination_)
-    - Apodrecer (_Rot_) (PT)
-    - Ferrugem (_Rust_) (TP)
-    - Fortuna (_Fortune_) (TP)
-    - Leitura de Objeto (_Object Reading_) (SC)
-    - Maldição (_Curse_) (FC)
-    - Mortalha da Cova (_Grave Shroud_) (HC) (\*)
-    - Previsão (_Prediction_) (SC)
-    - Sentir Seres (_Sense Beings_) (TP)
-    - Sessão Espírita (_Seance_) (HC)
-    - Vidência (_Scrying_) (SC)
-  - Veterano
-    - Fantasma na Máquina (_Ghost in the Machine_) (SC)
-    - Intagibilidade (_Intangibility_)
-  - Heróico
-    - Parar o Tempo (_Time Stop_) (SC)
-  - Legendário
-    - Desejo (_Wish_)
-
-
-#pad(
-x: 0em,
-  figure(
-    table(
-      columns: (1fr, 1fr, 1fr, 1fr),
-      stroke: none,
-      align: left,
-      [Novato], [Experiente], [Veterano], [Heróico],
-      colorizar[Premonição], acinzentar[Aviso], colorizar[], acinzentar[Mestre do Tempo],
-      colorizar[], acinzentar[Disjuntor], colorizar[], acinzentar[],
-      colorizar[], acinzentar[Mau-olhado], colorizar[], acinzentar[],
-      colorizar[], acinzentar[Reorganizar Tempo], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-      colorizar[], acinzentar[], colorizar[], acinzentar[],
-    ),
-    caption: [Vantagens Psiônicas: Percepção Extra-Sensorial],
-  ),
-)<table:vantagens_pes>
-
-
 == Liminaridade<def:liminaridade>
 
 Todos os seres sencientes possuem um nível de *Liminaridade* que marca o quão próximo estão das influências do Imaterial. Em casos extremos, um ser senciente pode ser expulso do Material pela Ordem por sua essência estar imiscuída com as energias do Caos. No entanto, o caminho até esse ponto é longo e amplamente perceptível para todos os seres sencientes que interagem com esse ser, dado que a Liminaridade deixa marcas físicas chamadas de *Oferendas*.
@@ -625,7 +592,7 @@ Mecanicamente, todos os personagens ganham Liminaridade ao realizarem algumas a�
 - Criar ou utilizar um artefato do Imaterial;
 - Cruzar a Fronteira;
 - Pegar a Vantagem Antecedente Arcano (Psiônico) e, posteriormente, sempre que aumentar o Estágio;
-- Falhar criticamente na ativação de um Poder;
+- Obter Falha Crítica na Ativação de um Poder ou Ritual;
 - Passar 24 (ou 12) horas em um local com Degradação 3 (ou 4) [@def:degradacao];
 - Presenciar a manifestação física de uma Umbra (p.e. por possessão);
 - Realizar um Ritual [@def:ritual];
@@ -784,7 +751,7 @@ Caso o encontro ocorra com vários Monstros, somente um incorrerá no Teste de M
 
 #heading(level: 4, outlined: false, numbering: none)[*#sym.penta.filled Pesquisa e Familiaridade*]<def:gorgona_pesquisa>
 
-Uma personagem pode se preparar para caçar ou enfrenar Monstros. Durante a fase de Planejamento [@def:operacao], a personagem pode usar uma Preparação para pesquisar sobre uma espécie de Monstro dentro das fontes disponíveis (e.g. arquivos ou bases de dados) por meio de uma rolagem da Perícia Pesquisar limitada pela Perícia Ocultismo. Caso a base de dados não esteja disponível, é possível invadir e minerar dados da base adequada. A Ação de Mineração de Dados [@def:manipulacao_sistema] é igualmente limitada pelo Ocultismo. Com Sucesso, a personagem está Habituada e *Familiarizada* contra aquela espécie de Monstro, ou seja, também pode dar Suporte para o Teste de Medo de seus aliados como uma Reação Livre e sabe a especificação do Tipo [@def:bestiario_tipo] daquele Monstro. Com Ampliação, a personagem também está *Especializada* contra o Monstro, ou seja, uma vez por encontro pode rerolar gratuitamente qualquer Ação ofensiva ou de rastreio contra aquele tipo de Monstro. Essa rerrolagem acumula com a da Vantagem Inimigo Predileto.
+Uma personagem pode se preparar para caçar ou enfrenar Monstros. Durante a fase de Planejamento [@def:operacao], a personagem pode usar uma Preparação para pesquisar sobre uma espécie de Monstro dentro das fontes disponíveis (e.g. arquivos ou bases de dados) por meio de uma rolagem da Perícia Pesquisar limitada pela Perícia Ocultismo. Caso a base de dados não esteja disponível, é possível invadir e minerar dados da base adequada. A Ação de Mineração de Dados [@def:manipulacao_sistema] é igualmente limitada pelo Ocultismo. Com Sucesso, a personagem está Habituada e *Familiarizada* contra aquela espécie de Monstro, ou seja, também pode dar Suporte para o Teste de Medo de seus aliados como uma Reação e sabe a especificação do Tipo [@def:bestiario_tipo] daquele Monstro. Com Ampliação, a personagem também está *Especializada* contra o Monstro, ou seja, uma vez por encontro pode rerolar gratuitamente qualquer Ação ofensiva ou de rastreio contra aquele tipo de Monstro. Essa rerrolagem acumula com a da Vantagem Inimigo Predileto.
 
 Cada personagem deve manter registro de quais tipos de Monstro está Habituada, Familiarizada e Especializada.
 
@@ -869,7 +836,7 @@ Cada Ritual é uma experiência extremamente pessoal para o ritualista. Logo, h�
 
 O Poder é ativado imediatamente com o sucesso da Tarefa Dramática. O número de Marcadores obtidos é usado para determinar se a ativação é um Sucesso ou uma Ampliação: se o ritualista obter 4 ou mais Marcadores que os necessários para o Sucesso, então é uma Ampliação. O Poder ativado por Ritual é independente do ritualista que o produziu e permanece por toda a sua duração. Qualquer tentativa de cancelar esse Poder com Dissipação sofre a mesma penalidade que para executá-lo (excetuado o Melhoramento de Permanência) e pode ser feito de duas formas: Poder Dissipação, com ativação como rolagem oposta contra o número de Marcadores obtidos pelo ritualista do Poder-alvo; ou Ritual Dissipação, onde o número necessário de Marcadores é igual ao obtido pelo ritualista do Poder-alvo.
 
-Caso a Tarefa Dramática resulte em Falha, o Ritual é um fracasso e o ritualista fica Abalado, toma 1 nível de Fadiga e não pode tentar o mesmo Ritual por 1 semana. Níveis de Fadiga obtidos dessa forma só podem ser reduzidos com descanso profundo, sem manter qualquer Poder e nem atividades leves, por 1 hora. Já uma Falha Crítica na última rolagem do Ritual causa adicionalmente uma Reação [@def:reacao] em um Modelo Gigante de Explosão centrado no ritualista.
+Caso a Tarefa Dramática resulte em Falha, o Ritual é um fracasso e o ritualista fica Abalado, toma 1 nível de Fadiga e não pode tentar o mesmo Ritual por 1 semana. Níveis de Fadiga obtidos dessa forma só podem ser reduzidos com descanso profundo, sem manter qualquer Poder e nem atividades leves, por 1 hora. Já uma Falha Crítica na última rolagem do Ritual causa adicionalmente Corrupção [@def:corrupcao] em um Modelo Gigante de Explosão centrado no ritualista.
 
 
 === Melhoramentos Rituais<ritual:melhoramento_ritual>

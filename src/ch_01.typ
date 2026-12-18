@@ -51,7 +51,7 @@ A destruição envolve a eliminação ou debilitação de uma pessoa, objeto ou 
 
 #heading(level: 3, outlined: false)[Diversão]<def:atividade_diversao>
 
-A diversão envolve qualquer atividade voltada para desviar a atenção sobre uma pessoa, objeto ou local P designado dentro de determinados parâmetros Z. Lucrabilidade Baixa e Reputação Mínima Baixa. Exemplos: incitar uma rebelião no presídio para facilitar a fuga de um chefe da máfia local; aterrorizar um investigador para tirá-lo de uma investigação; colocar barricadas nas ruas e segurar as forças policiais enquanto outro time escapa de uma armadilha.
+A diversão envolve qualquer atividade voltada para manipular ou desviar a atenção sobre uma pessoa, objeto ou local P designado dentro de determinados parâmetros Z. Lucrabilidade Baixa e Reputação Mínima Baixa. Exemplos: incitar uma rebelião no presídio para facilitar a fuga de um chefe da máfia local; aterrorizar um investigador para tirá-lo de uma investigação; colocar barricadas nas ruas e segurar as forças policiais enquanto outro time escapa de uma armadilha.
 
 
 #heading(level: 3, outlined: false)[Espionagem]<def:atividade_espionagem>
@@ -1287,7 +1287,7 @@ Se a personagem obtém uma Ampliação em uma rolagem de Ativação de Poder, en
 #heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Canalizador de Fronteira*]
 *Requisitos:* Novato, Vantagem Antecedente Arcano (Psiônico), Ocultismo d6
 
-A personagem pode gastar um Bene para ganhar +2 no resultado final de uma rolagem de Psiônico para a Ativação de um Poder feito com Preparação. Adicionalmente, a personagem sempre pode fazer uma rolagem de Suporte com Ocultismo como uma Ação Livre durante a Ação de Preparação. Qualquer penalidade de Manutenção afeta também essa rolagem. Caso bem-sucedido, o bônus que receberia do Suporte é usado para cancelar adicionalmente até 2 de penalidade na rolagem de Ativação no próximo turno. A Falha Crítica no Suporte é considerada como se fosse na Ativação do Poder e incorre em Reação.
+A personagem pode gastar um Bene para ganhar +2 no resultado final de uma rolagem de Psiônico para a Ativação de um Poder feito sob efeito de Meditar. Adicionalmente, a personagem sempre pode fazer uma rolagem de Suporte com Ocultismo como uma Ação Livre durante a Ação de Meditar. Qualquer penalidade de Manutenção afeta também essa rolagem. Caso bem-sucedido, o bônus que receberia do Suporte é usado para cancelar adicionalmente até 2 de penalidade na rolagem de Ativação no próximo turno. A Falha Crítica no Suporte é considerada como se fosse na Ativação do Poder e incorre em Corrupção.
 
 
 #heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Concentração* #sym.mercury]

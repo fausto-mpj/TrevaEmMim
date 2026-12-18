@@ -1,4 +1,4 @@
-#import "@preview/bookly:5.3.0": *
+#import "@preview/bookly:5.3.1": *
 #import "@preview/deckz:0.3.1"
 
 #show: bookly.with(
@@ -44,3 +44,5 @@
 
 #include "/src/ch_08.typ"
 
+
+#include "/src/ch_10.typ"
