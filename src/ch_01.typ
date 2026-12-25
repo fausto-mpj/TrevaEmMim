@@ -13,11 +13,11 @@ No entanto, algumas modificações foram feitas especificamente para a ambienta�
 
 === Rolagem de Característica<def:sistema_rolagem_caracteristica>
 
-Para resolver uma ação em que há importância narrativa, utiliza-se uma *Rolagem de Característica* associada à ação pretendida pela personagem. Para tal, rola-se um dado do tipo da Característica para obter um número denominado *Resultado do Dado*.
+Para resolver uma ação em que há importância narrativa, utiliza-se uma *Rolagem de Característica* associada à ação pretendida pela personagem. Para tal, rola-se *Dado de Característica* para obter um número denominado *Resultado do Dado*.
 
 Para decidir se uma ação possui importância narrativa, o Diretor deve verificar se atende, no mínimo, aos seguintes critérios: o resultado deve ter um nível não-insignificante de incerteza, acima de 5% de falha, e a consequência do resultado deve ser interessante ou ter impacto no desenrolar da narrativa.
 
-#tip-box[Há outros dois tipos de rolagens: Rolagem Resistida e Rolagem de Dano. Em ambas, o número obtido na rolagem do dado também é dito Resultado do Dado. No entanto, via de regra, se no texto falar rolagem, sem maiores especificações, então assume-se que é uma Rolagem de Característica.]
+#tip-box[Há outros dois tipos de rolagens: #link(<def:sistema_rolagem_resistida>)[Rolagem Resistida] e #link(<def:sistema_rolagem_dano>)[Rolagem de Dano]. Em ambas, o número obtido na rolagem do dado também é dito Resultado do Dado. No entanto, via de regra, se no texto falar rolagem ou mandar rolar uma Característica, sem maiores especificações, então assume-se que é uma Rolagem de Característica.]
 
 
 === Ás<def:sistema_as>
@@ -37,55 +37,74 @@ As condições contextuais da ação são consideradas aplicando *Modificadores*
 - *Difícil:* Penalidade de -2.
 - *Muito Difícil:* Penalidade de -4 ou mais (em valor absoluto).
 
-Caso a personagem faça uma Rolagem de Característica com múltiplos dados, cada um é avaliado separadamente com todos os Modificadores. Por outro lado, para Rolagem de Dano com múltiplos dados, os Modificadores são adicionados uma única vez à soma de cada Resultado do Dado.
+Caso a personagem faça uma #link(<def:sistema_rolagem_caracteristica>)[Rolagem de Característica] com múltiplos dados, cada um é avaliado separadamente com todos os Modificadores. Por outro lado, para #link(<def:sistema_rolagem_dano>)[Rolagem de Dano] com múltiplos dados, os Modificadores são adicionados uma única vez à soma de cada Resultado do Dado.
 
 #tip-box[Uma das melhores qualidades do _Savage Worlds_ é ser um sistema rápido, e manter o momento do jogo é mais importante que a precisão no cálculo de modificadores. Se a ação pretendida está em um contexto tão complexo em que há muitos bônus e penalidades para contabilizar, o Diretor pode facilitar permitindo que se agrupem e cancelem de modo aproximado. Note que isso deve ser feito de modo que nunca prejudique o jogador na sua própria ação, senão incentiva que se tente contabilizar tudo em toda rolagem. Em especial nos Ataques à Distância, em que há penalidades de Iluminação, Distância etc., e bônus de Escala, Vantagens, Equipamentos etc., pode-se estipular um bônus de +2 se tiverem mais fontes de bônus do que de penalidades, por exemplo.]
 
 
 === Resultado Final<def:sistema_resultado>
 
-O *Resultado Final* é o número obtido após todas as rolagens de Áses serem somadas e todos os Modificadores serem aplicados.
+O *Resultado Final* é o número obtido após todas as rolagens de #link(<def:sistema_as>)[Áses] serem somadas e todos os #link(<def:sistema_modificador>)[Modificadores] serem aplicados.
 
-Caso a personagem faça uma Rolagem de Característica com múltiplos dados, o Resultado Final é a escolha do personagem sobre quais dos dados manter considerando cada Resultado do Dado somado aos Modificadores. Quantos dados a personagem pode manter depende do tipo de ação.
+Caso a personagem faça uma #link(<def:sistema_rolagem_caracteristica>)[Rolagem de Característica] com múltiplos dados, o Resultado Final é a escolha do personagem sobre quais dos dados manter considerando cada Resultado do Dado somado aos Modificadores. Quantos dados a personagem pode manter depende do tipo de ação.
 
 
 === Dificuldade<def:sistema_dificuldade>
 
-Uma rolagem é bem-sucedida sempre que seu Resultado Final é maior ou igual que a *Dificuldade*. Em regra, não se altera a Dificuldade, deixando-o fixa em 4, fora em algumas exceções (p.e. Rolagens Resistidas, Aparar).
+Uma rolagem é bem-sucedida sempre que seu #link(<def:sistema_resultado>)[Resultado Final] é maior ou igual que a *Dificuldade*. Em regra, não se altera a Dificuldade, deixando-o fixa em 4, fora em algumas exceções (p.e. Rolagens Resistidas, Aparar).
 
-#tip-box[*A Dificuldade ser fixa em 4 é vantajoso para o ritmo do jogo!* Ao invés de alterar a Dificuldade, atribua Modificadores. O efeito é matematicamente idêntico e facilita na contabilização das Ampliações na fase de Resolução.]
+#tip-box[*A Dificuldade ser fixa em 4 é vantajoso para o ritmo do jogo!* Ao invés de alterar a Dificuldade, atribua #link(<def:sistema_modificador>)[Modificadores]. O efeito é matematicamente idêntico e facilita na contabilização das Ampliações (ou graus de sucesso) na fase de #link(<def:sistema_resolucao>)[Resolução].]
 
 
 === Rerrolar<def:sistema_rerrolar>
 
-Após a contabilização do Resultado Final e antes da Resolução, a personagem pode usar uma Habilidade ou gastar um Bene para *Rerrolar* a ação. Ao rerrolar, a personagem deve anotar o Resultado Final anterior e rolar todos os dados novamente para obter um novo Resultado Final. Enquanto quiser e tiver os recursos para tal, pode continuar rerrolando e, ao fim, escolher o Resultado Final que preferir dentre os obtidos.
+Após a contabilização do #link(<def:sistema_resultado>)[Resultado Final] e antes da #link(<def:sistema_resolucao>)[Resolução], a personagem pode usar uma Habilidade ou gastar um Bene para *Rerrolar* a ação. Ao rerrolar, a personagem deve anotar o Resultado Final anterior e rolar todos os dados novamente para obter um novo Resultado Final. Enquanto quiser e tiver os recursos para tal, pode continuar rerrolando e, ao fim, escolher o Resultado Final que preferir dentre os obtidos.
 
 A principal exceção é com respeito à Falha Crítica: uma Falha Crítica não pode ser rerrolada. Se ocorrer uma Falha Crítica em uma rerrolagem, ela se torna automaticamente o Resultado Final e encerra a possibilidade de rerrolar.
 
 
 === Resolução<def:sistema_resolucao>
 
-A *Resolução* da ação é o seu efeito decorrente de ser bem-sucedido ou não. Uma ação bem-sucedida pode ser um *Sucesso* ou uma *Ampliação*. Com uma rolagem com Resultado Final entre a Dificuldade até a Dificuldade+3 (inclusive), obtem-se um Sucesso e se realiza a ação com seus efeitos esperados. Já a Ampliação ocorre quando o Resultado Final foi 4 pontos acima da Dificuldade, indicando que a ação foi realizada de forma magistral e, possivelmente, ganhando algum efeito extra.
+A *Resolução* da ação é o seu efeito decorrente de ser bem-sucedido ou não. Uma ação bem-sucedida pode ser um *Sucesso* ou uma *Ampliação*. Com uma rolagem com #link(<def:sistema_resultado>)[Resultado Final] entre a Dificuldade até a Dificuldade+3 (inclusive), obtem-se um Sucesso e se realiza a ação com seus efeitos esperados. Já a Ampliação ocorre quando o Resultado Final foi 4 pontos acima da Dificuldade, indicando que a ação foi realizada de forma magistral e, possivelmente, ganhando algum efeito extra.
 
-Em algumas situações pode ser importante ver quantas Ampliações ocorreram, sendo 1 Ampliação quando o Resultado Final está entre Dificuldade+4 até Dificuldade+7, 2 Ampliações quando entre Dificuldade+8 até Dificuldade+11 e assim por diante, com $n$ Ampliações quando o Resultado Final estiver entre Dificuldade+4$n$ até Dificuldade+4($n$+1)-1.
+Em algumas situações pode ser importante ver quantas Ampliações ocorreram, sendo 1 Ampliação quando o Resultado Final está entre Dificuldade+4 até Dificuldade+7, 2 Ampliações quando entre Dificuldade+8 até Dificuldade+11 e assim por diante, com $n$ Ampliações quando o Resultado Final estiver entre Dificuldade+4$n$ até Dificuldade+4($n$+1)-1. A Tabela @table:numero_ampliacao dá alguns exemplos mais prováveis para facilidade de consulta.
 
-Por outro lado, uma ação mal-sucedida pode ser uma *Falha* ou uma *Falha Crítica*. Com Falha, a ação não realiza o efeito esperado e podem ter consequências a depender do contexto. Já a Falha Crítica ocorre quando a personagem obtém Resultado do Dado igual a 1 simultaneamente no dado de Característica e no Dado Selvagem (se possuir), indicando que a ação falhou catastroficamente. Em rolagens de Características onda a personagem rola múltiplos dados, a Falha Crítica ocorre quando 50% + 1 dos dados resultarem em 1, necessariamente com algum sendo o Dado Selvagem (se possuir). Caso não possua Dado Selvagem, a personagem deve rolar um d6 para confirmar a Falha Crítica. Com 1, Falha Crítica.
+
+#figure(
+  table(
+    columns: 2,
+    [Número de Ampliações], [Resultado Final],
+    [0], [4-7],
+    [1], [8-11],
+    [2], [12-15],
+    [3], [16-19],
+    [4], [20-23],
+    [5], [24-27],
+    [6], [28-31],
+    [7], [32-35],
+    [8], [36-35],
+  ),
+  caption: [Número de Ampliações pelo Resultado Final contra Dificuldade padrão],
+)<table:numero_ampliacao>
+
+
+Por outro lado, uma ação mal-sucedida pode ser uma *Falha* ou uma *Falha Crítica*. Com Falha, a ação não realiza o efeito esperado e podem ter consequências a depender do contexto. Já a Falha Crítica ocorre quando a personagem obtém Resultado do Dado igual a 1 simultaneamente no #link(<def:sistema_rolagem_caracteristica>)[Dado de Característica] e no #link(<def:sistema_carta_selvagem>)[Dado Selvagem] (se possuir), indicando que a ação falhou catastroficamente. Em rolagens de Características onda a personagem rola múltiplos dados, a Falha Crítica ocorre quando 50% + 1 dos dados resultarem em 1, necessariamente com algum sendo o Dado Selvagem (se possuir). Caso não possua Dado Selvagem, a personagem deve rolar um d6 para confirmar a Falha Crítica. Com 1, Falha Crítica.
 
 Além de qualquer efeito negativo adicional, uma Falha Crítica não pode ser rerrolada. Se ocorrer uma Falha Crítica em uma rerrolagem, ela se torna automaticamente o resultado final e encerra a possibilidade de rerrolar.
 
 
 === Bene<def:sistema_bene>
 
-Bene é um metarrecurso que pode ser usado para diminuir a aleatoriedade do jogo ou afetar a narrativa. São intransferíveis a menos que alguma Habilidade diga o contrário e não acumulam entre as sessões. Além disso, podem ser usados em qualquer momento, mesmo com o personagem Incapacitado ou interrompendo o turno de outro personagem.
+Bene é um metarrecurso que pode ser usado para diminuir a aleatoriedade do jogo ou afetar a narrativa. São intransferíveis a menos que alguma Habilidade diga o contrário e não acumulam entre as sessões. Além disso, podem ser usados em qualquer momento, mesmo com o personagem #link(<def:estado_incapacitado>)[Incapacitado] ou interrompendo o turno de outro personagem. Seus usos mais comuns são:
 
-- Rerrolar uma Rolagem de Característica.
-- Recuperar do Estado Abalado.
+- Rerrolar uma #link(<def:sistema_rolagem_caracteristica>)[Rolagem de Característica].
+- Recuperar do Estado #link(<def:estado_abalado>)[Abalado].
 - Realizar uma Ação de #link(<def:acao_absorver>)[Absorver].
-- Sacar uma nova Carta de Ação (após todos terem sacado o que devem).
-- Rerrolar uma Rolagem de Dano.
+- Sacar uma nova #link(<def:carta_acao>)[Carta de Ação] (após todos terem sacado o que devem).
+- Rerrolar uma #link(<def:sistema_rolagem_dano>)[Rolagem de Dano].
 - Influenciar a História.
 
-*Curinga:* Sempre que uma personagem de jogador ou aliado sacar um Curinga como Carta de Ação, todas as personagens de jogadores e NPC Cartas Selvagens aliados no encontro recebem 1 Bene. Por outro lado, sempre que um NPC adversário sacar um Curinga, o Diretor recebe 1 Bene na sua Reserva Geral e todos os NPCs Cartas Selvagenns adversários no encontro recebem 1 Bene para suas Reservas Próprias.
+*Curinga:* Sempre que uma personagem de jogador ou aliado sacar um Curinga como Carta de Ação, todas as personagens de jogadores e NPC #link(<def:sistema_carta_selvagem>)[Cartas Selvagens] aliados no encontro recebem 1 Bene. Por outro lado, sempre que um NPC adversário sacar um Curinga, o Diretor recebe 1 Bene na sua Reserva Geral e todos os NPCs Cartas Selvagenns adversários no encontro recebem 1 Bene para suas Reservas Próprias.
 
 *Início da Sessão:* Por padrão, cada personagem de jogador começa a sessão com 3 Benes e o Diretor começa com 1 Bene por jogador na sessão na sua Reserva Geral.
 
@@ -94,7 +113,7 @@ Bene é um metarrecurso que pode ser usado para diminuir a aleatoriedade do jogo
 
 #heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Interlúdio*]<def:sistema_bene_interludio>
 
-Quando o Diretor achar adequado, preferencialmente em momentos de transição narrativa, pode ocorrer um Interlúdio. Cada jogador pode contar uma história sob o ponto de vista da sua personagem de acordo com alguns temas. Para participar, cada jogador que desejar saca uma carta do baralho e contam a história na ordem usual da Carta de Iniciativa. O naipe da carta dará a cada um 3 escolhas de tema: Pausa, Histórico, ou Jornada. Jogadores que optarem por Jornada podem contar a história juntos, decidindo o naipe entre os sacados.
+Quando o Diretor achar adequado, preferencialmente em momentos de transição narrativa, pode ocorrer um *Interlúdio*. Cada jogador pode contar uma história sob o ponto de vista da sua personagem de acordo com alguns temas. Para participar, cada jogador que desejar saca uma carta do baralho e contam a história na ordem usual da Carta de Ação. O naipe da carta dará a cada um 3 escolhas de tema: Pausa, Histórico, ou Jornada. Jogadores que optarem por Jornada podem contar a história juntos, decidindo o naipe entre os sacados.
 
 Se algum jogador sacar Curinga, todos os personagens de jogadores ganham 1 Bene extra e devem escolher por consenso o naipe e a categoria.
 
@@ -147,10 +166,10 @@ No entanto, isso pode demandar muito encargo cognitivo do Diretor e não valoriz
 
 Personagens de jogadores, NPCs importantes e oponentes especiais são chamados de *Cartas Selvagens*. Ser uma Carta Selvagem confere os seguintes benefícios:
 
-- Pode sofrer 3 Ferimentos antes de ficar no Estado Incapacitado.
-- Rola um Dado Selvagem junto com seu dado de Característica e fica com o maior.
-- Possui, no mínimo, 2 Benes no começo de cada sessão de jogo.
-- Recebe individualmente uma Carta de Ação.
+- Pode sofrer 3 #link(<def:estado_ferido>)[Ferimentos] antes de ficar no Estado #link(<def:estado_incapacitado>)[Incapacitado].
+- Rola um #link(<def:sistema_carta_selvagem>)[*Dado Selvagem*] adicional em #link(<def:sistema_rolagem_caracteristica>)[Rolagem de Característica] e escolhe qual manter.
+- Possui, no mínimo, 2 #link(<def:sistema_bene>)[Benes] no começo de cada sessão de jogo.
+- Recebe individualmente uma #link(<def:carta_acao>)[Carta de Ação].
 
 
 Em regra, o Dado Selvagem é um d6, a menos que alguma Vantagem ou Poder diga o contrário, e seu benefício é por ação. Assim, mesmo quando uma Carta Selvagem rola múltiplos dados para uma única ação, rola também um único Dado Selvagem que pode substituir qualquer um dos outros dados rolados da ação.
@@ -162,7 +181,7 @@ O Dado Selvagem e o Dado de Característica são avaliados separadamente com rel
 
 A maioria dos NPCs, familiares ou companheiros dos personagens dos jogadores são *Extras*. Ser um Extra implica no seguinte:
 
-- Fica no Estado Incapacitado ao sofrer 1 Ferimento.
+- Fica no Estado #link(<def:estado_incapacitado>)[Incapacitado] ao sofrer 1 #link(<def:estado_ferido>)[Ferimento].
 - Não possui Bene próprio.
 - Recebe coletivamente uma Carta de Ação (para Extras semelhantes).
 - Pode fazer Rolagem em Grupo.
@@ -179,24 +198,26 @@ Um *Grupo* é um número razoável de Extras semelhantes o suficiente e que far�
 
 === Rolagem Resistida<def:sistema_rolagem_resistida>
 
-Quem realiza ativamente a ação de rolagem resistida sempre obtém seu total na Característica primeiro (incluindo quaisquer rerrolagens), e deve conseguir ao menos um Sucesso com Dificuldade padrão ou falha diretamente. Quem se defende rola a seguir e deve igualar ou exceder o resultado para vencer a disputa. Ou seja, o resultado final de quem iniciou a rolagem resistida se torna a Dificuldade na rolagem do defensor.
+Para resolver uma situação em que há uma disputa de habilidade entre personagens, utiliza-se uma *Rolagem Resistida* associada à ação. Quem inicia a ação que motiva a Rolagem Resistida é dita parte ativa, ao passo que outra é a parte passiva. Entretanto, uma Rolagem Resistida não é necessariamente uma mera resistência e pode ser uma disputa entre duas Perícias do mesmo tipo (p.e. Lutar), duas Perícias de tipos distintos (p.e. Furtividade e Perceber), ou uma Perícia e um Atributo (p.e. Atletismo e Força).
 
-Para determinar os efeitos de Ampliações, quem venceu a rolagem resistida considera o total de quem perdeu como a Dificuldade.
+A parte ativa da Rolagem Resistida sempre obtém seu #link(<def:sistema_resultado>)[Resultado Final] na #link(<def:sistema_rolagem_caracteristica>)[Rolagem de Característica] primeiro (incluindo quaisquer rerrolagens), e deve conseguir ao menos um Sucesso com #link(<def:sistema_dificuldade>)[Dificuldade] padrão ou falha diretamente. Depois disso, a parte passiva faz a sua Rolagem de Característicca e deve igualar ou exceder o Resultado Final da parte ativa para vencer a disputa. Ou seja, o Resultado Final da parte ativa na Rolagem Resistida se torna a Dificuldade na rolagem da parte passiva.
+
+Para determinar os efeitos de Ampliações, quem venceu a Rolagem Resistida considera o Resultado Final de quem perdeu como a Dificuldade.
 
 
 === Rolagem de Dano<def:sistema_rolagem_dano>
 
-Para resolver uma situação em que há perigo à integridade física de uma personagem, utiliza-se uma *Rolagem de Dano* associada à fonte do perigo. Para tal, rola-se um ou mais dados de acordo com a fonte, para obter o número correspondente de *Resultado do Dado*. Todas as Rolagens de Dano podem gerar Áses. Depois de os Áses são avaliados, somam-se todos os Resultados dos Dados e aplicam-se quaisquer Modificadores.
+Para resolver uma situação em que há perigo à integridade física de uma personagem, utiliza-se uma *Rolagem de Dano* associada à fonte do perigo. Para tal, rola-se um ou mais dados de acordo com a fonte, para obter o número correspondente de Resultado do Dado. Todas as Rolagens de Dano podem gerar #link(<def:sistema_as>)[Áses]. Depois de avaliar os Áses, primeiro somam-se todos os Resultados dos Dados e então aplicam-se quaisquer #link(<def:sistema_modificador>)[Modificadores] para obter o Resultado Final.
 
-Em geral, armas de combate à distância causam dano com tipo de dado fixo e armas corpo-a-corpo causam dano com tipo de dado igual ao do Atributo Força do atacante mais um segundo tipo de dado dependente da arma. Mesmo com a Força sendo usada para determinar o dano, essa não é uma rolagem de Característica. Assim, Cartas Selvagens não adicionam seu Dado Selvagem à Rolagem de Dano.
+Em geral, armas de combate à distância causam dano com tipo de dado fixo e armas corpo-a-corpo causam dano com tipo de dado igual ao do Atributo Força do atacante mais um segundo tipo de dado dependente da arma. Mesmo com a Força sendo usada para determinar o dano, essa não é uma #link(<def:sistema_rolagem_caracteristica>)[Rolagem de Característica]. Assim, #link(<def:sistema_carta_selvagem>)[Cartas Selvagens] não adicionam seu Dado Selvagem à Rolagem de Dano.
 
-Se a Rolagem de Dano for menor que a Resistência do alvo, ele é atingido, mas não há efeito em jogo. Se o dano for igual ou maior que a sua Resistência, ele está em Estado Abalado. Cada Ampliação na Rolagem de Dano também inflige 1 Ferimento:
+Se a Rolagem de Dano for menor que a #link(<def:resistencia>)[Resistência] do alvo, ele é atingido, mas não há efeito em jogo. Assim, a Resistência é a Dificuldade da Rolagem de Dano. Se o dano for igual ou maior que a sua Resistência, ele está em Estado #link(<def:estado_abalado>)[Abalado]. Cada Ampliação na Rolagem de Dano também inflige 1 #link(<def:estado_ferido>)[Ferimento]. Assim:
 
 - *Sucesso:* O alvo fica Abalado. Se já estava Abalado e o segundo resultado for algum tipo de dano físico (não um Desafio que resulte em Estado Abalado, por exemplo), continua nesse Estado e sofre 1 Ferimento.
 - *Ampliação:* Sofre 1 Ferimento para cada Ampliação na Rolagem de Dano e fica Abalado.
 
 
-*Bônus de Dano:* Se conseguir uma Ampliação no seu Ataque, adicione +1d6 de bônus ao total final do dano. O dado de bônus também pode gerar um Ás. Bônus de dano se aplica a todos os Ataques, incluindo Ativação de Poderes e armas com Ataque em Área.
+*Bônus de Dano:* Se conseguir uma Ampliação no seu Ataque, adicione +1d6 de bônus ao Resultado Final do dano. O dado de bônus também pode gerar um Ás. Bônus de dano se aplica a todos os Ataques, incluindo Ativação de Poderes e armas com Ataque em Área.
 
 
 == Características Principais<def:caracteristica>
@@ -238,7 +259,7 @@ Força é capacidade física de aplicar força mecânica com o corpo. É usada p
 Vigor é saúde geral, tolerância contra abusos físicos e manutenção da homeostase. É usado para Resistir contra Poderes que afetem o funcionamento do corpo (p.e. Cegar), para se Recuperar de Estados físicos (p.e. Sangrando ou Atordoado), e está associado à Resistência e #link(<def:acao_absorver>)[Absorver].
 
 
-=== Perícias<def:pericia>
+=== Perícias #sym.mercury<def:pericia>
 
 Toda personagem começa com d4 em cada uma das 5 Perícias Básicas (Altetismo, Conhecimento Geral, Furtividade, Perceber e Persuadir) e 15 pontos para aumentar ou comprar novas Perícias, ao custo de 1 ponto por aumento do tipo de dado, desde que a Perícia tenha tipo de dado igual ou menor do que o Atributo associado. Caso contrário, quando excede, o custo passa a ser de 2 pontos por aumento do tipo de dado. O jogador é livre para gastar esse pontos da forma que desejar, com a mesma exceção dos Atributos: nenhuma Perícia pode ser elevada acima de d12 a menos que uma Habilidade diga o contrário. Se disse, cada aumento acima de d12 adiciona um modificador de +1.
 
@@ -264,7 +285,7 @@ Movimentação é a distância máxima em metros que a personagem consegue se de
 
 === Resistência<def:resistencia>
 
-Resistência é o limiar de dano que a personagem é capaz de suportar sem ser Ferido. Rolagens de dano que igualem ou excedam a Resistência causam Abalado ou Ferido. Em geral, toda personagem possui Resistência base igual a $2 + ("Vigor" #sym.div 2)$, modificado pelo seu Tamanho e quaisquer Habilidade que possua. Para valores de Vigor maiores que d12, adiciona-se metade do modificador fixo arredondado para baixo.
+Resistência é o limiar de dano que a personagem é capaz de suportar sem ser Ferido. Rolagens de Dano que igualem ou excedam a Resistência causam Abalado ou Ferido. Em geral, toda personagem possui Resistência base igual a $2 + ("Vigor" #sym.div 2)$, modificado pelo seu Tamanho e quaisquer Habilidade que possua. Para valores de Vigor maiores que d12, adiciona-se metade do modificador fixo arredondado para baixo.
 
 
 === Tamanho<def:tamanho>
@@ -272,7 +293,7 @@ Resistência é o limiar de dano que a personagem é capaz de suportar sem ser F
 Tamanho é a dimensão física da personagem. Toda personagens ou criatura tem Tamanho entre -4 (Minúscula) até 20 (Colossal). O Tamanho determina em qual #link(<def:acao_atacar_tamanho>)[Escala] está a criatura. Criaturas menores que Minúsculas (p.e. bactérias) não possuem Tamanho e são interagíveis fisicamente do mesmo modo que as demais. Idem para as maiores que Colossal. Em geral, a personagem de jogador possue Tamanho base igual a 0, modificado por quaisquer Habilidade que possua. O Tamanho modifica a Resistência da personagem.
 
 
-== Carta de Ação<def:carta>
+== Carta de Ação<def:carta_acao>
 
 As *Cartas de Ação* mantém um registro de quem age em que ordem e acrescentar um pouco de aleatoriedade ao combate. Quando um combate se inicia, o tempo de jogo é dividido na seguinte forma:
 
@@ -283,7 +304,7 @@ As *Cartas de Ação* mantém um registro de quem age em que ordem e acrescentar
 Assim, no início de cada rodada:
 
 + Defina os #link(<def:sistema_extra_grupo>)[Grupos].
-+ Distribua para cada Carta Selvagem, Grupo ou Extra adversário avulso 1 Carta de Ação.
++ Distribua para cada #link(<def:sistema_carta_selvagem>)[Carta Selvagem], Grupo ou #link(<def:sistema_extra>)[Extra] adversário avulso 1 Carta de Ação.
 + Extras aliados avulsos sob comando de personagens dos jogadores agem nas carta destas.
 + Extras devem compartilhar uma Carta de Ação ou pertencer ao mesmo Grupo para que possam agir ao mesmo tempo.
 + Após todas as cartas serem sacadas e quaisquer Habilidades resolvidas, inicia-se a #link(<def:carta_contagem>)[Contagem Regressiva Completa].
@@ -292,12 +313,12 @@ Assim, no início de cada rodada:
 #heading(level: 3, outlined: false, numbering: none)[*#sym.penta.filled Contagem Regressiva #sym.mercury*]<def:carta_contagem>
 
 
-A *Contagem Regressiva Completa* é feita percorrendo em ordem decrescente as Cartas de Ação dos envolvidos no combate. Como o #link(<def:taro>)[Baralho de Tarô] possui, para cada naipe, 10 cartas numeradas (do Ás ao Dez) e 4 cartas de face (Valete, Cavaleiro, Dama e Rei), então a ordem da contagem é do Rei ao Às. Empates são resolvidos pela ordem dos naipes. A ordem de precedência permanece alfabética invertida de acordo com a língua portuguesa, ou seja, Paus/_Wands_ (♣) > Ouros/_Pentacles_ (♢) > Espadas/_Swords_ (♠) > Copas/_Cups_(♡). Como mnemônico, vale o termo POEC dado pela primeira letra de cada naipe.
+A *Contagem Regressiva Completa* é feita percorrendo em ordem decrescente as Cartas de Ação dos envolvidos no combate. Como o #link(<def:taro>)[Baralho de Tarô] possui, para cada naipe, 10 cartas numeradas (do Ás ao Dez) e 4 cartas de face (Valete, Cavaleiro, Dama e Rei), então a ordem da contagem é do Rei ao Às. Empates são resolvidos pela ordem dos naipes. A ordem de precedência permanece alfabética invertida de acordo com a língua portuguesa, ou seja, Paus/_Wands_ (♣) > Ouros/_Pentacles_ (♢) > Espadas/_Swords_ (♠) > Copas/_Cups_(♡). Como mnemônico, vale o termo *POEC* dado pela primeira letra de cada naipe.
 
 
 #heading(level: 3, outlined: false, numbering: none)[*#sym.penta.filled Curinga #sym.mercury*]<def:combate_curinga>
 
-Como disposto na regra de ambientação #link(<def:taro>)[Baralho de Tarô], dentre as Cartas de Ação há 3 Curingas na forma dos Arcanos Maiores sorteados no início de cada sessão. Em geral, personagem que sacou um Curinga age quando quiser e soma +2 em rolagens de Características e dano nesta rodada. Além disso, recebe um bônus e uma penalidade extra devido ao significado do #link(<def:arcano>)[Arcano Maior]. Embaralhe as Cartas de Ação depois de uma rodada em que um Curinga foi sacado.
+Como disposto na Regra de Ambientação #link(<def:taro>)[Baralho de Tarô], dentre as Cartas de Ação há 3 Curingas na forma dos Arcanos Maiores sorteados no início de cada sessão. Em geral, personagem que sacou um Curinga age quando quiser, inclusive podendo #link(<def:acao_aguardar_interromper>)[Interromper Ações], e soma +2 em Rolagens de Características e Dano nesta rodada. Além disso, recebe um bônus e uma penalidade extra devido ao significado do #link(<def:arcano>)[Arcano Maior]. Embaralhe as Cartas de Ação depois de uma rodada em que um Curinga foi sacado.
 
 *Lembrando:* Sempre que uma personagem de jogador ou aliado sacar um Curinga como Carta de Ação, todas as personagens de jogadores recebem 1 Bene. Por outro lado, sempre que um NPC adversário sacar um Curinga, o Diretor recebe 1 Bene na sua Reserva Geral e todos os NPCs adversários que sejam Cartas Selvagens no encontro recebem 1 Bene para suas Reservas Próprias.
 
@@ -306,28 +327,28 @@ Como disposto na regra de ambientação #link(<def:taro>)[Baralho de Tarô], den
 
 A personagem realiza ao menos 1 Ação em toda rodada, no turno determinado por sua Carta de Ação. Além disso, pode realizar até 3 Ações em cada turno. Cada Ação adicional além da primeira inflige uma penalidade de -2 por Ações Múltiplas a todas as Ações feitas naquele turno. Cartas Selvagens rolam o seu Dado Selvagem em cada uma das Ações. Todas as Ações devem ser declaradas no início do turno e antes que qualquer dado seja rolado. As penalidades permanecem mesmo que uma Ação posterior não aconteça. As Ações são classificadas da seguinte maneira:
 
-- *Ação Simples:* A Ação Simples (ou Ação) é uma atividade indivisível que é resolvida imediatamente.
+- *Ação Simples:* É uma atividade indivisível que é resolvida imediatamente. Também chamada só de Ação.
 
-- *Ação Complexa:* A Ação Complexa é um conjunto de atividades que podem requerer um valor aleatório de tempo ou esforço para serem resolvidas, como 1d6 rodadas ou 3 Ações, a critério do Diretor.
+- *Ação Complexa:* É um conjunto de atividades que podem requerer um valor aleatório de tempo ou esforço para serem resolvidas, como 1d6 rodadas ou 3 Ações, a critério do Diretor.
 
-- *Ação Limitada:* A personagem só pode realizar 1 Ação Limitada no seu turno, qualquer que seja.
+- *Ação Limitada:* É uma atividade que exige um nível maior de concentração ou foco. A personagem só pode realizar 1 Ação Limitada no seu turno, qualquer que seja.
 
-- *Ação Livre:* A personagem pode realizar várias Ações Livres simultaneamente dentro e fora do seu turno. Algumas Ações Livres ocorrem automaticamente no começo do turno da personagem e só podem ser tentadas uma vez naquele turno, como Recuperar. Outras Ações Livres podem ocorrer fora do turno da personagem, como Resistir ou Reagir, que podem surgir múltiplas vezes quando a situação demandar. Açãos Livre não conta no limite de 3 Ações por turno, não inflige penalidades em outras Ações e nem sofre penalidades por Ações Múltiplas.
+- *Ação Livre:* É uma atividade que pode ser feita de modo concorrente ou como uma reação. A personagem pode realizar várias Ações Livres simultaneamente dentro e fora do seu turno. Algumas Ações Livres ocorrem automaticamente no começo do turno da personagem e só podem ser tentadas uma vez naquele turno, como Recuperar. Outras Ações Livres podem ocorrer fora do turno da personagem, como Resistir ou Reagir, que podem surgir múltiplas vezes quando a situação demandar. Açãos Livre não conta no limite de 3 Ações por turno, não inflige penalidades em outras Ações e nem sofre penalidades por Ações Múltiplas.
 
-- *Ação Livre Limitada:* A personagem só pode realizar 1 Ação Livre Limitada no seu turno, qualquer que seja. Ação Livre Limitada não conta no limite de 3 Ações por turno, não inflige penalidades em outras Ações e nem sofre penalidades por Ações Múltiplas.
+- *Ação Livre Limitada:* É uma atividade que, apesar de ser como a Ação Livre, demanda um nível de concentração ou recursos mentais. A personagem só pode realizar 1 Ação Livre Limitada no seu turno, qualquer que seja. Ação Livre Limitada não conta no limite de 3 Ações por turno, não inflige penalidades em outras Ações e nem sofre penalidades por Ações Múltiplas.
 
 Algumas Ações possuem Manobras ou Técnicas que permitem modificar as Ações básicas para melhor se adequar às necessidades táticas. Classificamos da seguinte maneira:
 
 - *Manobra:* É uma opção ou variação associada a uma Ação que a modifica de alguma forma quando usada.
 
-- *Técnica:* É uma forma especializada da Ação de referência que a substituti quando usada, herdando também as suas Manobras.
+- *Técnica:* É uma forma especializada da Ação de referência que a substituti quando usada, herdando também as suas Manobras. Normalmente exigem uma Vantagem para serem usadas.
 
 Todos os tipos de Ações estão descritos abaixo com suas regras associadas. Caso o jogador não saiba qual é a Ação que melhor se encaixa no que deseja fazer, é sempre possível explicar para o Diretor o efeito que se deseja alcançar e o meio pelo qual quer fazê-lo para que este traduza mecanicamente o desejado em uma das Ações.
 
 
 #heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Ação " + str(it) + ".")[*Absorver*]<def:acao_absorver>
 
-Ação Livre. A personagem pode gastar 1 Bene para fazer 1 Absorver contra uma fonte de dano que causaria Ferimento. Para tal, deve rolar Vigor. Com Sucesso e para cada Ampliação, reduz-se em 1 o número de Ferimentos sofridos por essa fonte de dano. Caso consiga Absorver todos os Ferimentos causados pela fonte, então também remove #link(<def:estado_abalado>)[Abalado].
+Ação Livre. A personagem pode gastar 1 #link(<def:sistema_bene>)[Bene] para fazer 1 Absorver contra uma fonte de dano que causaria #link(<def:estado_ferido>)[Ferimento]. Para tal, deve rolar Vigor. Com Sucesso e para cada Ampliação, reduz-se em 1 o número de Ferimentos sofridos por essa fonte de dano. Caso consiga Absorver todos os Ferimentos causados pela fonte, então também remove #link(<def:estado_abalado>)[Abalado].
 
 
 #heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Ação " + str(it) + ".")[*Agarrar*]<def:acao_agarrar>
@@ -398,8 +419,9 @@ Especial. A personagem fica Aguardando. Aguardar faz com que o seu turno inteiro
 
 #heading(level: 4, outlined: false, numbering: none)[*#sym.penta.filled Interromper Ações*]<def:acao_aguardar_interromper>
 
-Se uma personagem Aguardando quiser interromper uma Ação (incluindo a de rivais que também estão Aguardando), ela e o alvo fazem rolagens resistidas de Atletismo. Quem tirar o maior resultado age primeiro. No caso raro de um empate, as ações são simultâneas. Se a personagem falhar em interromper, ela deixa de estar Aguardando, mas ganha um turno depois que seu adversário terminar o seu. Ela pode realizar quaisquer ações que quiser quando for seu turno — ela não fica atrelada ao que estava tentando fazer quando falhou em interromper.
+Se uma personagem Aguardando quiser interromper uma Ação (incluindo a de rivais que também estão Aguardando), ela e o alvo fazem #link(<def:sistema_rolagem_resistida>)[Rolagem Resistida] de Atletismo. Quem tirar o maior resultado age primeiro. No caso raro de um empate, as ações são simultâneas. Se a personagem falhar em interromper, ela deixa de estar Aguardando, mas ganha um turno depois que seu adversário terminar o seu. Ela pode realizar quaisquer ações que quiser quando for seu turno — ela não fica atrelada ao que estava tentando fazer quando falhou em interromper.
 
+Uma personagem com Curinga por Interromper Ação sem estar Aguardando e nem Rolagem Resistida.
 
 #heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Ação " + str(it) + ".")[*Apoiar (Suporte)*]<def:acao_apoiar>
 
@@ -841,7 +863,7 @@ Ação Livre Limitada. Se a personagem permanecer Parada até o começo do seu p
 Ação Livre. Durante um encontro, deve ser sempre feita no começo do seu turno.
 
 
-#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Ação " + str(it) + ".")[*Resistir (Atributo)*]<def:acao_resistir>
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Ação " + str(it) + ".")[*Resistir (Característica)*]<def:acao_resistir>
 
 Ação Livre. A personagem pode fazer 1 Resistir por Ação que a enseje, por um número ilimitado de Ações.
 
