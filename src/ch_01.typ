@@ -1,463 +1,1005 @@
 #import "@preview/bookly:5.3.1": *
-#import "@preview/deckz:0.3.1"
 #import "variables.typ": *
 
-//https://raw.githubusercontent.com/typst/packages/main/packages/preview/deckz/0.3.1/docs/manual-deckz.pdf
+
+= Regras<def:regra>
+
+Esse capítulo é um documento de referência das regras do _Savage Worlds_ Edição Aventura feito para ser usado na ambientação. Em sua maioria, o conteúdo é somente uma consolidação e reorganização das mecânicas do sistema, sem qualquer _fluff_ ou conteúdo narrativo, para facilitar o acesso dos jogadores à informação.
+
+No entanto, algumas modificações foram feitas especificamente para a ambientação. Em alguns casos, a diferença pode ser somente o nome. Nos demais casos, em que há diferença mecânica ou adição de regra, indicamos essa modificação em relação ao material original com o símbolo de Mercúrio (#sym.mercury).
 
 
-= Mecânica do Material
+== Sistema de Resolução<def:sistema>
 
-== Operação<def:operacao>
+=== Rolagem de Característica<def:sistema_rolagem_caracteristica>
 
-A *Operação* é o elemento narrativo central do jogo. Cada sessão de jogo representa o período aproximado de uma Operação do grupo. Toda Operação é arranjada por um *Despachante* que faz a conexão entre um "Seu Silva" (Cliente) e os "Zé Ninguém" (Operadores), sendo que, via de regra, tem origem em uma facção-fonte para prejudicar ou obter vantagem em detrimento de uma facção-alvo (ainda que seja outra ala política da mesma facção) [@def:campanha]. Mesmo quando a Operação parece ser uma encomenda pessoal ou passional, a onipresença das corporações tende a puxar os seus efeitos e cooptar as suas consequências.
+Para resolver uma ação em que há importância narrativa, utiliza-se uma *Rolagem de Característica* associada à ação pretendida pela personagem. Para tal, rola-se um dado do tipo da Característica para obter um número denominado *Resultado do Dado*.
 
-A primeira parte de cada sessão de jogo é destinada a narrar o estado atual do Mapa de Relacionamentos [@def:relacionamento] ou as consequências e a situação após as últimas Operações, incluindo o resultado das atividades de Pausa de cada personagem, para então determinar as Hostilidades [@def:hostilidade] dessa sessão e selecionar uma nova Operação dentre as disponíveis pelos Despachantes.
+Para decidir se uma ação possui importância narrativa, o Diretor deve verificar se atende, no mínimo, aos seguintes critérios: o resultado deve ter um nível não-insignificante de incerteza, acima de 5% de falha, e a consequência do resultado deve ser interessante ou ter impacto no desenrolar da narrativa.
 
-Assim que uma Operação for selecionada e os termos forem concordados com o respectivo Despachante, os personagens entram na segunda (e principal) parte da sessão de jogo, denominada *PIPE*, que é dividida em $4$ fases:
+#tip-box[Há outros dois tipos de rolagens: Rolagem Resistida e Rolagem de Dano. Em ambas, o número obtido na rolagem do dado também é dito Resultado do Dado. No entanto, via de regra, se no texto falar rolagem, sem maiores especificações, então assume-se que é uma Rolagem de Característica.]
+
+
+=== Ás<def:sistema_as>
+
+A personagem obtém um *Ás* sempre que rola o número mais alto possível no Resultado do Dado. Quando isso acontece, a personagem deve rolar o mesmo dado novamente e somar o novo Resultado do Dado ao anterior. Assim, todas as rolagens são abertas, não existindo máximo do quanto uma rolagem pode alcançar.
+
+Caso a personagem faça uma rolagem com múltiplos dados, cada um é avaliado separadamente com respeito aos Áses.
+
+
+=== Modificadores<def:sistema_modificador>
+
+As condições contextuais da ação são consideradas aplicando *Modificadores* ao Resultado do Dado, como bônus e penalidade. Essas condições podem decorrer de Habilidades da personagem, complexidade da ação, ou situações externas, algumas das quais estão previstas nas regras. De modo geral, temos em termos de complexidade que:
+
+- *Muito Fácil:* Sem rolagem, quase sempre.
+- *Fácil:* Bônus de +2.
+- *Médio:*: Sem bônus ou penalidade.
+- *Difícil:* Penalidade de -2.
+- *Muito Difícil:* Penalidade de -4 ou mais (em valor absoluto).
+
+Caso a personagem faça uma Rolagem de Característica com múltiplos dados, cada um é avaliado separadamente com todos os Modificadores. Por outro lado, para Rolagem de Dano com múltiplos dados, os Modificadores são adicionados uma única vez à soma de cada Resultado do Dado.
+
+#tip-box[Uma das melhores qualidades do _Savage Worlds_ é ser um sistema rápido, e manter o momento do jogo é mais importante que a precisão no cálculo de modificadores. Se a ação pretendida está em um contexto tão complexo em que há muitos bônus e penalidades para contabilizar, o Diretor pode facilitar permitindo que se agrupem e cancelem de modo aproximado. Note que isso deve ser feito de modo que nunca prejudique o jogador na sua própria ação, senão incentiva que se tente contabilizar tudo em toda rolagem. Em especial nos Ataques à Distância, em que há penalidades de Iluminação, Distância etc., e bônus de Escala, Vantagens, Equipamentos etc., pode-se estipular um bônus de +2 se tiverem mais fontes de bônus do que de penalidades, por exemplo.]
+
+
+=== Resultado Final<def:sistema_resultado>
+
+O *Resultado Final* é o número obtido após todas as rolagens de Áses serem somadas e todos os Modificadores serem aplicados.
+
+Caso a personagem faça uma Rolagem de Característica com múltiplos dados, o Resultado Final é a escolha do personagem sobre quais dos dados manter considerando cada Resultado do Dado somado aos Modificadores. Quantos dados a personagem pode manter depende do tipo de ação.
+
+
+=== Dificuldade<def:sistema_dificuldade>
+
+Uma rolagem é bem-sucedida sempre que seu Resultado Final é maior ou igual que a *Dificuldade*. Em regra, não se altera a Dificuldade, deixando-o fixa em 4, fora em algumas exceções (p.e. Rolagens Resistidas, Aparar).
+
+#tip-box[*A Dificuldade ser fixa em 4 é vantajoso para o ritmo do jogo!* Ao invés de alterar a Dificuldade, atribua Modificadores. O efeito é matematicamente idêntico e facilita na contabilização das Ampliações na fase de Resolução.]
+
+
+=== Rerrolar<def:sistema_rerrolar>
+
+Após a contabilização do Resultado Final e antes da Resolução, a personagem pode usar uma Habilidade ou gastar um Bene para *Rerrolar* a ação. Ao rerrolar, a personagem deve anotar o Resultado Final anterior e rolar todos os dados novamente para obter um novo Resultado Final. Enquanto quiser e tiver os recursos para tal, pode continuar rerrolando e, ao fim, escolher o Resultado Final que preferir dentre os obtidos.
+
+A principal exceção é com respeito à Falha Crítica: uma Falha Crítica não pode ser rerrolada. Se ocorrer uma Falha Crítica em uma rerrolagem, ela se torna automaticamente o Resultado Final e encerra a possibilidade de rerrolar.
+
+
+=== Resolução<def:sistema_resolucao>
+
+A *Resolução* da ação é o seu efeito decorrente de ser bem-sucedido ou não. Uma ação bem-sucedida pode ser um *Sucesso* ou uma *Ampliação*. Com uma rolagem com Resultado Final entre a Dificuldade até a Dificuldade+3 (inclusive), obtem-se um Sucesso e se realiza a ação com seus efeitos esperados. Já a Ampliação ocorre quando o Resultado Final foi 4 pontos acima da Dificuldade, indicando que a ação foi realizada de forma magistral e, possivelmente, ganhando algum efeito extra.
+
+Em algumas situações pode ser importante ver quantas Ampliações ocorreram, sendo 1 Ampliação quando o Resultado Final está entre Dificuldade+4 até Dificuldade+7, 2 Ampliações quando entre Dificuldade+8 até Dificuldade+11 e assim por diante, com $n$ Ampliações quando o Resultado Final estiver entre Dificuldade+4$n$ até Dificuldade+4($n$+1)-1.
+
+Por outro lado, uma ação mal-sucedida pode ser uma *Falha* ou uma *Falha Crítica*. Com Falha, a ação não realiza o efeito esperado e podem ter consequências a depender do contexto. Já a Falha Crítica ocorre quando a personagem obtém Resultado do Dado igual a 1 simultaneamente no dado de Característica e no Dado Selvagem (se possuir), indicando que a ação falhou catastroficamente. Em rolagens de Características onda a personagem rola múltiplos dados, a Falha Crítica ocorre quando 50% + 1 dos dados resultarem em 1, necessariamente com algum sendo o Dado Selvagem (se possuir). Caso não possua Dado Selvagem, a personagem deve rolar um d6 para confirmar a Falha Crítica. Com 1, Falha Crítica.
+
+Além de qualquer efeito negativo adicional, uma Falha Crítica não pode ser rerrolada. Se ocorrer uma Falha Crítica em uma rerrolagem, ela se torna automaticamente o resultado final e encerra a possibilidade de rerrolar.
+
+
+=== Bene<def:sistema_bene>
+
+Bene é um metarrecurso que pode ser usado para diminuir a aleatoriedade do jogo ou afetar a narrativa. São intransferíveis a menos que alguma Habilidade diga o contrário e não acumulam entre as sessões. Além disso, podem ser usados em qualquer momento, mesmo com o personagem Incapacitado ou interrompendo o turno de outro personagem.
+
+- Rerrolar uma Rolagem de Característica.
+- Recuperar do Estado Abalado.
+- Realizar uma Ação de #link(<def:acao_absorver>)[Absorver].
+- Sacar uma nova Carta de Ação (após todos terem sacado o que devem).
+- Rerrolar uma Rolagem de Dano.
+- Influenciar a História.
+
+*Curinga:* Sempre que uma personagem de jogador ou aliado sacar um Curinga como Carta de Ação, todas as personagens de jogadores e NPC Cartas Selvagens aliados no encontro recebem 1 Bene. Por outro lado, sempre que um NPC adversário sacar um Curinga, o Diretor recebe 1 Bene na sua Reserva Geral e todos os NPCs Cartas Selvagenns adversários no encontro recebem 1 Bene para suas Reservas Próprias.
+
+*Início da Sessão:* Por padrão, cada personagem de jogador começa a sessão com 3 Benes e o Diretor começa com 1 Bene por jogador na sessão na sua Reserva Geral.
+
+*NPC Carta Selvagem:* Todo NPC Carta Selvagem entra em jogo com 2 Benes na Reserva Própria, de modo que esses Benes só podem ser usados por ele e são removidos se ele sair de jogo.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Interlúdio*]<def:sistema_bene_interludio>
+
+Quando o Diretor achar adequado, preferencialmente em momentos de transição narrativa, pode ocorrer um Interlúdio. Cada jogador pode contar uma história sob o ponto de vista da sua personagem de acordo com alguns temas. Para participar, cada jogador que desejar saca uma carta do baralho e contam a história na ordem usual da Carta de Iniciativa. O naipe da carta dará a cada um 3 escolhas de tema: Pausa, Histórico, ou Jornada. Jogadores que optarem por Jornada podem contar a história juntos, decidindo o naipe entre os sacados.
+
+Se algum jogador sacar Curinga, todos os personagens de jogadores ganham 1 Bene extra e devem escolher por consenso o naipe e a categoria.
+
+- *♠-Pausa:* A personagem passa algum tempo sozinha em contemplação silenciosa. O que ela faz?
+- *♠-Histórico:* Uma grande vitória ou triunfo pessoal.
+- *♠-Jornada:* Um obstáculo difícil superado pelo grupo ao longo do caminho.
+
+
+- *♡-Pausa:* A personagem pratica uma perícia ou habilidade. Qual?
+- *♡-Histórico:* Uma história sobre o maior amor da personagem - perdido, encontrado, presente ou lhe esperando em casa.
+- *♡-Jornada:* Como o grupo encarou uma provação desafiadora na jornada.
+
+
+- *♢-Pausa:* A personagem estuda ou trabalha em um objeto de alguma espécie. Qual?
+- *♢-Histórico:* Algo que sua personagem quer ou já possui. Pode ser um bem material, reconhecimento, um objetivo político ou mesmo uma viagem que deseja fazer para algum destino incrível.
+- *♢-Jornada:* Como o grupo encontrou algo que o ajudou ao longo do caminho, como um oásis, um tesouro menor, munição, comida, nativos amistosos, etc.
+
+
+- *♣-Pausa:* Sua personagem está remoendo ou com raiva de algo. O que é, e como se comporta?
+- *♣-Histórico:* Uma história de infortúnio sobre o passado, talvez revelando algo de suas Complicações ou um segredo sombrio.
+- *♣-Jornada:* Uma provação que o grupo superou em sua jornada: a morte trágica de um Extra favorito, suprimentos perdidos ou estragados, uma falha mecânica, tempo péssimo e daí em diante.
+
+
+Todos que participarem do Interlúdio ganham 1 Bene.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Recompensa e Bene #sym.mercury*]<def:sistema_bene_recompensa>
+
+O Diretor pode e deve recompensar jogadores com Benes por:
+
+- *Criatividade:* Fazer a personagem agir de modo inteligente e criativo. Exemplos: elaborar um plano contra-intuitivo devido a alguma informação que o jogador se lembrou da ambientação; usar uma Habilidade de forma incomum.
+
+- *Diversão:* Enriquecer o momento do jogo, tornando-o mais único ou memorável. Exemplos: dar uma boa tirada, piada ou referência que faça o grupo rir; falhar absurdamente ou obter um sucesso épico inesperado.
+
+- *Interpretação:* Interpretar bem a personagem -- sem ser babaca --, em especial quando as Complicações causarem problemas ou aparecerem narrativamente em jogo. Exemplos: sacrificar ganho pessoal por um NPC com quem tem um relacionamento; mostrar a dificuldade associada com uma de suas Complicações.
+
+- *Prestatividade:* Fazer algo pelo grupo de jogo na sessão. Exemplos: desenhar uma das personagem; levar salgadinhos para todos; ser responsável por embaralhar o baralho.
+
+
+No entanto, isso pode demandar muito encargo cognitivo do Diretor e não valorizar a percepção ou experiência dos demais jogadores sobre as personagens ou suas contribuições enquanto jogadores. Por isso, propõe-se a seguinte mecânica para descentralizar o processo decisivo de recompensas:
+
++ Sempre que um jogador (ou Diretor) acreditar que um dos critérios acima foi atendido por si mesmo ou outro jogador, pode expressar a sua convicção pronunciando "Bene!".
++ Se ao menos 50% dos jogadores concordarem, também pronunciando "Bene!", então o Diretor concede 1 Bene.
++ Se menos de 50% dos jogadores concordarem, então o Bene foi vetado e segue o jogo.
+
+#tip-box[Como são uma parte importante do sistema, é importante que os jogadores não fiquem só acumulando Benes para uma eventualidade. Para isso, é necessário que se mantenha o fluxo de Benes ao longo da sessão.]
  
-- *Planejamento*. O plajemaneto consiste primariamente no _SITREP_ (_Situation Report_) e _ISTAR_ (_Intelligence, Surveillance, Target Acquisition, and Reconnaissance_), associados com a elaboração do plano de ação e obtenção dos equipamentos para realizá-lo. O foco dessa fase é o levantamento de informação.
 
-- *Infiltração*. A infiltração consiste na mobilização do time e dos equipamentos de um abrigo para uma área designada dentro dos termos planejados. O foco dessa fase é a logística.
+=== Carta Selvagem<def:sistema_carta_selvagem>
 
-- *Produção*. A produção consiste na execução do plano de ação e suas adaptações durante a Operação. O foco dessa fase são os conflitos (físicos ou sociais) envolvidos com a Operação.
+Personagens de jogadores, NPCs importantes e oponentes especiais são chamados de *Cartas Selvagens*. Ser uma Carta Selvagem confere os seguintes benefícios:
 
-- *Exfiltração*. A exfiltração consiste na mobilização do time e dos equipamentos de uma área designado para um abrigo dentro dos termos planejados. O foco dessa fase é a logística.
+- Pode sofrer 3 Ferimentos antes de ficar no Estado Incapacitado.
+- Rola um Dado Selvagem junto com seu dado de Característica e fica com o maior.
+- Possui, no mínimo, 2 Benes no começo de cada sessão de jogo.
+- Recebe individualmente uma Carta de Ação.
 
-Por fim, a terceira e última parte da sessão de jogo é dedicada às interações dos personagens ao chegarem em um abrigo, como o _debriefing_ e recebimento (ou não) do pagamento. Também se inclui aqui o descarte dos equipamentos e outras possíveis evidências da existência ou execução do plano. Por fim, os personagens declaram o que farão na Pausa. Caso seja oportuno, o Diretor também anuncia neste momento qualquer Progresso que seja devido.
 
-Note que o foco em cada fase do PIPE não quer dizer exclusividade. No entanto, o excesso de atividades fora do foco da fase indica falha no planejamento ou execução.
+Em regra, o Dado Selvagem é um d6, a menos que alguma Vantagem ou Poder diga o contrário, e seu benefício é por ação. Assim, mesmo quando uma Carta Selvagem rola múltiplos dados para uma única ação, rola também um único Dado Selvagem que pode substituir qualquer um dos outros dados rolados da ação.
 
-Na fase de Planejamento, cada personagem possui até 4 *Preparações* que pode realizar. Essas Preparações são ações para levantar informações, equipamentos ou outras questões de interesse para a Operação. Dependendo de suas Complicações, esse número é reduzido. Por exemplo, personagens com Obrigação (Menor) possuem 2 Preparações, e com Obrigação (Maior) somente 1 Preparação. Dar Suporte à Preparação de outra personagem também contabiliza como uma Preparação.
+O Dado Selvagem e o Dado de Característica são avaliados separadamente com relação aos Áses.
 
-Cada Operação é composta por um ou mais *Atividades*, que são os os seus elementos mais simples. Uma Operação pode combinar as Atividades de modo que as suas propriedades são a soma ou combinação das propriedades de cada Atividade componente. Essas propriedades são:
 
-- *Lucrabilidade*. Essa propriedade indica o ganho mínimo em Pontos de Logística [@def:logistica] de uma Atividade, entre Baixa ($+1$), Média ($+2$) e Alta ($+3$). No caso de Operações, é a soma da Lucrabilidade de todas as Atividades componentes.
+=== Extra<def:sistema_extra>
 
-- *Reputação Mínima*. Essa propriedade indica o nível de especialização e a barreira de entrada em termos da Reputação [@def:reputacao] que ao menos um personagem do grupo deve ter para que a Atividade seja oferecida, entre Baixa ($d 4$), Média ($d 6$) e Alta ($d 8$). No caso de Operações, é a soma Reputação Mínima de todas as Atividades componentes, onde considera-se que $d 4$ vale $1$, $d 6$ vale $2$, $d 8$ vale $3$ e assim sucessivamente, até o máximo de $d 12$ que vale $5$ ou mais.
+A maioria dos NPCs, familiares ou companheiros dos personagens dos jogadores são *Extras*. Ser um Extra implica no seguinte:
 
-- *Modificador de Dificuldade*. Essa propriedade indica o aumento de complexidade de uma Atividade causada por um ou mais parâmetros, entre Fácil ($+0$), Médio ($+1$) e Difícil ($+2$). No caso de Operações, é a soma dos Modificadores de Dificuldade distintos de cada parâmetro possível em todas as Atividades componentes.
+- Fica no Estado Incapacitado ao sofrer 1 Ferimento.
+- Não possui Bene próprio.
+- Recebe coletivamente uma Carta de Ação (para Extras semelhantes).
+- Pode fazer Rolagem em Grupo.
 
-- *Adicional Máximo*. Essa propriedade indica o limite do incremento em Pontos de Logística decorrente de aumentos de complexidades, independente da quantidade de parâmetros disponíveis para uma Atividade. Esse limite depende da Atividade. No caso das Operações, é a soma a Lucrabilidade com os Modificadores de Dificuldade limitados pelo Adicional Máximo de cada Atividade componente. Modificadores de Dificuldade acima do Adicional Máximo em uma Atividade não traz retorno financeiro adicional, mas pode ter impacto no aumento da Reputação [@def:reputacao].
+Se for importante saber o que acontece com Extras que foram Incapacitados durante uma sessão, faça um teste de Vigor para cada ou em Grupos. Quem obtiver Sucesso, sobrevive para receber tratamento, encarceramento ou a consequência adequada.
 
-- *Dificuldade Potencial*. Essa propriedade diz respeito somente à Operação e é a soma das Reputações Mínimas das Atividades, acrescida dos Modificadores de Dificuldade distintos de cada parâmetro possível nas Atividades componentes da Operação, independente do Adicional Máximo em cada Atividade.
 
-- *Dificuldade Efetiva*. Essa propriedade diz respeito somente à Operação e é a soma das Reputações Mínimas das Atividades, acrescida dos Modificadores de Dificuldades distintos de cada parâmetro bem-sucedido nas Atividades componentes ao final da Operação, independente do Adicional Máximo em cada Atividade.
+#heading(level: 4, outlined: false, numbering: none)[*#sym.penta.filled Grupo de Extras #sym.mercury*]<def:sistema_extra_grupo>
 
+Um *Grupo* é um número razoável de Extras semelhantes o suficiente e que farão uma mesma ação. O Diretor ou jogador que esteja liderando os Extras pode agrupá-los no início de cada rodada, antes de sacar as Cartas de Ação, de modo que não precise fazer rolagem para cada um individualmente. Nesta situação, rola-se um Dado Selvagem junto com a rolagem de Característica para obter o resultado do Grupo.
 
-#heading(level: 3, outlined: false)[Destruição]<def:atividade_destruicao>
+É razoável que um Grupo tenha entre 2 até 5 Extras. Acima disso, pode-se usar o Grupo, mas aumentando em 1 o tipo do Dado Selvagem para cada 5 a mais (até o máximo de d12).
 
-A destruição envolve a eliminação ou debilitação de uma pessoa, objeto ou local P designado dentro de determinados parâmetros Z. Lucrabilidade Média e Reputação Mínima Média. Exemplos: assassinar um cientista durante um evento; sabotar o novo protótipo de uma corporação durante o transporte para a apresentação; desativar um prédio comercial usando cargas explosivas.
 
+=== Rolagem Resistida<def:sistema_rolagem_resistida>
 
-#heading(level: 3, outlined: false)[Diversão]<def:atividade_diversao>
+Quem realiza ativamente a ação de rolagem resistida sempre obtém seu total na Característica primeiro (incluindo quaisquer rerrolagens), e deve conseguir ao menos um Sucesso com Dificuldade padrão ou falha diretamente. Quem se defende rola a seguir e deve igualar ou exceder o resultado para vencer a disputa. Ou seja, o resultado final de quem iniciou a rolagem resistida se torna a Dificuldade na rolagem do defensor.
 
-A diversão envolve qualquer atividade voltada para manipular ou desviar a atenção sobre uma pessoa, objeto ou local P designado dentro de determinados parâmetros Z. Lucrabilidade Baixa e Reputação Mínima Baixa. Exemplos: incitar uma rebelião no presídio para facilitar a fuga de um chefe da máfia local; aterrorizar um investigador para tirá-lo de uma investigação; colocar barricadas nas ruas e segurar as forças policiais enquanto outro time escapa de uma armadilha.
+Para determinar os efeitos de Ampliações, quem venceu a rolagem resistida considera o total de quem perdeu como a Dificuldade.
 
 
-#heading(level: 3, outlined: false)[Espionagem]<def:atividade_espionagem>
+=== Rolagem de Dano<def:sistema_rolagem_dano>
 
-A espionagem envolve a obtenção de informações ou evidências materiais Q sobre uma pessoa, objeto ou local P designado dentro de determinados parâmetros Z. Lucrabilidade Média e Reputação Mínima Média. Exemplos: tirar fotos comprometedoras de um executivo com a amante durante um evento; roubar as especificações do novo protótipo de uma coporação sem ser detectado; descobrir a identidade de um informante da polícia e publicar a informação.
+Para resolver uma situação em que há perigo à integridade física de uma personagem, utiliza-se uma *Rolagem de Dano* associada à fonte do perigo. Para tal, rola-se um ou mais dados de acordo com a fonte, para obter o número correspondente de *Resultado do Dado*. Todas as Rolagens de Dano podem gerar Áses. Depois de os Áses são avaliados, somam-se todos os Resultados dos Dados e aplicam-se quaisquer Modificadores.
 
+Em geral, armas de combate à distância causam dano com tipo de dado fixo e armas corpo-a-corpo causam dano com tipo de dado igual ao do Atributo Força do atacante mais um segundo tipo de dado dependente da arma. Mesmo com a Força sendo usada para determinar o dano, essa não é uma rolagem de Característica. Assim, Cartas Selvagens não adicionam seu Dado Selvagem à Rolagem de Dano.
 
-#heading(level: 3, outlined: false)[Extração]<def:atividade_extracao>
+Se a Rolagem de Dano for menor que a Resistência do alvo, ele é atingido, mas não há efeito em jogo. Se o dano for igual ou maior que a sua Resistência, ele está em Estado Abalado. Cada Ampliação na Rolagem de Dano também inflige 1 Ferimento:
 
-A extração envolve o transporte e alocação de uma pessoa ou objeto P partindo de um local X não-seguro para outro local Y designado dentro de determinados parâmetros Z. Lucrabilidade Alta e Reputação Mínima Alta. Exemplos: sequestrar um executivo e levá-lo para a corporação concorrente sem deixar evidências públicas; roubar o novo protótipo de uma corporação em uma ação violenta; libertar um chefe da máfia local de um presídio fazendo-o sair pela porta da frente.
+- *Sucesso:* O alvo fica Abalado. Se já estava Abalado e o segundo resultado for algum tipo de dano físico (não um Desafio que resulte em Estado Abalado, por exemplo), continua nesse Estado e sofre 1 Ferimento.
+- *Ampliação:* Sofre 1 Ferimento para cada Ampliação na Rolagem de Dano e fica Abalado.
 
 
-#heading(level: 3, outlined: false)[Inserção]<def:atividade_insercao>
+*Bônus de Dano:* Se conseguir uma Ampliação no seu Ataque, adicione +1d6 de bônus ao total final do dano. O dado de bônus também pode gerar um Ás. Bônus de dano se aplica a todos os Ataques, incluindo Ativação de Poderes e armas com Ataque em Área.
 
-A inserção envolve o transporte e alocação de uma pessoa ou objeto P partindo de um local X para outro local não-seguro Y designado dentro de determinados parâmetros Z. Lucrabilidade Média e Reputação Mínima Alta. Exemplos: transportar um espião para uma área restrita sem deixar rastros; plantar provas falsas na residência de um político e gravar a ação; levar um pacote secreto para um ponto de encontro sem chamar a atenção das autoridades.
 
+== Características Principais<def:caracteristica>
 
-#heading(level: 3, outlined: false)[Proteção]<def:atividade_protecao>
+Personagens são definidas por Atributos e Perícias, chamados coletivamente de Características Principais (ou só Características), e ambos funcionam exatamente da mesma maneira. Atributos e Perícias são classificados por tipo de dado, geralmente de d4 até d12, com um d6 sendo a média para humanos adultos.
 
-A proteção envolve a manutenção e vigilância de uma pessoa, objeto ou local P designado dentro de determinados parâmetros Z. Lucrabilidade Baixa e Reputação Mínima Média. Exemplos: fazer a segurança de um VIP sem o próprio perceber; guardar um protótipo de uma corporação durante o transporte para a apresentação; manter uma área restrita de ser invadida.
 
-#figure(
-  table(
-    columns: 3,
-    [Atividade], [Pontos de Logística], [Adicional Máximo],
-    [Destruição], [$+2$], [$+2$],
-    [Diversão], [$+1$], [$+1$],
-    [Espionagem], [$+2$], [$+2$],
-    [Extração], [$+3$], [$+2$],
-    [Inserção], [$+2$], [$+3$],
-    [Proteção], [$+1$], [$+2$],
-  ),
-  caption: [Valores das Atividades],
-)<table:lucrabilidade>
+=== Atributos<def:atributo>
 
+Toda personagem começa com d4 em cada um dos 5 Atributos e 5 pontos para aumentar seus Atributos, ao custo de 1 ponto por aumento do tipo de dado. O jogador é livre para gastar estes pontos da forma que desejar, com uma exceção: nenhum Atributo pode ser elevado acima de d12 a menos que uma Habilidade diga o contrário. Se disser, cada aumento acima de d12 adiciona um modificador de +1.
 
-== Campanha<def:campanha>
+Atributos possuem uma natureza passiva e inata. Normalmente são usados para resistir algum efeito ou ação de adversário. Além disso, alguns Atributos estão vinculados a certas Perícias e o custo para aumentar o tipo de dado de uma Perícia depende do valor do Atributo associado.
 
-Uma campanha é definida primariamente por um *Enredo*. O Enredo é diferente de uma história, no sentido de ser somente um arcabouço criado pelo Diretor no qual os personagens vão colaborativamente construir a história. Sendo assim, ele é parte da exposição inicial da narrativa e não um segredo do Diretor para os jogadores descobrirem. Todo Enredo é composto por alguns elementos obtidos pela resposta de algumas perguntas:
+#warning-box[Atributos geralmente dão pistas visíveis sobre fraqueza ou excelência no seu âmbito. Um personagem com Força d4 parece fracote, com Astúcia d4 é claramente de inteligência subnormal, com Vigor d10 está em ótimo condicionamento físico. Blocos de Características *não* são ofuscados, seja entre jogadores ou de NPCs. Então ter um Atributo com d4 é e deve ser uma fraqueza a ser explorada por adversários! Logo, não existe _dump stat_ e todos os Atributos são importantes de alguma maneira para qualquer arquétipo de personagem.]
 
-- *Que grupos estão no centro do Enredo?* A resposta dá as facções que estão impulsionando o Enredo por meio de alguma mudança no _status quo_.
 
-"_Conflict is one kind of behavior. There are others, equally important in any human life, such as relating, finding, losing, bearing, discovering, parting, changing_" (Ursula K. LeGuin).
+#heading(level: 4, outlined: false, numbering: none)[*#sym.penta.filled Agilidade*]<def:atributo_agilidade>
 
-- *Quais são os principais envolvidos?* A resposta dá os NPCs centrais que fazem parte Enredo, inclusive os que se opõem - interna ou externamente - às facções.
+Agilidade é a destreza e coordenação motora fina. Esse Atributo está associado a 9 das 27 Perícias: Atirar, Atletismo, Cavalgar, Dirigir, Furtividade, Ladinagem, Lutar, Navegar, e Pilotar. Além disso, também é usada para Evadir de Ataques de Área, e para Resistir contra Desafios feitos com essas mesmas Perícias.
 
-- *O que querem fazer?* A resposta dá os objetivos principais das facções e dos NPCs centrais.
 
-- *Por que querem fazer?* A resposta dá as motivações principais dos NPCs centrais.
+#heading(level: 4, outlined: false, numbering: none)[*#sym.penta.filled Astúcia*]<def:atributo_astucia>
 
-- *Onde querem fazer?* A resposta dá o cenário ou as localidades principais onde o Enredo irá se desenrolar.
+Astúcia é a capacidade de raciocínio, inteligência fluida e concentração mental. Esse Atributo está associado a 15 das 27 Perícias: Ciência, Conhecimento Acadêmico, Conhecimento de Batalha, Conhecimento Geral, Consertar, Curar, Eletrônica, Hackear, Jogar, Ocultismo, Perceber, Pesquisar, Provocar, Psiônico, e Sobrevivência. Além disso, também está associada ao Alcance de seus Poderes, e Resistir tanto contra Poderes mentais (p.e. Ilusão) quanto Desafios feitos com essas mesmas Perícias.
 
-- *Como pretendem fazer?* A resposta dá o caminho geral pelo qual cada NPC pretende resolver o Enredo.
 
-Além disso, a campanha também depende da definição de uma ou mais *Mecânicas*. Uma Mecânica é diferente do Enredo e da história, porque possui um elemento associado às regras do jogo, unindo os elementos narrativos com o sistema de jogo. Analogamente, a descrição de cada Mecânica também é parte da exposição inicial e não um segredo do Diretor para os jogadores descobrirem. Em especial, toda campanha possui uma *Mecânica de Fim de Jogo* que dá as condições e parâmetros para a resolução do Enredo. Essa Mecânica é composta pela resposta da seguinte pergunta:
+#heading(level: 4, outlined: false, numbering: none)[*#sym.penta.filled Espírito*]<def:atributo_espirito>
 
-- *Quando pretendem fazer?* A resposta dá a janela de tempo ou as condições de jogo para resolver o Enredo.
+Espírito é resiliência mental, força de vontade e noção de _ego_ ou ipseidade. Esse Atributo está associado a 3 das 27 Perícias: Intimidar, Performance, e Persuadir. Além disso, também é usado para se Recuperar de Estados mentais (p.e. Abalado), e para Resistir tanto contra Poderes mentais (p.e. Fantoche) quanto Desafios feitos com essas mesmas Perícias.
 
-Há várias outras Mecânicas que também fazem parte da campanha, como a de Operação [@def:operacao] e outros Regras da Ambientação. No entanto, estas Mecânicas não são necessárias para a definição da campanha, ao contrário da Mecânica de Fim de Jogo.
 
+#heading(level: 4, outlined: false, numbering: none)[*#sym.penta.filled Força*]<def:atributo_forca>
 
-#heading(level: 3, outlined: false)[Grande Jogo]<def:grande_jogo>
+Força é capacidade física de aplicar força mecânica com o corpo. É usada para Resistir as Ações Empurrar e Derrubar, para utilizar eficientemente alguns Equipamentos com Força Mínima (p.e. Armaduras Pesadas), e está associada ao #link(<def:encaixe>)[Ponto de Encaixe] e ao dano causado com armas que dependem de força física.
 
-A Mecânica de Fim de Jogo mais comum na ambientação é denominada de *Grande Jogo*, abarcando a disputa entre corporações do G$10$. Para essa Mecânica, estabelecemos, no mínimo, $2$ corporações como facções centrais. Outras facções podem ser adicionadas, incluindo organizações criminosas, políticas ou comunitárias. Entretanto, o eixo principal se dá entre as corporações e empregamos uma marcação com (★) para distingui-las das demais.
-    
-Cada facção possui dois atributos na forma de escalas de $-10$ a $10$ denominadas *Poder* e *Liderança* que começam a campanha no zero. A cada sessão de jogo, as ações dos personagens e as *Hostilidades* irão determinar as mudanças no Poder e Liderança das facções com base no tipo de Operações que realizaram. As Hostilidades [@def:hostilidade] são usualmente definidas no início de cada sessão e resolvidas ao seu final, tendo os efeitos relatados no início da sessão seguinte, junto da narração das consequências da Operação realizada pelos personagens.
 
-- *Poder* representa o ganho relativo de recursos e capacidade em relação ao Enredo. Portanto, se há duas facções com Poder $3$, isso não se traduz em ambas serem igualmente poderosas -- somente significa que ganharam poder com respeito ao seu objetivo principal no Enredo. Caso uma fação com (★) alcance Poder $10$, então possui os recursos materiais para resolver o Enredo (*O que querem fazer?*), mas não necessariamente a capacidade política de determinar o meio (*Como pretendem fazer?*). Por outro lado, caso uma facção não-corporativa alcance Poder $10$, então pode favorecer uma das corporações em troca de algum benefício, mas não necessariamente possui o consenso político para determinar qual das corporações. Em todos os casos, qualquer facção que alcance Poder $-10$ está fora do Grande Jogo, ou seja, não será mais fonte de Operações ou Hostilidades até o fim da campanha.
+#heading(level: 4, outlined: false, numbering: none)[*#sym.penta.filled Vigor*]<def:atributo_vigor>
 
-- *Liderança* representa a situação política interna da facção em relação ao Enredo. Toda facção começa o jogo com uma ala minoritária e uma ala majoritária, cada uma representada por um NPC central. Em Liderança $-10$, a ala minoritária toma o controle; já em Liderança $10$, a ala majoritária consolida o controle. Caso uma facção com (★) alcance Liderança $-10$ ou $10$, então obteve capacidade política para resolver o Enredo (*Como pretendem fazer?*), mas não necessariamente possui os recursos materiais para isso (*O que querem fazer?*). Por outro lado, caso uma facção não-corporativa alcance Liderança $-10$ ou $10$, então conseguiu o consenso político para determinar qual das corporações vai favorecer, mas não necessariamente possui os recursos materiais para fazê-lo. Em todos os casos, qualquer facção que alcance Liderança $-10$ ou $10$ tira do Grande Jogo o NPC central da ala perdedora, ou seja, esse NPC não será mais fonte de Operações ou Hostilidades até o fim da campanha.
+Vigor é saúde geral, tolerância contra abusos físicos e manutenção da homeostase. É usado para Resistir contra Poderes que afetem o funcionamento do corpo (p.e. Cegar), para se Recuperar de Estados físicos (p.e. Sangrando ou Atordoado), e está associado à Resistência e #link(<def:acao_absorver>)[Absorver].
 
-As escalas são dispostas como abaixo:
 
-- Facção Corporativa (★)
+=== Perícias<def:pericia>
 
-  - Poder
-  
-    > ○|-|-|-|-|-|-|-|-|-|-X-|-|-|-|-|-|-|-|-|-|○
+Toda personagem começa com d4 em cada uma das 5 Perícias Básicas (Altetismo, Conhecimento Geral, Furtividade, Perceber e Persuadir) e 15 pontos para aumentar ou comprar novas Perícias, ao custo de 1 ponto por aumento do tipo de dado, desde que a Perícia tenha tipo de dado igual ou menor do que o Atributo associado. Caso contrário, quando excede, o custo passa a ser de 2 pontos por aumento do tipo de dado. O jogador é livre para gastar esse pontos da forma que desejar, com a mesma exceção dos Atributos: nenhuma Perícia pode ser elevada acima de d12 a menos que uma Habilidade diga o contrário. Se disse, cada aumento acima de d12 adiciona um modificador de +1.
 
-  - Liderança
-  
-    > ○|-|-|-|-|-|-|-|-|-|-X-|-|-|-|-|-|-|-|-|-|○
+Além disso, como parte da Regra da Ambientação, nenhuma personagem de jogador pode começar com Perícia maior que d8 na sua criação.
 
-     
-- Facção Não-Corporativa
-    
-  - Poder
-  
-    > ○|-|-|-|-|-|-|-|-|-|-X-|-|-|-|-|-|-|-|-|-|○
+Perícias possuem uma natureza ativa. Normalmente são usados para fazer algo ou quando duas personagens estão fazendo rolagens opostas (ao invés de uma estar meramente resistindo). Toda Perícia está associada a algum Atributo por padrão, embora existam Vantagens que permitem trocar o Atributo associado.
 
-  - Liderança
-  
-    > ○|-|-|-|-|-|-|-|-|-|-X-|-|-|-|-|-|-|-|-|-|○
 
-Se uma facção não-corporativa alcançar Poder $10$ e Liderança $-10$ ou $10$ ao final de uma sessão de jogo, então, desse ponto em diante, ela adiciona metade do seu Poder (arredondado para baixo) ao Poder da corporação favorecida. Além disso, não ocorrerá mais mudança na sua Liderança e nem ocorrerão mais Hostilidade entre essa facção e a corporação favorecida até o final da campanha. Note que o Poder da facção não-corporativa ainda pode ser alterado por meio de ações dos personagens ou Hostilidades de outras facções. Logo, isso não ativa o fim de jogo por si só. Adicionalmente, caso existam duas ou mais facções não-corporativas que sejam rivais na campanha, o ganho e perda de Poder pode estar associado também com relações de território.
+== Características Derivadas<def:caracteristica_derivada>
 
-Se uma facção corporativa alcançar Poder $10$ e Liderança $-10$ ou $10$ em qualquer momento de uma sessão de jogo, mesmo sem ter resolvido todas as Hostilidades, então o fim de jogo é ativado e a próxima sessão será a *Sessão Final* da campanha. A Sessão Final consiste de uma Operação especial que irá resolver o Enredo, onde os personagens podem escolher cooperar com a corporação ou fazer com que a resolução do Enredo seja uma vitória pírrica para ela. A menos de alguma catástrofe, não é possível alterar a resolução do Enredo para além destas duas opções.
+Fora as Características, há 4 Características Derivadas (ou só Derivadas).
 
 
-#heading(level: 3, outlined: false)[Efeitos das Operações e Hostilidades]<def:hostilidade>
+=== Aparar<def:aparar>
 
-As *Hostilidades* são Atividades a mando das facções realizadas por outros grupos que não o dos personagens, produzindo majoritariamente os mesmos efeitos. Toda Hostilidade é ordenada pela ala majoritária de uma facção-fonte válida contra uma facção-alvo válida. Considera-se como facção-fonte válida qualquer facção que não tenha alcançado Poder -10, e como facção-alvo válida qualquer facção que já não seja alvo de uma outra Hostilidade nessa sessão. Cada facção-fonte válida determina uma Hostilidade e seu alvo no início da sessão (antes dos personagens escolherem a operação) e a resolve ao final da mesma do seguinte modo:
+Aparar é a Dificuldade para se atingir a personagem em combate corpo-a-corpo. Em geral, toda personagem possui Aparar base igual a $2 + ("Lutar" #sym.div 2)$, modificado por quaisquer Habilidade que possua. Para valores de Lutar maiores que d12, adiciona-se metade do modificador fixo arredondado para baixo.
 
-+ As facções são ordenadas alfabeticamente de $1$ até $n$;
-+ Cada facção-fonte rola o menor dado possível com, no mínimo, $n$ faces para definir a facção-alvo;
-+ Caso o número sorteado não seja válido, o Diretor escolhe a facção-alvo;
-+ Cada facção-fonte rola um $d 6$ para determinar o tipo de Hostilidade;
-+ Caso o número sorteado não seja válido, o Diretor escolhe o tipo de Hostilidade;
-+ Ao final da sessão, cada facção rola um d6 para determinar o sucesso da Hostilidade com TN $4$.
 
-O sucesso de uma Operação ou Hostilidade incorre no aumento ou diminuição do Poder e Liderança das facções relacionadas. Estas podem ser facções-fonte (F) ou facções-alvo (A), como na tabela abaixo [@table:hostilidade]. Caso a Hostilidade obtenha Ampliação, então adicionalmente a facção-fonte aumenta em $1$ a Liderança. Além disso, uma Operação que cumpriu todos os seus parâmetros é equiparada à Hostilidade com Ampliação, produzindo o mesmo efeito. Por outro lado, caso a Hostilidade seja uma Falha Crítica, então a facção-fonte diminui em $1$ a Liderança. Uma Operação que falhe catastroficamente é equiparada à Hostilidade com Falha Crítica. Caso uma facção deixe de ser uma facção-fonte válida em qualquer ponto da sessão de jogo, cessa qualquer Hostilidade sua que não tenha sido realizada e a facção passa a adotar Proteção em todas sessões de jogo subsequente até o final da campanha.
- 
-#figure(
-  table(
-    columns: 6,
-    [m], [Atividade], [Poder (F)], [Poder (A)], [Líder (F)], [Líder (A)],
-    [1], [Destruição], [$0$], [$-2$], [$0$], [$-1$],
-    [-], [Diversão], [$0$], [$0$], [$0$], [$-1$],
-    [2], [Espionagem], [$+2$], [$0$], [$+1$], [$0$],
-    [3], [Extração], [$+1$], [$-1$], [$0$], [$-1$],
-    [4], [Inserção], [$+1$], [$-1$], [$+1$], [$0$],
-    [-], [Proteção], [$0$], [$0$], [$+1$], [$0$],
-  ),
-  caption: [Efeito das Operações ou Hostilidades nas facções envolvidas],
-)<table:hostilidade>
+=== Movimentação<def:movimentacao>
 
-Dado que toda Hostilidade tem como mandante a ala majoritária, então se a facção-fonte e a facção-alvo forem as mesmas, a diminuição na Liderança da facção-alvo se traduz em aumento da Liderança da facção-fonte. O mesmo vale para Operações em que o mandante é da ala majoritária. Analogamente, se o mandante for a ala minoritária, então o aumento na Liderança da facção-fonte se traduz em diminuição da Liderança da facção-alvo. Operações e Hostilidades intestinas de uma facção não fazem com que a facção aumente o seu Poder, mas podem diminui-lo. Por exemplo, se uma ala encomendar uma Atividade Destruição contra a outra, então, se bem-sucedida, ela incorrerá em $-2$ de Poder para a facção como um todo; por outro lado, se a mesma ala encomendar uma Atividade Espionagem, então, se bem-sucedida, não incorrerá nenhuma mudança no Poder.
+Movimentação é a distância máxima em metros que a personagem consegue se deslocar com uma Ação #link(<def:acao_mover>)[Mover] por turno. Em geral, toda personagem possui Movimentação base igual a 12, modificado por quaisquer Habilidade que possua.
 
-Os personagens podem convencer a facção-fonte da importância de sua Operação e fazê-la trocar a facção-alvo e o tipo de Hostilidade sorteado para agir com Diversão ou Proteção. Caso viável, isso é resolvido como um Conflito Social. A dificuldade depende da complexidade e importância da Operação dos personagens, tal qual as suas influências e imagem com a facção. Adicionalmente, essas Atividades possuem efeitos distintos se forem realizadas como Operações ou como Hostilidades. Assim:
 
-- *Diversão*. Quando realizada com sucesso como Operação, dá um bônus de $+2$ na Hostilidade da facção-fonte dessa sessão de jogo. Caso os personagens cumpram todos os parâmetros da Operação, se existirem, o bônus é aumentado para $+4$. Por outro lado, quando for realizada como Hostilidade, o Diretor rola o $d 6$ *antes* da Operação dos personagens. Em caso de Sucesso, a Diversão dá aos personagens um bônus de $+1$ de Suporte em todas as rolagens durante a fase de Infiltração ou Exfiltração (escolha dos personagens). Com Ampliação, o bônus se amplica a ambas as fases. A Falha não implica em nenhum efeito para a Operação, mas a Falha Crítica causa um problema significativo: todos os personagens perdem $1$ Benny.
+=== Resistência<def:resistencia>
 
-- *Proteção*. Quando realizada com sucesso como Operação, faz com que a rolagem da Hostilidade associada seja automaticamente uma Falha. Caso os personagens cumpram todos os parâmetros da Operação, se existirem, então a Hostilidade é automaticamente uma Falha Crítica. Por outro lado, quando for realizada como Hostilidade, o efeito depende de se a Proteção está ou não relacionada à Operação dos personagens. Se relacionada, o Diretor rola o $d 6$ *antes* da Operação. Em caso de Sucesso, a Proteção dá aos personagens um bônus de $+1$ de Suporte em todas as rolagens durante a fase de Infiltração, ou Produção, ou Exfiltração (escolha dos personagens). Com Ampliação, o bônus é aumentado para $+2$. Se não relacionada, então a rolagem é ao final da sessão de jogo, antes da rolagem da Hostilidade associada. Caso Sucesso, a Proteção dá uma penalidade de $-2$ à Hostilidade associada. Com Ampliação, a penalidade aumenta para $-4$. Note que Proteção envolve a presença de outro grupo de agentes durante a Operação e não é recomendado para casos em que é furtividade é necessária.
+Resistência é o limiar de dano que a personagem é capaz de suportar sem ser Ferido. Rolagens de dano que igualem ou excedam a Resistência causam Abalado ou Ferido. Em geral, toda personagem possui Resistência base igual a $2 + ("Vigor" #sym.div 2)$, modificado pelo seu Tamanho e quaisquer Habilidade que possua. Para valores de Vigor maiores que d12, adiciona-se metade do modificador fixo arredondado para baixo.
 
 
-== Mapa de Relacionamentos<def:relacionamento>
+=== Tamanho<def:tamanho>
 
-A partir do arcabouço dado pelo Enredo, cada personagem deve responder uma única pergunta:
+Tamanho é a dimensão física da personagem. Toda personagens ou criatura tem Tamanho entre -4 (Minúscula) até 20 (Colossal). O Tamanho determina em qual #link(<def:acao_atacar_tamanho>)[Escala] está a criatura. Criaturas menores que Minúsculas (p.e. bactérias) não possuem Tamanho e são interagíveis fisicamente do mesmo modo que as demais. Idem para as maiores que Colossal. Em geral, a personagem de jogador possue Tamanho base igual a 0, modificado por quaisquer Habilidade que possua. O Tamanho modifica a Resistência da personagem.
 
-- *Por que se importar?* A resposta dá o interesse do personagem no Enredo.
 
-Para responder essa pergunta, o Diretor e os jogadores devem montar um *Mapa de Relacionamentos* na sessão zero. O Mapa de Relacionamentos auxilia os personagens a ter uma identidade e um senso de pertencimento narrativo, sendo o primeiro passo na produção da história propriamente dita. O Mapa de Relacionamentos é um grafo direcionado que começa com alguns vértices que representam as facções, NPCs centrais e localidades dados pelo Enredo. Os vértices são ditos *Entidades*. Além disso, inicialmente já são colocadas alguns arcos entre as Entidades, que representam as opiniões, associações e vínculos. Os arcos são ditos *Relações*. Caso os jogadores estejam dando continuidade a uma campanha anterior, esse processo é feito em cima do Mapa de Relacionamentos anterior. Ao final desse processo, temos o *Estado Inicial* do Mapa de Relacionamentos para a campanha.
+== Carta de Ação<def:carta>
 
-Algumas escolhas estéticas facilitam a leitura e manutenção do Mapa de Relacionamentos. Por padrão, convenciona-se que:
+As *Cartas de Ação* mantém um registro de quem age em que ordem e acrescentar um pouco de aleatoriedade ao combate. Quando um combate se inicia, o tempo de jogo é dividido na seguinte forma:
 
-+ Vértices (Entidades):
-  - Hexágonos são facções;
-  - Retângulos são personagens;
-  - Círculos são NPCs;
-  - Triângulos são localidades.
-+ Arcos (Relações):
-  - Arco com linha sólida para disposições ou opiniões públicas;
-  - Arco com linha tracejada para rumores;
-  - Arco com linha pontilhada para segredos;
-  - Arco com seta dupla para relações reflexivas (mútuas) ou de pertencimento.
+- *Rodada:* Uma rodada possui aproximadamente 6 segundos. Cada rodada é uma contagem regressiva completa de Cartas de Ação dos envolvidos no confronto.
 
-Após a montagem do Estado Inicial, caso não estejam no Mapa de Relacionamentos, os jogadores adicionam os vértices de seus personagens e de NPCs ditos *Pontos de Referência*. Estes são NPCs de suporte que fazem parte da história pessoal dos personagens, como familiares, amigos, mentores etc. Não há benefício mecânico imediato pelos Pontos de Referência e exige-se bom senso na quantidade por personagem. Por outro lado, caso um personagem deseje ter uma Complicação como Dependentes, então deve colocar o NPC associado no Mapa. De preferência, os jogadores devem adicionar até $3$ Pontos de Referência na ordem cronológica em que estes surgiram na vida do seu personagem. Além disso, os jogadores devem colocar os arcos entre seus próprios personagens e seus Pontos de Referência. Se um personagem posicionar um rumor, também pode determinar a sua veracidade, ou, caso não determine, a veracidade será determinada pelo Diretor.
+- *Turno:* O turno de cada personagem ocorre quando a sua Carta de Ação aparece na contagem. Caso uma personagem tenha Habilidade que permita ter mais do que 1 Carta de Ação, então o número de turnos que a personagem possui na rodada é igual ao número de Cartas de Ação que é permitida ter.
 
-A seguir, inicia-se uma etapa em $10$ rodadas. Nelas, cada *Ação de Descrição* é o detalhamento de uma Relação envolvendo a Entidade-fonte e a Entidade-destino, podendo ser pública, secreta ou somente um rumor de acordo com as seguintes regras:
+Assim, no início de cada rodada:
 
-+ Cada jogador faz uma Ação de Descrição por rodada;
-+ Cada rodada determina que tipo de Entidade pode ser fonte ou destino de uma Ação de Descrição dos jogadores;
-+ O primeiro jogador da rodada inicial é quem tirar o maior número no $d 20$, seguindo no sentido horário;
-+ O último jogador a agir em uma rodada é o primeiro a agir na rodada seguinte;
-+ O Diretor faz uma Ação de Descrição ao fim de cada rodada;
-+ A direcionalidade determina a Entidade-fonte e a Entidade-destino de uma Relação;
-+ Um jogador não pode fazer uma Ação de Descrição com o personagem ou Ponto de Referência de outro jogador como Entidade-fonte ou Entidade-Destino.
++ Defina os #link(<def:sistema_extra_grupo>)[Grupos].
++ Distribua para cada Carta Selvagem, Grupo ou Extra adversário avulso 1 Carta de Ação.
++ Extras aliados avulsos sob comando de personagens dos jogadores agem nas carta destas.
++ Extras devem compartilhar uma Carta de Ação ou pertencer ao mesmo Grupo para que possam agir ao mesmo tempo.
++ Após todas as cartas serem sacadas e quaisquer Habilidades resolvidas, inicia-se a #link(<def:carta_contagem>)[Contagem Regressiva Completa].
 
-As rodadas podem dar mais de uma opção de Ação de Descrição para os jogadores, que escolhem somente uma das opções por rodada. Caso a opção tenha uma (★), então o jogador pode criar um novo vértice do tipo estipulado no mapa. As rodadas são:
 
-+ Personagem para NPC (★);
-+ Personagem para Local (★) ou NPC para qualquer;
-+ Qualquer para qualquer ou personagem para qualquer (★);
-+ Qualquer para personagem;
-+ Personagem para Local (★) ou NPC para Local;
-+ Personagem para qualquer (★) ou qualquer para personagem;
-+ Personagem para qualquer (★);
-+ Qualquer para qualquer;
-+ Qualquer para personagem;
-+ Qualquer para qualquer.
+#heading(level: 3, outlined: false, numbering: none)[*#sym.penta.filled Contagem Regressiva #sym.mercury*]<def:carta_contagem>
 
-Ao fim da última rodada, os jogadores escolhem *por consenso* as Relações entre seus personagens e Pontos de Referências e cada um, individualmente, responde a pergunta inicial. Terminado esse processo, atribuímos o número $1$ ao Mapa de Relacionamentos. Esse número é a versão associada ao início da próxima sessão de jogo. Deste ponto em diante, no final de cada sessão de jogo, o Mapa de Relacionamentos é atualizado para refletir as mudanças no decorrer da história e tem a sua versão incrementada em $1$.
 
+A *Contagem Regressiva Completa* é feita percorrendo em ordem decrescente as Cartas de Ação dos envolvidos no combate. Como o #link(<def:taro>)[Baralho de Tarô] possui, para cada naipe, 10 cartas numeradas (do Ás ao Dez) e 4 cartas de face (Valete, Cavaleiro, Dama e Rei), então a ordem da contagem é do Rei ao Às. Empates são resolvidos pela ordem dos naipes. A ordem de precedência permanece alfabética invertida de acordo com a língua portuguesa, ou seja, Paus/_Wands_ (♣) > Ouros/_Pentacles_ (♢) > Espadas/_Swords_ (♠) > Copas/_Cups_(♡). Como mnemônico, vale o termo POEC dado pela primeira letra de cada naipe.
 
-== Ampliação e Perícias<def:efeito_raise>
 
-Mecânica para dar sentido em Ampliação nas perícias acadêmicas fora de combate. Por exemplo, permitir que o jogador com a Ampliação possa adicionar um efeito ou detalhe na cena, como uma versão mais fraca do uso de Benny.
+#heading(level: 3, outlined: false, numbering: none)[*#sym.penta.filled Curinga #sym.mercury*]<def:combate_curinga>
 
+Como disposto na regra de ambientação #link(<def:taro>)[Baralho de Tarô], dentre as Cartas de Ação há 3 Curingas na forma dos Arcanos Maiores sorteados no início de cada sessão. Em geral, personagem que sacou um Curinga age quando quiser e soma +2 em rolagens de Características e dano nesta rodada. Além disso, recebe um bônus e uma penalidade extra devido ao significado do #link(<def:arcano>)[Arcano Maior]. Embaralhe as Cartas de Ação depois de uma rodada em que um Curinga foi sacado.
 
-== Ponto de Efeito Adicional<def:efeito_adicional>
+*Lembrando:* Sempre que uma personagem de jogador ou aliado sacar um Curinga como Carta de Ação, todas as personagens de jogadores recebem 1 Bene. Por outro lado, sempre que um NPC adversário sacar um Curinga, o Diretor recebe 1 Bene na sua Reserva Geral e todos os NPCs adversários que sejam Cartas Selvagens no encontro recebem 1 Bene para suas Reservas Próprias.
 
-Durante o combate, em rolagens simples ou em rolagens opostas em que faça sentido, como Ataques, Poderes ou Testes, um personagem ganha $1$ *Ponto de Efeito Adicional* para cada Ampliação obtida. Estes pontos podem ser gastos naquela ação comprando um ou mais efeitos adicionais ofensivos (se iniciou a rolagem simples ou oposta) ou defensivos (se resistiu a rolagem oposta) com respeito ao adversário que os gerou. Os Pontos de Efeito Adicional não acumulam para outras ações e não podem ser usados contra outros adversários. Além disso, se um personagem obter uma Falha Crítica em um Ataque ou Teste, então o adversário ganha $2$ Pontos de Efeito Adicional para aplicar efeitos adicionais defensivos. Isso sobrepõe os efeitos usuais da Falha Crítica em Ataques e Testes, excetuados efeitos derivados dos equipamentos.
 
-Adicionalmente, caso um personagem que escolheu a ação Defesa seja atacado contra o seu Aparar e o adversário perca por $4$ ou mais, então é considerado como uma ou mais Ampliações e o personagem pode aplicar os efeitos adicionais defensivos naquela ação.
+== Ações<def:acao>
 
+A personagem realiza ao menos 1 Ação em toda rodada, no turno determinado por sua Carta de Ação. Além disso, pode realizar até 3 Ações em cada turno. Cada Ação adicional além da primeira inflige uma penalidade de -2 por Ações Múltiplas a todas as Ações feitas naquele turno. Cartas Selvagens rolam o seu Dado Selvagem em cada uma das Ações. Todas as Ações devem ser declaradas no início do turno e antes que qualquer dado seja rolado. As penalidades permanecem mesmo que uma Ação posterior não aconteça. As Ações são classificadas da seguinte maneira:
 
-#heading(level: 3, outlined: false)[Efeito em Ataque ou Poder]
+- *Ação Simples:* A Ação Simples (ou Ação) é uma atividade indivisível que é resolvida imediatamente.
 
-- *Atordoar ($1$)*: Ofensivo. Somente com dano de concussão. O personagem usa a capacidade concussiva de seu Ataque ou Poder para desabilitar alguma parte do corpo do adversário. Caso o ataque cause ao menos Abalado no adversário, então o adversário deve fazer uma rolagem de Vigor para evitar o efeito associado ao local atingido na Tabela de Lesões (SWADE-CR, p. 95) por $5$ rodadas. Isso acumula e não substitui o efeito causado por eventual Ferimento no local ou incapacitação.
+- *Ação Complexa:* A Ação Complexa é um conjunto de atividades que podem requerer um valor aleatório de tempo ou esforço para serem resolvidas, como 1d6 rodadas ou 3 Ações, a critério do Diretor.
 
+- *Ação Limitada:* A personagem só pode realizar 1 Ação Limitada no seu turno, qualquer que seja.
 
-- *Aumentar Dano ($1+$)*: Ofensivo. Adiciona $d 6$ de dano ao Ataque ou Poder contra o adversário. Pode ser comprado múltiplas vezes, aumentando o tipo de dado em $1$ por ponto adicional. Essa é a opção padrão da Ampliação em um Ataque.
+- *Ação Livre:* A personagem pode realizar várias Ações Livres simultaneamente dentro e fora do seu turno. Algumas Ações Livres ocorrem automaticamente no começo do turno da personagem e só podem ser tentadas uma vez naquele turno, como Recuperar. Outras Ações Livres podem ocorrer fora do turno da personagem, como Resistir ou Reagir, que podem surgir múltiplas vezes quando a situação demandar. Açãos Livre não conta no limite de 3 Ações por turno, não inflige penalidades em outras Ações e nem sofre penalidades por Ações Múltiplas.
 
+- *Ação Livre Limitada:* A personagem só pode realizar 1 Ação Livre Limitada no seu turno, qualquer que seja. Ação Livre Limitada não conta no limite de 3 Ações por turno, não inflige penalidades em outras Ações e nem sofre penalidades por Ações Múltiplas.
 
-- *Cegar Oponente ($1+$)*: Ofensivo ou Defensivo. O personagem emprega algum ardil para cegar temporariamente o adversário. Caso seja usado ofensivamente, o personagem pode escolher se ocorrerá antes ou depois do dano. Em todo caso, o adversário sofre o efeito do Poder Cegar até o fim do seu próximo turno. Pode ser comprado múltiplas vezes, fazendo com que o efeito do Cegar seja equivalente à ativação com Ampliação, exija rolagem de Vigor para anular o efeito ao final de cada turno, ou com a Modificação de Forte.
+Algumas Ações possuem Manobras ou Técnicas que permitem modificar as Ações básicas para melhor se adequar às necessidades táticas. Classificamos da seguinte maneira:
 
+- *Manobra:* É uma opção ou variação associada a uma Ação que a modifica de alguma forma quando usada.
 
-- *Colidir ($1+$)*: Ofensivo ou Defensivo. Somente se o personagem atende ao critério do Tamanho Faz Diferença no Empurrar. O personagem se choca contra o adversário para tirá-lo da postura. Caso seja usado ofensivamente, o personagem pode escolher se ocorrerá antes ou depois do dano. Em todo caso, o personagem causa uma Ação Livre de Empurrar contra o adversário e automaticamente é bem-sucedido na rolagem oposta. Pode ser comprado múltiplas vezes, adicionando o efeito de Ampliação na rolagem oposta do Empurrar.
+- *Técnica:* É uma forma especializada da Ação de referência que a substituti quando usada, herdando também as suas Manobras.
 
+Todos os tipos de Ações estão descritos abaixo com suas regras associadas. Caso o jogador não saiba qual é a Ação que melhor se encaixa no que deseja fazer, é sempre possível explicar para o Diretor o efeito que se deseja alcançar e o meio pelo qual quer fazê-lo para que este traduza mecanicamente o desejado em uma das Ações.
 
-- *Desarmar ($2$)*: Defensivo. O personagem aproveita um erro do adversário para desarmá-lo. O personagem desarma uma arma que esteja Preparada do oponente e decide se a arremessa até $1$" ($2$ metros) de distância na direção desejada ou, se tiver ao menos uma mão livre e estiver adjacente, toma-a para si diretamente (considerada Preparada). A última opção é possível somente se a diferença do Tamanho com relação ao adversário for, no máximo, $1$.
 
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Ação " + str(it) + ".")[*Absorver*]<def:acao_absorver>
 
-- *Esgueirar ($1$)*: Ofensivo ou Defensivo. O personagem aproveita um erro do adversário para escapar. O personagem remove o efeito de Enredado, se possuir, e não sofre efeito da Retirada de Combate Corpo a Corpo contra o adversário até o fim do seu próximo turno.
+Ação Livre. A personagem pode gastar 1 Bene para fazer 1 Absorver contra uma fonte de dano que causaria Ferimento. Para tal, deve rolar Vigor. Com Sucesso e para cada Ampliação, reduz-se em 1 o número de Ferimentos sofridos por essa fonte de dano. Caso consiga Absorver todos os Ferimentos causados pela fonte, então também remove #link(<def:estado_abalado>)[Abalado].
 
 
-- *Exsanguinar ($1$)*: Ofensivo. Somente com dano de perfuração ou corte. O personagem atinge o adversário de modo a causar hemorragia. Caso o Ataque ou Poder cause ao menos $1$ Ferimento, o adversário sofre também $1$ de Fadiga e está com uma ferida aberta. A cada $5$ turnos, o adversário deverá fazer uma rolagem de Vigor para evitar sofrer mais $1$ de Fadiga. Uma Falha Crítica causa $1$ Ferimento adicional. Esse efeito cessa caso o adversário seja alvo de uma rolagem bem-sucedida da Perícia ou Poder Cura para estancar o ferimento ou obtenha uma Ampliação na rolagem de Vigor. A Fadiga é recuperada normalmente após o fim do efeito.
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Ação " + str(it) + ".")[*Agarrar*]<def:acao_agarrar>
 
+Ação Simples. 
+As per Savage Worlds, Crush
+is an action, so you could repeat it up to three times
+a turn. But since Crush has no roll to hit (it
+automatically deals damage, it is unaffected by
+Multi-Action penalties), it should instead be a limited
+action.
+Here are a few maneuvers a character can take once
+they have an opponent Grappled.
 
-- *Fender ($1$)*: Ofensivo. O personagem usa o seu Ataque ou Poder para reduzir a armadura ou a proteção natural de um oponente. O dano é aplicado na armadura do adversário na localidade atingida. Ainda que o dano não seja o suficiente para quebrar a armadura (Quebrando Coisas), o atacante consegue diminuir em $1$ a Armadura para cada $4$ pontos de dano que forem causados. Caso o dano exceda o suficiente para quebrar a armadura, o excedente é causado no adversário, reduzido do quanto de Armadura que foi destruído.
+A character needs both hands to maintain their grip
+on an opponent. However, if the Grappler chooses
+to a�ack with one of his hands (or draw a short
+weapon and strike with it), he would suffer a –4
+penalty to maintain his Grapple (that is to resist
+a�empts from his opponent to break free) as when
+using a Two-Handed weapon with a single hand.
 
+Biting an opponent is an a�ack, even if your target
+is Grappled. However, since a Bite does not require
+hands to perform, it is a more efficient a�ack since it
+doesn’t hinder maintaining the Grapple.
 
-- *Forçar Falha ($1+$)*: Defensivo. O personagem explora a falha do adversário para forçar outro erro. A próxima rolagem do adversário durante esse turno é automaticamente uma falha. Esse efeito pode ser combinado com qualquer outro efeito adicional que tenha alguma forma do adversário resistir ou evitar. Pode ser comprado múltiplas vezes, afetando mais açoẽs do adversário nesse turno.
+DRAG
+On his turn, as an action, a fighter can a�empt to drag
+the target he has Grappled. Dragging is an opposed
+Strength roll. On a success, he moves 2” with the
+Entangled target, or half his Pace if the target is Bound
+instead. This is doubled on a raise.
+Size Ma�ers: A wrestler can’t drag a target more
+than two Sizes larger than himself. But if the target
+is at least two Sizes smaller, a simple success is
+enough to drag at full Pace.
 
+FORCE DISARM
+A fighter who has an opponent Grappled may attempt
+to disarm them.
+On his turn, as an action, the grappler rolls Strength
+or Athletics with a –2 penalty, opposed to the target’s
+Strength (or Athletics, their choice). Don’t forget to
+include bonuses and penalties from any Distracted
+and Vulnerable states.
+On a success, one weapon is removed from the target’s
+hand(s) and lands at their feet. However, they can’t
+pick it back up while they remain Entangled or Bound.
+On a raise, the attacker may choose to pick the weapon
+up for themselves or push it away up to 3” in the
+direction of their choice.
+FORCE TAKEDOWN
+On his turn, as an action, a wrestler can use a Trip
+maneuver to force his Grappled enemy to the ground.
+FORCE THROW
+On his turn, as an action, a wrestler can throw a target
+he has Grappled away from him. Resolve this as a
+Push maneuver (see Savage Worlds).
+When using a Trick weapon, the fighter can only pull
+the target towards him.
 
-- *Induzir Erro ($2$)*: Defensivo. O personagem faz com que o adversário acerte a si mesmo. O adversário deve rolar o dano contra si em um local aleatório, usando a Tabela de Lesões (SWADE-CR, p. 95).
 
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Ação " + str(it) + ".")[*Aguardar*]<def:acao_aguardar>
 
-- *Maximizar Dano ($2$)*: Ofensivo. O personagem obtém uma abertura para colocar toda a força na ofensiva. O dano básico do Ataque ou Poder é o máximo possível, excluindo Aumentar Dano, Ampliação ou qualquer outro efeito adicional.
+Especial. A personagem fica Aguardando. Aguardar faz com que o seu turno inteiro seja resolvido em outro momento, escolhido a qualquer tempo pela personagem. Em um mesmo turno, a personagem não pode realizar parcialmente algumas de suas Ações e Aguardar com as restantes, ainda que sejam Ações Livres.
 
 
-- *Modular ($1+$)*: Ofensivo. Somente com ativação de Poder. O personagem canaliza com maestria e pode adicionar um ou mais Modificadores disponíveis ao poder que somem $2$ Pontos de Poder. Pode ser comprado múltiplas vezes, aumentando em $2$ Pontos de Poder cada. Pontos de Poder não utilizados são descartados ao final da ação.
+#heading(level: 4, outlined: false, numbering: none)[*#sym.penta.filled Interromper Ações*]<def:acao_aguardar_interromper>
 
+Se uma personagem Aguardando quiser interromper uma Ação (incluindo a de rivais que também estão Aguardando), ela e o alvo fazem rolagens resistidas de Atletismo. Quem tirar o maior resultado age primeiro. No caso raro de um empate, as ações são simultâneas. Se a personagem falhar em interromper, ela deixa de estar Aguardando, mas ganha um turno depois que seu adversário terminar o seu. Ela pode realizar quaisquer ações que quiser quando for seu turno — ela não fica atrelada ao que estava tentando fazer quando falhou em interromper.
 
-- *Penetrar Armadura ($2$)*: Ofensivo. O personagem acerta o ponto fraco ou a fresta na armadura do adversário. O Ataque ou Poder ignora todo e qualquer Armadura do adversário, mágica ou não.
 
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Ação " + str(it) + ".")[*Apoiar (Suporte)*]<def:acao_apoiar>
 
-- *Preparar Armadilha ($1$)*: Defensivo. O personagem analisa o movimentos do seu adversário e tenta antecipar os seus movimentos. O personagem anota em segredo um dos efeitos adicionais ofensivos e o mantém em cima da mesa. Se o adversário tentar usar esse efeito adicional contra o personagem durante esse combate, o personagem automaticamente interrompe o adversário com um Ataque Livre bem-sucedido causando um ou mais efeitos adicionais quaisquer (ofensivos ou defensivos) que somem o mesmo valor de pontos do efeito adicional previsto. Depois disso, o ataque do adversário é resolvido normalmente com os seus efeitos adicionais, se ainda for possível.
+Ação Simples. A Ação Apoiar permite que a personagem use Suporte. A personagem declara a qual das Características do seu alvo está tentando dar Suporte rola a perícia relevante (na sua ação se o jogo estiver divido em rodadas). Com Sucesso, concede ao alvo +1 na rolagem final de uma Característica nesta rodada. Com Apliação, o bônus é de +2. A Falha não causa nenhum efeito. Já uma Falha Crítica na rolagem de Suporte subtrai -2 do resultado final da rolagem de Característica do seu alvo.
 
+Todos os bônus por Suporte são removidos no fim do turno de quem os recebeu, mesmo que não tenham sido usados. O bônus máximo para todas as rolagens de Suporte é de +4. Testes de Força são uma exceção e não têm um bônus máximo.
 
-- *Recarregar ($1+$)*: Ofensivo ou Defensivo. Somente com armas que tenham Recarregar. O personagem aprende o tempo do adversário e consegue usar o tempo de maneira eficiente, reduzindo em $1$ o número de Recarregar da arma até o fim da sua próxima rodada ou até realizar Recarregando (o que vier primeiro). Caso o Recarregar já seja $1$, então Recarregando pode ser feito como uma Ação Livre antes ou depois do ataque que gerou esse efeito. Pode ser comprado múltiplas vezes, reduzindo adicionalmente em $1$ o número de Recarregar.
+O grupo deve usar sua criatividade quando fizer rolagens de Suporte. Encorajamento (uma rolagem de Persuadir) como “Você consegue!” ou “Fique esperto!” são perfeitamente aceitáveis, mas perde a efetividade se for repetido (a critério do Diretor).
 
 
-- *Recuperar ($1+$)*: Defensivo. O personagem aproveita a abertura devido ao erro do adversário para recuperar a postura, removendo um efeito dentre Distraído, Vulnerável ou Prostrado. Pode ser comprado múltiplas vezes, removendo efeitos distintos.
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Ação " + str(it) + ".")[*Atacar*]<def:acao_atacar>
 
+Ação Simples.
 
-- *Redirecionar ($2$)*: Defensivo. O personagem redireciona o Ataque de um adversário para outro alvo adjacente ou no alcance da arma do adversário. O alvo secundário é pego de surpresa e não tem como evitar o ataque, que acerta automaticamente. Todo e qualquer modificador de dano usado no ataque do adversário é aplicado ao alvo secundário como, por exemplo, Ataque Selvagem. No entanto, o alvo secundário não sofre quaisquer outros efeitos adicionais que afetem o adversário.
 
+#heading(level: 4, outlined: false, numbering: none)[*#sym.lozenge.filled Ataque com Mão Inábil*]<def:acao_atacar_inabil>
 
-- *Restringir ($1+$)*: Ofensivo ou Defensivo. Somente se o personagem estiver adjacente ao adversário e tiver uma mão (ou membro similar) livre. O personagem agarra o adversário e o impede de desengajar. O adversário está Enredado como se tivesse sido alvo de Agarrar. Pode ser comprado múltiplas vezes, ampliando o efeito para Preso. Importante: se o adversário está Preso, então o personagem está Vulnerável enquanto mantê-lo assim.
+A personagem sofre uma penalidade de -2 quando realizar Ações que exigem boa coordenação mão-olho como Atirar ou Lutar com a sua a mão inábil. Armas empunhadas com a mão inábil não somam seu bônus de Aparar a menos que a personagem tenha a Vantagem Ambidestro.
 
 
-- *Sobrecarregar ($1$)*: Ofensivo. Somente com ativação de Poder. O personagem se concentra e potencializa o efeito do Poder, ganhando o benefício da ativação com Ampliação associada. Essa é a opção padrão da Ampliação em uma ativação de Poder.
+#heading(level: 4, outlined: false, numbering: none)[*#sym.lozenge.filled Bônus de Dano*]<def:acao_atacar_ampliacao>
 
+Se conseguir uma Ampliação no seu Ataque, adicione +1d6 de bônus ao total final do dano. O dado de bônus também pode gerar um Ás. Bônus de dano se aplica a todos os Ataques, incluindo Ativação de Poderes e armas com Ataque em Área.
 
-- *Sobrepenetrar ($2$)*: Ofensivo. Somente com dano de perfuração ou mágico. Caso o Ataque ou Poder cause ao menos $1$ Ferimento, o personagem consegue trespassar o adversário, atingindo outro alvo que esteja em um Modelo Médio de Cone atrás dele. O dano causado no alvo secundário é o maior entre metade (arredondado para cima) do dano causado no adversário ou o dano causado menos a Resistência do alvo primário, mantendo todo o AP do Ataque ou Poder. Quaisquer demais efeitos adicionais causados no adversário não são aplicados ao alvo secundário.
 
+#heading(level: 4, outlined: false, numbering: none)[*#sym.lozenge.filled Cobertura*]<def:acao_atacar_cobertura>
 
-- *Suprimir ($1$)*: Ofensivo. Somente com dano à distância. O personagem alveja o adversário para intimidá-lo e forçá-lo a evitar a linha de tiro. Independente do Ataque ou Poder causar ou não Ferimento, o adversário está Distraído e precisa fazer uma rolagem de Espírito para evitar o desespero de estar sendo alvejado. Caso falhe, o adversário deve buscar a Cobertura mais próxima e não poderá disparar contra o personagem ou seus aliados até o fim do seu próximo turno. No entanto, o adversário pode realizar outras ações, mesmo ofensivas, desde que não o exponha à linha de tiro no processo como, por exemplo, jogar uma granada sobre a Cobertura, recarregar sua arma ou rastejar para uma nova posição.
 
 
-- *Visar Local ($2$)*: Ofensivo. O personagem consegue ajustar o golpe no meio do movimento, fintando e acertando qualquer parte do corpo ou item do adversário. O Ataque ou Poder funciona como se tivesse sido feito com um Ataque Localizado e o personagem escolhe o local onde acertou antes de rolar o dano.
+#heading(level: 4, outlined: false, numbering: none)[*#sym.lozenge.filled Iluminação*]<def:acao_atacar_iluminacao>
 
 
-#heading(level: 3, outlined: false)[Efeito em Teste]
 
-- *Abalar ($1$)*: Ofensivo. Somente com Teste. O personagem usa alguma trapaça para abrir a defesa do adversário. O adversário está também Abalado, além de estar Distraído ou Vulnerável pelo Sucesso no Teste. Essa é a opção padrão da Ampliação em um Teste.
+#heading(level: 4, outlined: false, numbering: none)[*#sym.lozenge.filled Tamanho e Escala*]<def:acao_atacar_tamanho>
 
+Quando criaturas de Escalas diferentes se atacam, a criatura menor soma a diferença absoluta entre a sua Escala e a do alvo em seus Ataques. No sentido contrário, uma criatura maior subtrai a diferença absoluta entre a sua Escala e a do alvo.
 
-- *Contrapor ($1+$)*: Defensivo. Somente com Teste. O personagem aproveita o feito do seu adversário para dar suporte na mesma Perícia utilizada, corrigindo e ajustando o erro do adversário para usá-lo contra ele. O personagem escolhe a si mesmo ou um aliado dentro do raio de $5$" ($10$ metros) ou de seu Raio de Comando (o que for maior). O alvo ganha $+1$ de bônus de Suporte na Perícia utilizada pelo adversário na sua próxima ação. Caso o beneficiário faça outra ação que não usar a Perícia, o bônus é perdido. No entanto, ação de movimento ou Ações Livres não causam a perda do bônus. Pode ser comprado múltiplas vezes, aumentando para $+2$ o bônus (como se fosse um Suporte com Ampliação) ou beneficiando mais de um aliado.
 
+#heading(level: 4, outlined: false, numbering: none)[*#sym.lozenge.filled Manobra: Ataque Localizado*]<def:acao_atacar_local>
 
-- *Detectar Fraqueza ($2$)*: Ofensivo. Somente com Teste. O personagem nota algum detalhe importante sobre a natureza do adversário. Uma vez durante o combate, o personagem pode adicionar $+ d 6$ para qualquer rolagem de Característica ou dano feita para afetar diretamente o adversário.
+Quando realizar ataques localizados, use a Escala do alvo, não da criatura.
 
 
-- *Duplicar Efeito ($1$)*: Ofensivo. Somente com Teste. O personagem usa algum artifício que deixa o adversário especialmente desconcertado. O adversário fica Distraído e Vulnerável até o fim do seu próximo turno.
+#heading(level: 4, numbering: (..,it) => sym.penta.filled + " Subtipo " + str(it) + ".")[*Atacar no Corpo-a-Corpo*]<def:acao_atacar_corpo>
 
 
-- *Forçar Falha ($1+$)*: Defensivo. O personagem explora a falha do adversário para forçar outro erro. A próxima rolagem do adversário durante esse turno é automaticamente uma falha. Esse efeito pode ser combinado com qualquer outro efeito adicional que tenha alguma forma do adversário resistir ou evitar. Pode ser comprado múltiplas vezes, afetando mais açoẽs do adversário nesse turno.
 
 
-- *Ganhar Momento ($2$)*: Ofensivo. Somente com Teste. O personagem usa o adversário para conseguir ir além dos seus limites em uma sequência de ações heróicas. Após terminar esse turno, o personagem recebe imediatamente um turno adicional. O turno adicional inclui também movimentação e pode ser usado para Aguardar se o personagem preferir.
+#heading(level: 5, outlined: false, numbering: none)[*#sym.lozenge.filled Agrupar*]<def:acao_atacar_agrupar>
 
 
-- *Obstruir ($2$)*: Ofensivo. Somente com Teste. O personagem faz com que o adversário sofra um contratempo de algum tipo. O adversário perde o seu próximo turno tentando se recuperar do contratempo ou da situação em que foi colocado, podendo realizar somente Ações Livres.
 
+#heading(level: 5, outlined: false, numbering: none)[*#sym.lozenge.filled Armas Improvisadas*]<def:acao_atacar_improvisada>
 
-- *Renovar Fôlego ($2$)*: Ofensivo. Somente com Teste. O personagem renova as suas forças com a reação do adversário. O personagem recupera $1$ nível de Fadiga e ignora penalidades por Fadiga ou Ferimento por $5$ rodadas.
 
 
-- *Retrucar (1+)*: Defensivo. Somente com Teste. O personagem percebe uma falha na tentativa de desmoralizá-lo e retruca com muita sagacidade, dando novo ânimo ao seu lado. O personagem pode remover um efeito de Distraído ou Vulnerável de si ou de algum aliado dentro de um raio de $5$" ($10$ metros) ou de seu Raio de Comando (o que for maior). Pode ser comprado múltiplas vezes, removendo múltiplos efeitos ou removendo em mais de um aliado.
+#heading(level: 5, outlined: false, numbering: none)[*#sym.lozenge.filled Armas Naturais*]<def:acao_atacar_natural>
 
 
-- *Revelar Truque ($2$)*: Defensivo. Somente com Teste. O personagem percebe o padrão dos truques do adversário e se torna imune a eles. Qualquer Teste feito pelo adversário contra o personagem é automaticamente uma falha, mesmo que de outra Perícia, por $5$ rodadas.
 
+#heading(level: 5, outlined: false, numbering: none)[*#sym.lozenge.filled Dano Desarmado*]<def:acao_atacar_desarmado>
 
-== Ponto de Encaixe<def:encaixe>
+Combatentes desarmados rolam apenas seu dado de Força, a menos que tenham uma Vantagem que lhes conceda um dado de dano, como em Brigão (pág. 47) ou Artista Marcial (pág. 46).
 
-Ao invés de usar o sistema de peso, o manejo de inventório é feito por meio de *Encaixes*. Um Encaixe é uma unidade abstrata que pode ser alocada a um *Local do Corpo* de uma personagem. Cada item tem um custo em Ponto de Encaixe e ao menos $1$ Local do Corpo associado onde pode ser armazenado ou utilizado. O local onde um item está armazenado e o local onde o item pode ser utilizado determinam o custo da Ação de Preparo.
 
-Toda personagem tem uma capacidade de Pontos de Encaixe igual ao dobro do seu dado de Força. Uma personagem pode alocar mais Pontos de Encaixe do que o esse limite, porém sofrerá as seguintes penalidades:
+#heading(level: 5, outlined: false, numbering: none)[*#sym.lozenge.filled Dano Não-Letal*]<def:acao_atacar_naoletal>
 
-- Se o número de Pontos de Encaixe alocados for até o dobro do dado imediatamente maior que o de sua Força, então incorre em penalidade de $2$ no Passo (mínimo de $1$") e em rolagens de Corrida, Agilidade ou todas as Perícias associadas, e de Vigor para resistir à Fadiga.
 
-- Se o número de Pontos de Encaixe alocados for maior que o dobro do dado imediatamente maior que o de sua Força, então incorre em todas as penalidades anteriores, com a adição do Passo ser reduzido para $1$" por um número de rodadas igual ao seu dado de Vigor. Toda rodada posterior exige uma rolagem de Vigor para não sofrer $1$ nível de Fadiga. A Fadiga adquirida dessa forma é recuperada normalmente após a personagem desalocar itens até estar dentro do seu limite.
 
-Os Locais do Corpo de uma criatura humanóide em pé são:
+#heading(level: 5, outlined: false, numbering: none)[*#sym.lozenge.filled Duas Armas*]<def:acao_atacar_armas>
 
-+ Nível $0$
-  - Perna (Esquerda/Direita)
-  - Pé (Esquerdo/Direito)
 
-+ Nível $1$
-  - Coxa (Esquerda/Direita)
-  - Braço (Esquerdo/Direito)
-  - Mão (Esquerda/Direita)
-  - Tórax (Anterior/Posterior)
-  - Abdôme (Anterior/Posterio)
 
-+ Nível $2$
-  - Cabeça (Anterior/Posterior)
 
-Normalmente, somente um item pode estar em cada Local do Corpo, mas alguns equipamentos permitem que múltiplos itens estejam apensados em um mesmo local, como mochilas e coldres, ou não interferem de maneira significativa, como óculos e boné.
+#heading(level: 5, outlined: false, numbering: none)[*#sym.lozenge.filled Manobra: Ataque Desesperado*]<def:acao_atacar_desesperado>
 
-De um modo geral, Preparar pode ser considerado uma Ação Livre até duas vezes por turno se o item está armazenado e de fácil acesso no mesmo nível onde será utilizado. Caso contrário, é considerado uma Ação Simples.
+A personagem adiciona +2 ou +4 a qualquer Ataque com Lutar e subtrai o dobro da mesma quantidade de seu dano se atingir. Isso pode ser determinado por Ataque (antes de rolar) e não pode ser combinado com Ataque Selvagem ou com Ataque de Toque.
 
 
-== Ponto de Logística<def:logistica>
+#heading(level: 5, outlined: false, numbering: none)[*#sym.lozenge.filled Manobra: Ataque Selvagem*]<def:acao_atacar_selvagem>
 
-Operadores normalmente obtém os equipamentos necessários para uma Operação e os descartam uma vez tendo completado os seus propósitos. Não há muito espaço para apegos no mundo das sombras, qualquer item que possa ser identificado e traçado de volta ao seu proprietário pode terminar comprometendo o operador e sua equipe. Por isso, todos os Despachantes e Operadores mais experientes mantém uma rede logística envolvendo múltiplos contatos de traficantes e organizações criminosas.
+A personagem adiciona +2 aos Ataques de Lutar e nas rolagens de dano resultantes, mas a deixa Vulnerável até o fim do seu próximo turno. Ataques Selvagens podem ser usados com ataques múltiplos, como em Ações Múltiplas ou Vantagens Frenesi e Varredura.
 
-Todo personagem recém-criado no Estágio Novato começa o jogo com $10$ *Pontos de Logística*. Cada Estágio adicional ou Vantagem Rico e Podre de Rico aumentam em $5$ os Pontos de Logística. Operações bem-sucedidas e ações de Mitologização [@def:mitologizacao] também podem aumentá-los permanentemente. Para fins de conversão, cada Ponto de Logística é equivalente a \$$500$ do _Science Fiction Companion_.
 
-Os Pontos de Logística representam a quantidade de recursos e favores que o operador tem disponível em um dado momento e que consegue mobilizar sem deixar rastros, como por meio de títulos ao portador ou dívidas de honra. Assim, os Pontos de Logística são alocados durante o período de uma Operação e recuperados ao seu final, quando os equipamentos são descartados para serem revendidos, retornados ou reutilizados pela rede logística. Além disso, dois ou mais operadores podem juntar alguns de seus Pontos de Logística para fazer uma requisição coletiva maior do que poderiam fazer individualmente.
+#heading(level: 5, outlined: false, numbering: none)[*#sym.lozenge.filled Técnica: Ataque de Toque*]<def:acao_atacar_toque>
 
-Dado tempo e acesso à rede logística suficientes, um operador pode trocar de equipamentos e realocar os seus Pontos de Logística mesmo no meio de uma Operação, embora isso usualmente envolva um custo adicional de $20$% dos Pontos de Logística realocados, com mínimo de $1$. Além disso, os Pontos de Logística também podem ser usados para subornos e demais transações financeiras que não podem ser rastreadas. Segue que um operador não precisa gastar todos os seus Pontos de Logística no início de uma Operação e é saudável manter uma margem de manobra para conseguir se adaptar às situações no decorrer dela.
+A personagem adiciona +2 em Lutar se simplesmente deseja tocar no adversário.
 
-Itens permanentes ou de valor sentimental para os personagens são traduzidos na forma de Vantagens como _Trademark Weapon_ ou _Foci_ e são obtidos por fora do sistema de Pontos de Logística. Analogamente, implantes cibernéticos dependem de Pontos de Implante fornecidos por algumas Vantagens.
 
+#heading(level: 5, outlined: false, numbering: none)[*#sym.lozenge.filled Técnica: Frenesi*]<def:acao_atacar_frenesi>
+- *Requisito:* Vantagem Frenesi (1)
 
-== Ponto de Implante<def:implante>
+Ação Limitada
 
-Implantes cibernéticos podem exigir não só um custo monetário significativo como também parte da humanidade de seu beneficiário. Os *Pontos de Implante* representam a capacidade de um personagem de lidar com essas questões. Modificações extremas ou que alteram profundamente a experiência humana causam um estresse no corpo e na mente, então Vantagens adequadas são usadas para aumentar o número de Pontos de Implante que permitem o seu uso de forma segura. Essas Vantagens dependem sempre do dado de Espírito ou Vigor, sendo o mínimo para alcançar determinado grau de integração com a máquina sem sucumbir à psicose.
 
-Toda personagem tem um nível básico de $min{"Espírito", "Vigor"} div 2$ Pontos de Implante, modificado pelas suas Complicações e Vantagens. Em cada Estágio, há sempre ao menos uma Vantagem que aumenta em $2$ o número de Pontos de Implante. O personagem que seleciona alguma dessas Vantagens não ganha imediatamente os implantes desejados: obtê-los depende de uma Rede de Contatos. Do mesmo modo que os Pontos de Logística, os Pontos de Implante são alocados. Ao final de uma operação, o personagem pode recuperar os seus Pontos de Implante e substituir qualquer parte que tenha sido implantada por uma versão próxima do natural com custo $0$ de Pontos de Implante.
 
+#heading(level: 5, outlined: false, numbering: none)[*#sym.lozenge.filled Técnica: Varredura*]<def:acao_atacar_varredura>
+- *Requisito:* Vantagem Varredura (1)
 
-#heading(level: 3, outlined: false)[Qualidade do Implante]<def:implante_qualidade>
+Ação Limitada.
 
-Ao usar somente Pontos de Implante, o personagem obterá implantes de grau comercial. Qualidade padrão. Básico. Por um custo adicional de $5$ Pontos de Logística por Ponto de Implante associado ao implante básico, o personagem pode obter um implante de grau experimental, com qualidade superior, que custa $-1$ Ponto de Implante.
 
-O custo em Pontos de Implante também pressupõem que o implante seja perceptível se aquela área da pele estiver exposta. A maioria dos implantes pode ficar invisível para todos, exceto para buscas diretas, por um custo adicional de 50%. O implante se torna óbvio quando pronto para uso (uma Ação Livre Limitada).
 
-Neste caso, os Pontos de Logística ficam também alocados e são recuperados naturalmente quando o personagem substituir esse implante.
 
+#heading(level: 4, numbering: (..,it) => sym.penta.filled + " Subtipo " + str(it) + ".")[*Atacar à Distância*]<def:acao_atacar_distancia>
 
-#heading(level: 3, outlined: false)[Extensão do Implante]<def:implante_extensao>
 
- Naturalmente, essa versão ainda é um implante cibernético e não há como o personagem restaurar naturalmente uma parte do seu corpo que fora removida. Por isso, para cada Local do Corpo [@def:encaixe], a personagem deve registrar se natural ou sintético e a *Extensão da Modificação*, entre Irrisória ($0$), Relevante ($1$) ou Extrema ($4$).
+#heading(level: 5, outlined: false, numbering: none)[*#sym.lozenge.filled Armas de Combate à Distância em Corpo-a-Corpo*]<def:acao_atacar_engajado>
 
-Ferimentos em um Local do Corpo extremamente sintético não possuem Cura Natural e são recuperados com a menor Perícia entre Curar ou Consertar. Alternativas extra-físicas podem ser viáveis para diminuir a extensão ou reverter um Local do Corpo de sintético para natural. Alguém que tenha todos os Locais do Corpo extremamente sintéticos se torna incapaz de ser alvo de um Poder de Biocenese.
+A personagem pode disparar armas de combate à distância quando Engajada com algumas ressalvas:
 
+- Só pode usar Poderes ou armas de uma mão (como uma arma de fogo do tamanho de uma pistola) quando Engajada. Além disso, a Dificuldade é o Aparar do alvo.
 
-#heading(level: 3, outlined: false)[Limite de Implante]<def:implante_limite>
+- Se atacar um alvo não-adjacente com a arma de combate à distância enquanto estiver Engajada, a personagem se torna Vulnerável até o fim do seu próximo turno.
 
-Além disso, caso a personagem aloque mais do que $max{"Espírito", "Vigor"}$ Pontos de Implante (mesmo que temporariamente), então ordena-se os seus implantes do maior para o menor em custo de Pontos de Implante e para cada implante excedente deste *Limite de Modificação*, deve-se rolar na Tabela @table:efeito_colateral de Efeitos Colaterais. Estes efeitos duram enquanto a personagem estiver acima do Limite de Modificação, desaparecendo após descer dele e passar ao menos $1$ semana de descanso com acompanhamento médico.
 
+#heading(level: 5, outlined: false, numbering: none)[*#sym.lozenge.filled Arma Guiada*]<def:acao_atacar_guiada>
 
-#heading(level: 3, outlined: false)[Efeito Colateral]<def:efeito_colateral>
+Armas Guiadas são disparadas usando a Perícia Eletrônica em vez de Atirar. Elas ignoram 2 pontos de penalidades de Distância ou Cobertura, mas, de resto, usam todas as regras padrão para ataques à distância. Se atingirem, os alvos que estiverem cientes do ataque recebem uma rolagem de Evasão para evitá-los (os veículos fazem testes de manobra com -2).
 
-//Renomear e padronizar a descrição! Para as de cartas, mande escolher um Naipe! Não necessariamente ser de Paus.
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.lozenge.filled Atirando Corpo-a-Corpo*]<def:acao_atacar_engajado>
+
+A personagem ao disparar em um alvo Engajado não-adjacente, pode acertar Espectadores Inocentes.
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.lozenge.filled Cadência de Tiro*]<def:acao_atacar_cadencia>
+
+Cadência de Tiro diz de quantos disparos em dados de Atirar uma arma de combate à distância pode fazer em uma Ação. Para armas com uma Cadência de Tiro de 2 ou maior, a personagem deve declarar qual a Cadência de Tiro está usando e um número de alvos igual ou menor a este número. Só depois pode rolar um número de dados de Atirar igual à Cadência de Tiro usada e os designar em qualquer ordem que desejar aos alvos que escolheu. Disparar com Cadência de Tiro maior que 1 incorre em Recuo.
+
+Cartas Selvagens rolam seus dados de Atirar mais um Dado Selvagem, que pode ser designado onde quiserem depois de verem o resultado da rolagem. Contudo, ainda não podem atingir mais tiros do que a Cadência de Tiro da arma.
+
+A menos que uma arma diga o contrário, é possível disparar menos tiros do que a Cadência de Tiro máxima da arma.
 
 #figure(
   table(
     columns: 2,
-    align: (center, left),
-    [$d 20$], [Efeito],
-    [$1$], [Reduz $1$ do tipo de dado de Espírito ou Vigor.],
-    [$2$], [Reduz $2$ do Limite de Modificação.],
-    [$3$], [Subtrai $2$ das rolagens de Espírito para se recuperar de Abalado.],
-    [$4$], [Subtrai $2$ das rolagens de Astúcia e Conhecimento Geral.],
-    [$5$], [Fica Vulnerável quando sua Carta de Ação for Copas (♡).],
-    [$6$], [Fica Vulnerável quando sua Carta de Ação for Ouros (♢).],
-    [$7$], [Fica Vulnerável quando sua Carta de Ação for Espadas (♠).],
-    [$8$], [Fica Vulnerável quando sua Carta de Ação for Paus (♣).],    
-    [$9$], [Fica Distraído quando sua Carta de Ação for Copas (♡).],
-    [$10$], [Fica Distraído quando sua Carta de Ação for Ouros (♢).],
-    [$11$], [Fica Distraído quando sua Carta de Ação for Espadas (♠).],
-    [$12$], [Fica Distraído quando sua Carta de Ação for Paus (♣).],
-    [$13$], [Ganha a Complicação Hesitante (Maior).],
-    [$14$], [Ganha a Complicação Fobia (Maior).],
-    [$15$], [Ganha a Complicação Lento (Maior).],
-    [$16$], [Ganha a Complicação Desconfiado (Maior).],
-    [$17$], [Ganha a Complicação Sensível (Maior).],
-    [$18$], [Ganha a Complicação Sensibilidade Arcana (Maior).],
-    [$19$], [Ganha a Complicação Desajeitado (Maior).],
-    [$20$], [Ganha a Complicação Enfermidade (Maior).],
+    [Cadência de Tiro], [Balas Disparadas],
+    [1], [1],
+    [2], [5],
+    [3], [10],
+    [4], [20],
+    [5], [40],
+    [6], [80],
   ),
-  caption: [Efeito Colateral de Implante Cibernético],
-)<table:efeito_colateral>
+  caption: [Balas por Cadência de Tiro],
+)<table:cadencia_tiro>
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.lozenge.filled Distância*]<def:acao_atacar_distancia>
+
+Todas as armas de combate à distância têm uma estatística Distância escrita desse modo: Curta/Média/Longa. A Dificuldade base para acertar alvos a Curta Distância é 4. Disparar a distâncias maiores inflige as penalidades descritas na Tabela @table:distancia.
+
+As distâncias das armas são as distâncias efetivas na matriz de combate. Se você precisa saber as Distâncias de uma arma no mundo real (para batalhas que não ocorrem na matriz de combate, por exemplo), multiplique cada faixa de distância por 2,5.
+
+*Distância Extrema:* A Extrema Distância é 4 vezes a Longa Distância, não pode ser usada com Atletismo (Arremessar), e requer a Ação Mirar. Quando usada dessa maneira, Mirar não reduz quaisquer penalidades, somente permite que a personagem dispare nessa distância. A penalidade pode ser reduzida de -8 para -6 usando uma luneta ou outra forma de magnificação ótica ou eletrônica.
+
+#figure(
+  table(
+    columns: 2,
+    [Distância], [Modificador],
+    [Curta], [+0],
+    [Média], [-2],
+    [Longa], [-4],
+    [Extrema], [-8],
+  ),
+  caption: [Penalidades por Distância],
+)<table:distancia>
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.lozenge.filled Espectadores Inocentes*]<def:acao_atacar_espectadores>
+
+
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.lozenge.filled Plataforma Instável*]<def:acao_atacar_plataforma>
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.lozenge.filled Recuo*]<def:acao_atacar_recuo>
+
+Disparar com uma Cadência de Tiro maior do que 1 em uma Ação causa uma penalidade de -2 por Recuo nas rolagens associadas de Atirar de quem está realizando o Ataque. Recuo não é cumulativo entre Ações.
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.lozenge.filled Tiro Rápido*]<def:acao_atacar_tiro_rapido>
+- *Requisito:* Arma com Propriedade Tiro Rápido
+
+A personagem sofre penalidade de -2 em Atirar sempre que não estiver Parado antes de realizar um Ataque usando a arma com a Propriedade Tiro Rápido.
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.lozenge.filled Velocidade*]<def:acao_atacar_velocidade>
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.lozenge.filled Manobra: Disparo Duplo*]<def:acao_atacar_disparo_duplo>
+- *Requisito:* Vantagem Disparo Duplo (1), Arma semi-automática
+
+A personagem faz um Ataque com Cadência de Tiro 1, mas disparando duas vezes, ganhando +1 no Atirar e no dano ao custo de uma bala extra. Se usada com a Manobra Rajada de Três Balas, adiciona +2 no Atirar e no dano em vez de +1 e gasta 6 balas.
+
+Disparo Duplo não pode ser combinada com Disparo Rápido.
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.lozenge.filled Manobra: Disparo Rápido*]<def:acao_atacar_disparo_rapido>
+- *Requisito:* Vantagem Disparo Rápido (1), Arma semi-automática
+
+A personagem aumenta em +1 Cadência de Tiro de sua arma em 1 Ataque com Atirar no seu turno. Com a Vantagem Disparo Rápido (2), pode aumentar para até 2 Ataques com Atirar no mesmo turno.
+
+Disparo Rápido não pode ser combinada com Disparo Duplo.
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.lozenge.filled Manobra: Rajada de Três Balas*]<def:acao_atacar_rajada>
+- *Requisito:* Arma com Propriedade Rajada de Três Balas
+
+A personagem faz um Ataque com Cadência de Tiro 1, mas disparando 3 balas de uma vez, adicionando +1 nas rolagens de Atirar e de dano. Se usada com a Manobra Disparo Duplo, adiciona +2 no Atirar e no dano em vez de +1 e gasta 6 balas.
+
+
+#heading(level: 4, numbering: (..,it) => sym.penta.filled + " Subtipo " + str(it) + ".")[*Atacar em Área*]<def:acao_atacar_area>
+
+Ataques de Área atingem um local em vez de um indivíduo e, portanto, ignoram bônus defensivos de alvos específicos cobertos pelo Modelo, como a Vantagem Esquiva ou penalidades de Velocidade. No entanto, obstáculos sólidos podem proteger contra Ataques de Área se estiverem entre a origem do Modelo e o alvo. Neste caso, use a regra de Cobertura e Obstáculos, fazendo com que o obstáculo funcione como Armadura, e a regra de Quebrando Coisas, para ver a sua durabilidade.
+
+Para Atacar com um Modelo, é necessário posicionar o Modelo e rolar a Perícia apropriada (Atirar, Atletismo, ou Psiônico). Com Sucesso, qualquer alvo, mesmo que parcialmente sob o Modelo, é afetado. Se o efeito causar dano, role o dano separadamente para cada vítima. Com Ampliação, causa bônus de dano como habitual. Caso obtenha Falha, ocorre Desvio no caso do Modelo de Explosão ou outro tipo de falha para os demais Modelos (p.e. passa por cima dos alvos ou não funciona).
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.lozenge.filled Modelo de Arco*]<def:ataque_area_arco>
+
+Quadrante esférico com 4 (Pequeno), 6 (Médio) ou 8 (Grande) metros de raio, com os planos de corte formando ângulo reto.
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.lozenge.filled Modelo de Cone*]<def:ataque_area_cone>
+
+Cone reto com 18 metros de altura e 3 (Médio) ou 5 (Grande) metros de raio na base. Qualquer Poder ou Habilidade que use um Modelo de Cone pode ser substituído por um Modelo de Raio.
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.lozenge.filled Modelo de Explosão*]<def:ataque_area_explosao>
+
+Esfera com 2 (Pequeno), 4 (Médio), 6 (Grande) ou 12 (Gigante) metros de raio. Se o Ataque errar, o Modelo de Explosão sofre Desvio.
+
+*Desvio:* Desloque a origem do Modelo de Explosão 1d6 #sym.times 2 metros para armas arremessadas (p.e. granadas) ou 2d6 #sym.times 2 metros para projéteis disparados (p.e. Poder Explosão). Multiplique por 2 se o Ataque foi feito em uma Média Distância, 3 se Longa e 4 para Extrema. Em seguida, role um d12 e leia como a face de um relógio para determinar a direção para qual o projétil desvia. Uma arma não pode jamais desviar mais do que a metade da distância até o alvo original.
+
+
+#heading(level: 5, outlined: false, numbering: none)[*#sym.lozenge.filled Modelo de Raio*]<def:ataque_area_raio>
+
+Paralelepípedo retangular com as faces proximal e distal quadradas de lado com 2 metros, e as faces laterais retangulares com 2 metros de altura e 24 (Médio) ou 48 (Grandes) metros de comprimento. Qualquer Poder ou Habilidade que use um Modelo de Raio pode ser substituído por um Modelo de Cone.
+
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Ação " + str(it) + ".")[*Ativar Poder*]<def:acao_ativar>
+- *Requisito:* Vantagem Antecedente Arcano (Psiônico)
+
+Ação Simples.
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Ação " + str(it) + ".")[*Defender*]<def:acao_defender>
+
+Ação Limitada. A personagem aumenta em +4 seu Aparar e não pode realizar Ações Múltiplas neste turno. É permitido se Mover, mas não Correr. O bônus dura até o começo do seu próximo turno.
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Ação " + str(it) + ".")[*Derrubar*]<def:acao_derrubar>
+
+Ação Simples.
+This is an opposed Strength roll as an Action. On a
+success, the target falls Prone. On a raise, she is also
+Shaken (which can cause a Wound if already Shaken).
+The Gang Up bonus applies to Trip. Other maneuvers
+don’t unless the GM rules otherwise in a specific
+situation.
+Weapons: The a�acker must have at least one hand
+free or use a weapon with the Reach, Hooks, or
+Trick properties to Trip an enemy. Otherwise, he
+suffers a –2 penalty. Unlike Push, shields are not
+particularly helpful for Tripping.
+Four Legs: A defender standing on more than two
+legs gets +2 to resist a Trip.
+Size Ma�ers: Tripping smaller creatures suffers from
+Scale penalties. A Huge (+4) Dragon subtracts 6 from
+its roll to Trip a Small (–2) bobcat. You generally
+can’t Trip creatures two sizes larger than you, unless
+exceptional circumstances (GM’s call).
+Skill: The a�acker, as well as the defender, may
+choose to roll Athletics instead of Strength.
+Tackle: The a�acker may choose to gain +2 to Trip
+his opponent, but this leaves him Vulnerable or
+Prone (his choice).
+
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Ação " + str(it) + ".")[*Desafiar*]<def:acao_desafiar>
+
+Ação Simples. A Ação Desafiar permite que a personagem use Desafio. Quem realiza um Desafio deve descrever a ação e discutir com o Diretor para determinar a Perícia mais apropriada para rolar. Desafios são resistidos de forma instintiva, logo a rolagem de Perícia de quem desafia é Resistida pelo Atributo ao qual ela é associada.
+
+Ao vencer a rolagem resistida, é possível escolher deixar oponentes no Estado Distraído ou Vulnerável. Com uma Ampliação, o alvo também fica Abalado ou pode haver outros Efeitos Adicionais.
+
+*Modificadores:* O Diretor pode determinar quais modificadores se aplicam a um Desafio. Atirar, por exemplo, deve incluir Distância, Cobertura, Iluminação, Recuo, etc. Uma personagem com bônus em seu Aparar não o adiciona à sua Agilidade quando desafiada por uma rolagem de Lutar — a defesa resiste com Agilidade e não com seu Aparar.
+
+*Repetição:* Usar a mesma ação ou uma similar repetidamente logo perde a eficiência, então o Diretor deve aplicar uma penalidade se os Desafios de personagens se tornarem repetitivos (ou não deve nem mesmo permití-los).
+
+*Dados Adicionais:* Para personagens que possuam dados adicionais para um Desafio, como quando usam uma arma com uma alta Cadência de Tiro, é permitido rolar todos os dados, mas permanece com o maior como seu resultado total do Desafio. A personagem não obtém vários resultados e não pode espalhá-los entre outros alvos.
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Ação " + str(it) + ".")[*Desarmar*]<def:acao_desarmar>
+
+Ação Simples.Savage Worlds offers two ways to disarm an
+opponent. One is to damage the arm holding the
+weapon in hope the opponent loses hold of it. The
+other one is to damage the weapon directly, maybe
+break it, maybe not, and hoping the hit is strong
+enough that the opponent lets go of his weapon.
+
+The hero and his opponent make an opposed Fighting
+roll. As usual, the hero must at least get a basic success
+(TN 4), or the a�empt simply fails and the opponent
+doesn’t even have to roll to resist.
+Rules
+On a success, the a�acker disarms one weapon and
+sends it flying up to 1” away. Instead, he may choose
+to get it directly in his hand, if he has one free. On a
+raise, the opponent is also Distracted.
+However, if the defender beats the a�acker with a
+raise, the a�acker is disarmed instead!
+Reach: A hero can only disarm an opponent who is
+in Reach of his own weapon. As with a�acks, if the
+weapon has no Reach, the opponent must be
+adjacent. The opponent’s weapon does not ma�er.
+Weapon Size: Soft Disarm suffers Called Shot
+penalties based on the Size of the weapon to disarm.
+■ Dagger, pistols, and similar weapons are
+considered Tiny (–4 Called Shot penalty).
+■ Short swords, light maces, and similar weapons
+are considered Small (–2 Called Shot penalty).
+■ Long sword, ba�le axes, and similar or longer
+weapons are the easiest to disarm and incurs no
+Called Shot penalty.
+However, when a�empting to Soft Disarm a
+two-handed weapon (including a Hand-and-a-Half
+weapon held with both hands), the defender gets
+a +4 bonus to resist the a�empt.
+Recovery: Picking a weapon off the floor counts as
+Readying an item from a difficult location, and so
+is an action (see Readying Weapons in
+Savage Worlds).
+
+Not an A�ack: Soft Disarm is not an a�ack. It is
+unaffected by Wild A�ack or Gang Up, Parry has
+no say in its resolving, and it never deals any
+damage. Also, it doesn’t benefit from Edges like
+Two-Fisted, Frenzy, or Sweep!
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Ação " + str(it) + ".")[*Desengajar*]<def:acao_desengajar>
+
+Ação Livre. A personagem que está Engajada pode se Mover para fora do Alcance dos adversários com quem está engajada, no entanto adversários engajados, que não estejam #link(<def:estado_abalado>)[Abalados] ou Atordoados, recebem um Ataque Livre imediato.
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Ação " + str(it) + ".")[*Empurrar*]<def:acao_empurrar>
+
+Ação Simples.
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Ação " + str(it) + ".")[*Finalizar*]<def:acao_finalizar>
+
+Ação Simples. 
+A Finalização nor-
+malmente acontece de perto, mas o Mestre
+também pode permitir em outras situações
+que considerar apropriadas (atacando com
+um rifle sniper um alvo parado que não
+está ciente, por exemplo).
+A Finalização adiciona +4 às rolagens de
+ataque e dano de qualquer personagem
+contra aquele alvo em uma ação.
+Golpe Nocauteador: Quando um alvo
+recebe, durante a manobra Finalização,
+dano suficiente ou superior ao necessário
+para ficar em Estado Abalado, deve fazer
+um teste de Vigor (com -2 se o ataque foi na
+cabeça) ou é nocauteado.
+Personagens nocauteadas ficam assim
+por cerca de meia hora ou até que o
+Mestre decida que é dramaticamente
+apropriado que acordem. Note que Golpes
+Nocauteadores podem acontecer a partir
+de qualquer tipo de dano, não apenas de
+golpes na cabeça!
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Ação " + str(it) + ".")[*Meditar*]<def:acao_meditar>
+- *Requisito:* Vantagem Antecedente Arcano (Psiônico)
+
+Ação Simples. A personagem passa seu turno inteiro Meditando. No seu próximo turno, a personagem ignora até 2 pontos de penalidade ou soma +1 no resultado final de todas as rolagens de Ativar Poder. Se a personagem fizer qualquer outra Ação no seu turno que não Ativar Poder, o bônus é perdido. Não é permitido Mover, Correr ou realizar qualquer outro Movimento por força própria. É possível Meditar de um veículo trafegando em uma superfície plana ou usando a manobra de Perseguição Manter Firme.
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Ação " + str(it) + ".")[*Mirar*]<def:acao_mirar>
+
+Ação Simples. A personagem passa seu turno inteiro Mirando com uma arma de combate à distância em um alvo em particular. No seu próximo turno, a personagem ignora até 4 pontos de penalidade por Distância, Cobertura, Ataques Localizados, Escala ou Velocidade ou soma +2 no resultado final em sua primeira rolagem de Ataque à Distância com Atirar ou Atletismo (Arremessar). O Ataque à Distância deve ser usado na primeira Ação do turno ou o bônus é perdido. Não é permitido Mover, Correr ou realizar qualquer outro Movimento por força própria. É possível Mirar de um veículo trafegando em uma superfície plana ou usando a manobra de Perseguição Manter Firme.
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Ação " + str(it) + ".")[*Mover*]<def:acao_mover>
+
+Ação Livre. A personagem pode se Mover e realizar outra Ação a qualquer momento do seu Movimento, sem penalidades. Uma personagem pode realizar Ações Múltiplas em diferentes pontos do seu Movimento.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.penta.filled Manobra: Correr*]<def:acao_mover_correr>
+
+
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Ação " + str(it) + ".")[*Preparar*]<def:acao_preparar>
+
+Ação Livre.
+
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Ação " + str(it) + ".")[*Reagir*]<def:acao_reagir>
+
+Ação Livre. A personagem pode fazer 1 Reação por Ação que a enseje, até o máximo de 3 Reações por turno.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.penta.filled Ataque Livre*]<def:acao_reagir_ataque>
+
+Um Ataque Livre não pode ser modificado por Manobras, exceto mediante Vantagem em contrário, mas é modificados por bônus ou penalidades situacionais (p.e. Agrupar, Vulnerável, Curinga etc.).
 
 
 
 
 
-== Complicações<def:complicacao>
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Ação " + str(it) + ".")[*Recarregar*]<def:acao_recarregar>
+
+Ação Simples. Recarregar uma arma com municiador de modo que a arma esteja pronta para disparar (na câmara, engatilhada, etc.) exige uma única Ação Recarregar. No entanto, há armas mais lentas para se recarregar, como as alimentadas por fita de munição. Elas requerem um certo número de Ações Recarregar para serem recarregadas, listadas como “Recarregar X” em suas descrições.
+
+Personagem que Correr e Recarregar ao mesmo tempo em um turno deve fazer uma rolagem de Agilidade (com a penalidade normal de -2 por Correr). Falha significa que não é feito nenhum progresso para Recarregar naquela Ação.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.penta.filled Técnica: Recarga Rápida*]<def:acao_recarregar_rapido>
+- *Requisito:* Vantagem Recarga Rápida
+
+Ação Livre Limitada. Se a personagem permanecer Parada até o começo do seu próximo turno, a Recarga Rápida equivale a 2 Ações de Recarregar. Caso contrário, contabiliza como 1 Ação de Recarregar.
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Ação " + str(it) + ".")[*Recuperar (Atributo)*]<def:acao_recuperar>
+
+Ação Livre. Durante um encontro, deve ser sempre feita no começo do seu turno.
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Ação " + str(it) + ".")[*Resistir (Atributo)*]<def:acao_resistir>
+
+Ação Livre. A personagem pode fazer 1 Resistir por Ação que a enseje, por um número ilimitado de Ações.
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Ação " + str(it) + ".")[*Suprimir*]<def:acao_suprimir>
+
+Ação Simples. Fogo de Supressão usa 3 vezes o número normal de balas da sua Cadência de Tiro e sempre incorre em Recuo, independentemente da Cadência de Tiro original da arma (a Vantagem Rock and Roll, bipés e tripés anulam o Recuo como de costume). Para realizar a Ação Suprimir, coloca-se um Modelo Médio de Explosão sobre a matriz de combate e então ocorre uma rolagem de Atirar (um único dado de Atirar independente da Cadência de Tiro. Veja Distância, Iluminação, Recuo, etc., como de costume, para o centro do modelo. Depois, compare o total com cada alvo no modelo e considere quaisquer modificadores que se apliquem a cada um (Cobertura, Vantagem Esquiva, Poder Deflexão etc.). Sucesso significa que o alvo sofreu Distração e uma ampliação significa que foi atingido (bônus de dano por Fogo Supressão não se aplicam).
+
+*Máximo de Baixas:* Todos os alvos sob o Modelo podem ficar em Estado Distraído, mas Fogo de Supressão só pode causar dano em um número de alvos igual à Cadência de Tiro da arma empregada. Quem ataca escolhe quais alvos são atingidos em meio às suas possíveis escolhas.
+
+
+== Estados<def:estado>
+
+Todas as condições aqui.
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Estado " + str(it) + ".")[*Abalado*]<def:estado_abalado>
+
+A personagem só pode realizar Ações Livres, como #link(<def:acao_mover>)[Mover] (incluindo #link(<def:acao_mover>)[Correr]). No começo do seu turno, a personagem deve tentar #link(<def:acao_resistir>)[Recuperar (Espírito)]. Caso Falhe, continua Abalada. Caso obtenha Sucesso, remove Abalado e pode agir normalmente no turno. É permitido gastar um Bene a qualquer momento para remover Abalado (mesmo que não seja seu turno).
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Estado " + str(it) + ".")[*Aguardando*]<def:estado_aguardando>
+
+A personagem pode resolver o seu turno mais tarde na rodada. Se uma personagem estiver Aguardando quando uma nova rodada começa, ela não recebe uma nova Carta de Ação, mas pode agir a qualquer momento na rodada que ela escolher, inclusive usando o #link(<def:acao_aguardar_interromper>)[Interromper Ação]. Se a personagem ficar #link(<def:estado_abalado>)[Abalada] ou Atordoada enquanto estiver Aguardando, ela remove o Aguardando e perde o seu turno nesta rodada.
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Estado " + str(it) + ".")[*Apavorado*]<def:estado_apavorado>
+
+A personagem está #link(<def:estado_abalado>)[Abalada] e deve usar imediatamente sua Movimentação máxima (mais o dado de Corrida) para ficar o mais distante do que ensejou essa condição, mesmo que não seja o seu turno. Enquanto não remover o #link(<def:estado_abalado>)[Abalado], a personagem deve continuar a se distanciar em cada um dos seus turnos subsequentes.
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Estado " + str(it) + ".")[*Atordoado*]<def:estado_atordoado>
+
+A personagem não pode se Mover ou realizar Ações que não Recuperar (Vigor). Além disso, ela está Distraída até o final do seu próximo turno, Vulnerável e Prostrada enquanto não remover o Atordoado. Com Sucesso no Recuperar (Vigor), a personagem remove Atordoado, mas permanece Vulnerável até o fim do seu próximo turno. Com Ampliação, remove também o Vulnerável ao fim deste turno.
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Estado " + str(it) + ".")[*Coberto*]<def:estado_coberto>
+
+
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Estado " + str(it) + ".")[*Desajustado*]<def:estado_desajustado>
+
+Condição associada à Adaptação a diferentes gravidades, atmosferas e condições de pressão.
+
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Estado " + str(it) + ".")[*Desarmado*]<def:estado_desarmado>
+
+A personagem não possui uma arma ou escudo Preparados. Adversários engajados no corpo-a-corpo que estejam armados ganham +2 em Lutar nos seus Ataques. Isso não se acumula com o bônus de Finalizar.
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Estado " + str(it) + ".")[*Distraído*]<def:estado_distraido>
+
+A personagem sofre -2 em todas as rolagens de Característica até o fim do seu próximo turno.
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Estado " + str(it) + ".")[*Engajado*]<def:estado_engajado>
+
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Estado " + str(it) + ".")[*Enredado*]<def:estado_enredado>
+
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Estado " + str(it) + ".")[*Fatigado*]<def:estado_fatigado>
+
+A personagem sofre -1 de penalidade em todas as rolagens de Características por cada ponto de Fadiga sofrido (até o máximo de -2). Se a personagem acumular 3 pontos de Fadiga, então fica Incapacitada.
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Estado " + str(it) + ".")[*Ferido*]<def:estado_ferido>
+
+A personagem sofre -1 de penalidade em sua Movimentação e todas as rolagens de Características para cada ponto de Ferimento sofrido (até o máximo de -3). Se a personagem acumular 4 pontos de Ferimento, então fica Incapacitada.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Cura Natural*]
+
+Caso possua Cura Natural, a personagem deve fazer Recuperar (Vigor) a cada 5 dias. Com Sucesso, remove 1 Ferimento. Com Ampliação, remove até 2 Ferimentos. Com Falha Crítica, recebe 1 Ferimento. Esse Ferimento adicional pode deixar a personagem Incapacitada.
+
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Estado " + str(it) + ".")[*Furioso*]<def:estado_furioso>
+
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Estado " + str(it) + ".")[*Incapacitado*]<def:estado_incapacitado>
+
+A personagem não pode realizar Ações, mas ainda recebe Carta de Ação pelo resto do encontro. A sua Carta de Ação não pode ser modificada por Vantagens, Complicações ou Poderes. Se a Incapacitação decorrer por Ferimento, a personagem deve fazer 
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Estado " + str(it) + ".")[*Instigado*]<def:estado_instigado>
+
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Estado " + str(it) + ".")[*Parado*]<def:estado_parado>
+
+A personagem não usou a Ação Mover neste turno.
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Estado " + str(it) + ".")[*Preso*]<def:estado_preso>
+
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Estado " + str(it) + ".")[*Prostrado*]<def:estado_prostrado>
+
+
+
+
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Estado " + str(it) + ".")[*Queimando*]<def:estado_queimando>
+
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Estado " + str(it) + ".")[*Vulnerável*]<def:estado_vulneravel>
+
+Ações hostis e Ataques contra a personagem são feitos com +2 até o fim do seu próximo turno. Isso não se acumula com o bônus de Finalizar.
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Estado " + str(it) + ".")[*Sangrando*]<def:estado_sangrando>
+
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Estado " + str(it) + ".")[*Sobrecarregado*]<def:estado_sobrecarregado>
+
+
+
+#heading(level: 3, numbering: (..,it) => sym.hexa.filled + " Estado " + str(it) + ".")[*Surpreso*]<def:estado_surpreso>
+
+Quando isso acontece, as personagens
+emboscadoras estão automaticamente
+Aguardando. Ainda assim, distribua cartas
+para o caso de uma delas sacar um Curinga.
+As vítimas do ataque podem fazer uma
+rolagem de Perceber (se já não o fizeram,
+talvez pelos emboscadores estarem se
+esgueirando). Quem obtiver sucesso saca
+cartas normalmente. O restante do grupo não
+recebe uma Carta de Ação e não pode agir na
+primeira rodada do combate.
+
+
+
+
+
+== Complicações e Vantagens<def:complicacao_vantagem>
+
+Atributos e Perícias são as Características Principais de todas as personagens, mas o que realmente as distingue individualmente são suas Complicações e Vantagens.
+
+Personagens adquirem Vantagens assumindo Complicações durante a criação de personagem, ou em Progressos uma vez que o jogo tenha começado.
+
+
+=== Complicações<def:complicacao>
+
+Complicações são falhas, condições ou deficiências que tornam a vida de cada personagem um pouco mais dura. Algumas Complicações têm efeito direto em jogo. Outras são Complicações de interpretação mais subjetivas que ajudam a compreender e interpretar melhor a personagem. Elas ocasionalmente devem fazer com que ações não necessariamente inteligentes ou apropriadas aos interesses do grupo ou o objetivo geral sejam tomadas. E quando as Complicações de personagens causarem problemas significativos ou servirem de ótimo gancho interpretativo, o grupo pode e deve conceder Benes.
+
+
+#warning-box[A personagem ter uma Complicação *não* é uma carta branca para o jogador agir como um babaca. Isso se aplica tanto a Complicações que definitivamente fazem uma personagem não ser agradável (p.e. Sanguinário), quanto no caso de interpretar de modo depreciativo uma personagem com alguma condição (p.e. Deficiente Auditivo).]
+
 
 #heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Ciber-resistência (Menor)*]
 
@@ -2147,1207 +2689,137 @@ O número de Pontos de Implante aumenta em 2.
 
 
 
-== Cultura
 
-Personagens começam com um Pacote Cultural que dá $1$ ponto extra para $2$ Perícias associadas ao seu contexto sócio-cultural. Isso também afeta o número de línguas que o personagem sabe falar fluentemente, de acordo com a regra de *Múltiplas Linguagens* empregada na ambientação. Cada personagem começa com um número fixo de línguas determinado pelo seu Pacote Cultural, que contabilizam no total que ele começa (Astúcia #sym.div 2). Os Pacotes Culturais são:
 
-- Africano (Repair, Research) [Yoruba, Inglês ou Francês];
-- Antarticano (Academics, Science) [Grego, Inglês ou Chinês];
-- Australasiano (Boating, Survival) [Inglês, Árabe ou Vietnamita];
-- Canadense (Academics, Survival) [Inglês, Francês];
-- Eurasiano (Research, Science) [Russo, Chinês];
-- Europeu (Academics, Research) [Francês, Alemão ou Inglês];
-- Hindu (Repair, Science) [Hindi, Inglês ou Árabe];
-- Latino (Repair, Survival) [Português, Espanhol];
-- USer (Driving, Gambling) [Inglês, Espanhol].
 
 
-== Reputação<def:reputacao>
 
-Nem todas as recompensas são financeiras. A *Reputação* é fundamental para se sobreviver dentro e fora das sombras. Em particular, é com base nela que os personagens ganham acesso às melhores Operações ou garantem que não serão queimados pelo Despachante ao menor sinal de problema. Seja para obter favores ou um tratamento melhor por parte de outros Operadores, ganhar reputação é parte essencial do trabalho de um Operador. Nada diferente de qualquer outra profissão ou atividade humana.
 
-Mecanicamente, a Reputação é uma Característica que representa as conexões, credibilidade e reconhecimento em um meio social. Usualmente, a Reputação diz respeito ao meio dos Operadores, embora um personagem possa ter Reputação em diferentes meios, cada uma com uma Característica distinta. Toda personagem recém-criada começa com $d 4$ em Reputação (Operador), ou em outro meio social com a autorização do Diretor, onde considera-se que $d 4$ vale $1$, $d 6$ vale $2$, $d 8$ vale $3$ e assim sucessivamente, até o máximo de $d 12$ que vale $5$.
+== Regras Adicionais
 
-A Reputação pode ser aumentada das seguintes formas:
+#heading(level: 3, outlined: false, numbering: none)[*#sym.hexa.filled Retirada de Combate Corpo-a-Corpo*]
 
-- *Triunfo*: Derrotar um adversário pessoal ou significativo, que tenha Reputação igual ou maior que a do personagem em seu respectivo meio, aumenta a Reputação em $1$. Caso o adversário seja da Complicação Inimigo, um rival de acordo com o mapa de relacionamentos [@def:relacionamento], ou tenha Reputação igual ou maior que a do personagem acrescida de $2$, então aumenta a Reputação em $2$. O que consiste em derrotar depende do meio social, mas não implica necessariamente em matar ou qualquer ação fisicamente violenta.
+A Retirada de Combate Corpo-a-Corpo é uma ação intencional, ainda que possa ser compulsória (p.e. por efeito de Medo). Se um personagem é empurrado ou movido à força, então não enseja Ataque Livre.
 
-- *Sucesso Notório*: Completar um trabalho ou tarefa notória, que tenha uma Reputação Efetiva associada igual ou maior que a do personagem em seu respectivo meio, aumenta a Reputação em $1$. Caso a tarefa tenha uma Reputação Efetiva associada igual ou maior que a do personagem acrescida de $2$, então aumenta a Reputação em $2$. O que consiste em uma tarefa com Reputação Efetiva associada em certo nível depende do meio social.
 
-Analogamente, também pode ser diminuída das seguintes formas:
 
-- *Violação*: Quebrar algum dos pilares centrais de confiança ou idoneidade entre os membros do seu meio profissional diminui a Reputação em $1$.
 
-- *Derrota*: Ser derrotado publicamente por um adversário pessoal ou insignificante, que tenha Reputação menor que a do personagem no seu respectivo meio, diminui a Reputação em $1$. Caso o adversário seja da Complicação Inimigo, um rival de acordo com o mapa de relacionamentos [@def:relacionamento], ou tenha Reputação menor ou igual que a do personagem decrescida de $2$, então diminui a Reputação em $2$.
 
-- *Falha Vergonhosa*: Falhar um trabalho ou tarefa insignificante, que tenha uma Reputação Efetiva associada menor que a do personagem em seu respectivo meio, diminui a Reputação em $1$. Caso a tarefa tenha uma Reputação Efetiva associada menor ou igual que a do personagem decrescida de $2$, então diminui a Reputação em $2$.
 
-A Reputação fornece um bônus passivo e pode ser ativamente usada para obter uma série de *Benefícios* associadas ao meio social. A rolagem de Reputação para a obtenção destes Benefícios é uma rolagem usual com as seguintes particularidades:
 
-- A Falha Crítica significa que a personagem cometeu uma gafe suficientemente danosa para diminuir a Reputação em $1$ e tornar o Benefício inacessível pela duração da Operação.
-- A Falha significa que a personagem pode escolher entre tornar o Benefício inacessível pela duração da Operação, ou diminuir a Reputação em $1$, ganhar o Benefício e torná-lo posteriormente inacessível pela duração da Operação.
-- O Sucesso significa que a personagem pode escolher entre obter o Benefício e torná-lo posteriormente inacessível pela duração da Operação, ou diminuir a Reputação em $1$ e ganhar o Benefício sem torná-lo inacessível.
-- A Ampliação significa que a personagem obtém o Benefício sem qualquer redução da sua Reputação ou torná-lo inacessível.
 
-Outras personagens podem dar Suporte na rolagem de Reputação usando a sua própria Reputação ou outra Perícia apropriada à situação. No entanto, ao fazê-lo, estão colocando em risco a sua própria Reputação. Se a personagem da ação-alvo do Suporte perder Reputação, então todas as personagens que deram Suporte perdem em igual medida, independente de como tenham auxiliado. Caso a personagem tenha múltiplas Reputações, então perde a mesma que a da ação-alvo, ou, caso contrário, a que for mais próxima do contexto (discrição do Diretor). Como uma rolagem de Suporte usando Reputação não é uma rolagem para obtenção de Benefícios, então não se aplica as regras específicas acima.
 
-O ajuste para outras formas de Reputação é feito com base na Reputação (Operador), alterando o bônus passivo e os Benefícios que podem ser ativamente obtidos. Algumas opções são: Reputação (Acadêmico), Reputação (Aranha), Reputação (Criminoso), ou Reputação (Segurança). Algumas Reputações apresentam intersecções que podem ser exploradas (p.e. entre Criminoso e Segurança), então, nesses casos, uma pode ser usada no lugar da outra com uma penalidade de $-2$ nos usos ativos, como se fosse uma Especialização.
 
 
-#heading(level: 3, outlined: false)[Reputação (Acadêmico)]<def:reputacao_academico>
+== Ampliação e Perícias<def:efeito_raise>
 
-Um nível baixo de Reputação (Acadêmico) indica que o personagem é 
+Mecânica para dar sentido em Ampliação nas perícias acadêmicas fora de combate. Por exemplo, permitir que o jogador com a Ampliação possa adicionar um efeito ou detalhe na cena, como uma versão mais fraca do uso de Benny.
 
-- *Triunfo*: 
 
-- *Sucesso Notório*:
+== Ponto de Efeito Adicional<def:efeito_adicional>
 
-- *Violação*: 
+Durante o combate, em rolagens simples ou em rolagens opostas em que faça sentido, como Ataques, Poderes ou Testes, um personagem ganha $1$ *Ponto de Efeito Adicional* para cada Ampliação obtida. Estes pontos podem ser gastos naquela ação comprando um ou mais efeitos adicionais ofensivos (se iniciou a rolagem simples ou oposta) ou defensivos (se resistiu a rolagem oposta) com respeito ao adversário que os gerou. Os Pontos de Efeito Adicional não acumulam para outras ações e não podem ser usados contra outros adversários. Além disso, se um personagem obter uma Falha Crítica em um Ataque ou Teste, então o adversário ganha $2$ Pontos de Efeito Adicional para aplicar efeitos adicionais defensivos. Isso sobrepõe os efeitos usuais da Falha Crítica em Ataques e Testes, excetuados efeitos derivados dos equipamentos.
 
-- *Derrota*: 
+Adicionalmente, caso um personagem que escolheu a ação Defesa seja atacado contra o seu Aparar e o adversário perca por $4$ ou mais, então é considerado como uma ou mais Ampliações e o personagem pode aplicar os efeitos adicionais defensivos naquela ação.
 
-- *Falha Vergonhosa*:
 
+#heading(level: 3, outlined: false)[Efeito em Ataque ou Poder]
 
+- *Atordoar ($1$)*: Ofensivo. Somente com dano de concussão. O personagem usa a capacidade concussiva de seu Ataque ou Poder para desabilitar alguma parte do corpo do adversário. Caso o ataque cause ao menos Abalado no adversário, então o adversário deve fazer uma rolagem de Vigor para evitar o efeito associado ao local atingido na Tabela de Lesões (SWADE-CR, p. 95) por $5$ rodadas. Isso acumula e não substitui o efeito causado por eventual Ferimento no local ou incapacitação.
 
-- *Presença* (Passivo): 
 
-- *Favor*: 
+- *Aumentar Dano ($1+$)*: Ofensivo. Adiciona $d 6$ de dano ao Ataque ou Poder contra o adversário. Pode ser comprado múltiplas vezes, aumentando o tipo de dado em $1$ por ponto adicional. Essa é a opção padrão da Ampliação em um Ataque.
 
-- *Suprimentos*: 
 
-- *Conexões*: 
+- *Cegar Oponente ($1+$)*: Ofensivo ou Defensivo. O personagem emprega algum ardil para cegar temporariamente o adversário. Caso seja usado ofensivamente, o personagem pode escolher se ocorrerá antes ou depois do dano. Em todo caso, o adversário sofre o efeito do Poder Cegar até o fim do seu próximo turno. Pode ser comprado múltiplas vezes, fazendo com que o efeito do Cegar seja equivalente à ativação com Ampliação, exija rolagem de Vigor para anular o efeito ao final de cada turno, ou com a Modificação de Forte.
 
 
-#heading(level: 3, outlined: false)[Reputação (Aranha)]<def:reputacao_aranha>
+- *Colidir ($1+$)*: Ofensivo ou Defensivo. Somente se o personagem atende ao critério do Tamanho Faz Diferença no Empurrar. O personagem se choca contra o adversário para tirá-lo da postura. Caso seja usado ofensivamente, o personagem pode escolher se ocorrerá antes ou depois do dano. Em todo caso, o personagem causa uma Ação Livre de Empurrar contra o adversário e automaticamente é bem-sucedido na rolagem oposta. Pode ser comprado múltiplas vezes, adicionando o efeito de Ampliação na rolagem oposta do Empurrar.
 
-Um nível baixo de Reputação (Acadêmico) indica que o personagem é 
 
-- *Triunfo*: 
+- *Desarmar ($2$)*: Defensivo. O personagem aproveita um erro do adversário para desarmá-lo. O personagem desarma uma arma que esteja Preparada do oponente e decide se a arremessa até $1$" ($2$ metros) de distância na direção desejada ou, se tiver ao menos uma mão livre e estiver adjacente, toma-a para si diretamente (considerada Preparada). A última opção é possível somente se a diferença do Tamanho com relação ao adversário for, no máximo, $1$.
 
-- *Sucesso Notório*:
 
-- *Violação*: 
+- *Esgueirar ($1$)*: Ofensivo ou Defensivo. O personagem aproveita um erro do adversário para escapar. O personagem remove o efeito de Enredado, se possuir, e não sofre efeito da Retirada de Combate Corpo a Corpo contra o adversário até o fim do seu próximo turno.
 
-- *Derrota*: 
 
-- *Falha Vergonhosa*:
+- *Exsanguinar ($1$)*: Ofensivo. Somente com dano de perfuração ou corte. O personagem atinge o adversário de modo a causar hemorragia. Caso o Ataque ou Poder cause ao menos $1$ Ferimento, o adversário sofre também $1$ de Fadiga e está com uma ferida aberta. A cada $5$ turnos, o adversário deverá fazer uma rolagem de Vigor para evitar sofrer mais $1$ de Fadiga. Uma Falha Crítica causa $1$ Ferimento adicional. Esse efeito cessa caso o adversário seja alvo de uma rolagem bem-sucedida da Perícia ou Poder Cura para estancar o ferimento ou obtenha uma Ampliação na rolagem de Vigor. A Fadiga é recuperada normalmente após o fim do efeito.
 
 
+- *Fender ($1$)*: Ofensivo. O personagem usa o seu Ataque ou Poder para reduzir a armadura ou a proteção natural de um oponente. O dano é aplicado na armadura do adversário na localidade atingida. Ainda que o dano não seja o suficiente para quebrar a armadura (Quebrando Coisas), o atacante consegue diminuir em $1$ a Armadura para cada $4$ pontos de dano que forem causados. Caso o dano exceda o suficiente para quebrar a armadura, o excedente é causado no adversário, reduzido do quanto de Armadura que foi destruído.
 
-- *Presença* (Passivo): 
 
-- *Favor*: 
+- *Forçar Falha ($1+$)*: Defensivo. O personagem explora a falha do adversário para forçar outro erro. A próxima rolagem do adversário durante esse turno é automaticamente uma falha. Esse efeito pode ser combinado com qualquer outro efeito adicional que tenha alguma forma do adversário resistir ou evitar. Pode ser comprado múltiplas vezes, afetando mais açoẽs do adversário nesse turno.
 
-- *Suprimentos*: 
 
-- *Conexões*:
+- *Induzir Erro ($2$)*: Defensivo. O personagem faz com que o adversário acerte a si mesmo. O adversário deve rolar o dano contra si em um local aleatório, usando a Tabela de Lesões (SWADE-CR, p. 95).
 
 
-#heading(level: 3, outlined: false)[Reputação (Criminoso)]<def:reputacao_criminoso>
+- *Maximizar Dano ($2$)*: Ofensivo. O personagem obtém uma abertura para colocar toda a força na ofensiva. O dano básico do Ataque ou Poder é o máximo possível, excluindo Aumentar Dano, Ampliação ou qualquer outro efeito adicional.
 
-Um nível baixo de Reputação (Criminoso) indica que o personagem é 
 
-- *Triunfo*: 
+- *Modular ($1+$)*: Ofensivo. Somente com ativação de Poder. O personagem canaliza com maestria e pode adicionar um ou mais Modificadores disponíveis ao poder que somem $2$ Pontos de Poder. Pode ser comprado múltiplas vezes, aumentando em $2$ Pontos de Poder cada. Pontos de Poder não utilizados são descartados ao final da ação.
 
-- *Sucesso Notório*:
 
-- *Violação*: 
+- *Penetrar Armadura ($2$)*: Ofensivo. O personagem acerta o ponto fraco ou a fresta na armadura do adversário. O Ataque ou Poder ignora todo e qualquer Armadura do adversário, mágica ou não.
 
-- *Derrota*: 
 
-- *Falha Vergonhosa*:
+- *Preparar Armadilha ($1$)*: Defensivo. O personagem analisa o movimentos do seu adversário e tenta antecipar os seus movimentos. O personagem anota em segredo um dos efeitos adicionais ofensivos e o mantém em cima da mesa. Se o adversário tentar usar esse efeito adicional contra o personagem durante esse combate, o personagem automaticamente interrompe o adversário com um Ataque Livre bem-sucedido causando um ou mais efeitos adicionais quaisquer (ofensivos ou defensivos) que somem o mesmo valor de pontos do efeito adicional previsto. Depois disso, o ataque do adversário é resolvido normalmente com os seus efeitos adicionais, se ainda for possível.
 
 
+- *Recarregar ($1+$)*: Ofensivo ou Defensivo. Somente com armas que tenham Recarregar. O personagem aprende o tempo do adversário e consegue usar o tempo de maneira eficiente, reduzindo em $1$ o número de Recarregar da arma até o fim da sua próxima rodada ou até realizar Recarregando (o que vier primeiro). Caso o Recarregar já seja $1$, então Recarregando pode ser feito como uma Ação Livre antes ou depois do ataque que gerou esse efeito. Pode ser comprado múltiplas vezes, reduzindo adicionalmente em $1$ o número de Recarregar.
 
-- *Presença* (Passivo): 
 
-- *Favor*: 
+- *Recuperar ($1+$)*: Defensivo. O personagem aproveita a abertura devido ao erro do adversário para recuperar a postura, removendo um efeito dentre Distraído, Vulnerável ou Prostrado. Pode ser comprado múltiplas vezes, removendo efeitos distintos.
 
-- *Suprimentos*: 
 
-- *Conexões*: 
+- *Redirecionar ($2$)*: Defensivo. O personagem redireciona o Ataque de um adversário para outro alvo adjacente ou no alcance da arma do adversário. O alvo secundário é pego de surpresa e não tem como evitar o ataque, que acerta automaticamente. Todo e qualquer modificador de dano usado no ataque do adversário é aplicado ao alvo secundário como, por exemplo, Ataque Selvagem. No entanto, o alvo secundário não sofre quaisquer outros efeitos adicionais que afetem o adversário.
 
 
-#heading(level: 3, outlined: false)[Reputação (Operador)]<def:reputacao_operador>
+- *Restringir ($1+$)*: Ofensivo ou Defensivo. Somente se o personagem estiver adjacente ao adversário e tiver uma mão (ou membro similar) livre. O personagem agarra o adversário e o impede de desengajar. O adversário está Enredado como se tivesse sido alvo de Agarrar. Pode ser comprado múltiplas vezes, ampliando o efeito para Preso. Importante: se o adversário está Preso, então o personagem está Vulnerável enquanto mantê-lo assim.
 
-Um nível baixo de Reputação (Operador) indica que o personagem é novato nas ruas, traiçoeiro, ou está enfraquecido; ao passo que um nível alto indica que é alguém experiente que merece respeito e medo.
 
-- *Triunfo*: Derrotar um adversário significa remover de ação (mesmo que temporariamente) o adversário durante uma Operação.
+- *Sobrecarregar ($1$)*: Ofensivo. Somente com ativação de Poder. O personagem se concentra e potencializa o efeito do Poder, ganhando o benefício da ativação com Ampliação associada. Essa é a opção padrão da Ampliação em uma ativação de Poder.
 
-- *Sucesso Notório*: Operações são os trabalhos e tarefas de interesse de Operadores. Uma Operação bem-sucedida tem Reputação Efetiva igual à sua Dificuldade Efetiva [@def:operacao].
 
-- *Violação*: Quebrar a confiança de um aliado ou parceiro durante uma Operação diminui a Reputação em $1$.
+- *Sobrepenetrar ($2$)*: Ofensivo. Somente com dano de perfuração ou mágico. Caso o Ataque ou Poder cause ao menos $1$ Ferimento, o personagem consegue trespassar o adversário, atingindo outro alvo que esteja em um Modelo Médio de Cone atrás dele. O dano causado no alvo secundário é o maior entre metade (arredondado para cima) do dano causado no adversário ou o dano causado menos a Resistência do alvo primário, mantendo todo o AP do Ataque ou Poder. Quaisquer demais efeitos adicionais causados no adversário não são aplicados ao alvo secundário.
 
-- *Derrota*: Ser derrotado por um adversário significa ser removido de ação (mesmo que temporariamente) pelo adversário durante uma Operação.
 
-- *Falha Vergonhosa*: Falhar ou abandonar uma Operação com Reputação Efetiva menor que Reputação do Operador diminui a sua Reputação em $1$.
+- *Suprimir ($1$)*: Ofensivo. Somente com dano à distância. O personagem alveja o adversário para intimidá-lo e forçá-lo a evitar a linha de tiro. Independente do Ataque ou Poder causar ou não Ferimento, o adversário está Distraído e precisa fazer uma rolagem de Espírito para evitar o desespero de estar sendo alvejado. Caso falhe, o adversário deve buscar a Cobertura mais próxima e não poderá disparar contra o personagem ou seus aliados até o fim do seu próximo turno. No entanto, o adversário pode realizar outras ações, mesmo ofensivas, desde que não o exponha à linha de tiro no processo como, por exemplo, jogar uma granada sobre a Cobertura, recarregar sua arma ou rastejar para uma nova posição.
 
-- *Presença* (Passivo): Outros Operadores vão evitar cometer ações ofensivas contra qualquer personagem cuja Reputação exceda em $2$ a sua própria. Antes de cada ação ofensiva contra um alvo do tipo, o Operador deve passar em uma rolagem de Espírito com penalidade igual à diferença entre a sua Reputação e a do alvo para não perder a ação hesitando. Além disso, a personagem ganha um bônus igual à diferença entre a sua Reputação e a do alvo em rolagens de Intimidação. Caso se encontrem em lados opostos de uma Operação, os Operadores vão tentar contornar a situação ou abandoná-la.
 
-- *Favor*: Um favor é uma ação que é obtida sem custo financeiro e que não envolve diretamente o objetivo de um Operador. Usualmente está implícito que o favor é "por fora" e não envolve qualquer registro oficial. A rolagem sofre penalidade de $-1$ para cada Ponto de Logística acima de $1$ do custo total dos serviços requeridos. Por exemplo: fornecer abrigo, transporte, ou cuidado médico.
+- *Visar Local ($2$)*: Ofensivo. O personagem consegue ajustar o golpe no meio do movimento, fintando e acertando qualquer parte do corpo ou item do adversário. O Ataque ou Poder funciona como se tivesse sido feito com um Ataque Localizado e o personagem escolhe o local onde acertou antes de rolar o dano.
 
-- *Suprimentos*: Suprimentos envolve a cessão sem custo financeiro de itens ou equipamentos descartáveis (ou não-reutilizáveis) de baixo valor, ou empréstimo de itens ou equipamentos não-descartáveis (ou reutilizáveis) de alto valor sob promessa de devolução ou restituição. Usualmente está implícito que os suprimentos são "por fora" e não envolvem qualquer registro oficial. A rolagem sofre penalidade de $-1$ para cada Ponto de Logística acima de $1$ do custo total dos suprimentos requeridos. A falha em restituir suprimentos emprestados ao fim da operação incorre em perda de $1$ de Reputação. Por exemplo: fornecer munição, combustível, ou uma arma ilegal.
 
-- *Conexões*: Conexões permite que a personagem use a Reputação ao invés de Persuasão ou Intimidação em rolagens de Rede de Contatos para fins relacionados à atividade de Operador. Neste caso, a rolagem de Reputação para obtenção do Benefício funciona como a própria rolagem de Rede de Contatos, com eventuais bônus como Dinheiro Fala Mais Alto ou Arrebentando Cabeças aplicados após a resolução da rolagem de Reputação para definir os efeitos do Rede de Contatos. Caso o personagem obtenha uma Falha na rolagem de Reputação e opte por diminuí-la em $2$, então, para fins de avaliação do efeito da Rede de Contatos, o resultado da rolagem recebe $+4$. Por exemplo: obter contato de um traficante de armas, corretor de informações, ou Despachante.
+#heading(level: 3, outlined: false)[Efeito em Teste]
 
+- *Abalar ($1$)*: Ofensivo. Somente com Teste. O personagem usa alguma trapaça para abrir a defesa do adversário. O adversário está também Abalado, além de estar Distraído ou Vulnerável pelo Sucesso no Teste. Essa é a opção padrão da Ampliação em um Teste.
 
-#heading(level: 3, outlined: false)[Reputação (Segurança)]<def:reputacao_seguranca>
 
-Um nível baixo de Reputação (Segurança) indica que o personagem é 
+- *Contrapor ($1+$)*: Defensivo. Somente com Teste. O personagem aproveita o feito do seu adversário para dar suporte na mesma Perícia utilizada, corrigindo e ajustando o erro do adversário para usá-lo contra ele. O personagem escolhe a si mesmo ou um aliado dentro do raio de $5$" ($10$ metros) ou de seu Raio de Comando (o que for maior). O alvo ganha $+1$ de bônus de Suporte na Perícia utilizada pelo adversário na sua próxima ação. Caso o beneficiário faça outra ação que não usar a Perícia, o bônus é perdido. No entanto, ação de movimento ou Ações Livres não causam a perda do bônus. Pode ser comprado múltiplas vezes, aumentando para $+2$ o bônus (como se fosse um Suporte com Ampliação) ou beneficiando mais de um aliado.
 
-- *Triunfo*: 
 
-- *Sucesso Notório*:
+- *Detectar Fraqueza ($2$)*: Ofensivo. Somente com Teste. O personagem nota algum detalhe importante sobre a natureza do adversário. Uma vez durante o combate, o personagem pode adicionar $+ d 6$ para qualquer rolagem de Característica ou dano feita para afetar diretamente o adversário.
 
-- *Violação*: 
 
-- *Derrota*: 
+- *Duplicar Efeito ($1$)*: Ofensivo. Somente com Teste. O personagem usa algum artifício que deixa o adversário especialmente desconcertado. O adversário fica Distraído e Vulnerável até o fim do seu próximo turno.
 
-- *Falha Vergonhosa*:
 
+- *Forçar Falha ($1+$)*: Defensivo. O personagem explora a falha do adversário para forçar outro erro. A próxima rolagem do adversário durante esse turno é automaticamente uma falha. Esse efeito pode ser combinado com qualquer outro efeito adicional que tenha alguma forma do adversário resistir ou evitar. Pode ser comprado múltiplas vezes, afetando mais açoẽs do adversário nesse turno.
 
 
-- *Presença* (Passivo): 
+- *Ganhar Momento ($2$)*: Ofensivo. Somente com Teste. O personagem usa o adversário para conseguir ir além dos seus limites em uma sequência de ações heróicas. Após terminar esse turno, o personagem recebe imediatamente um turno adicional. O turno adicional inclui também movimentação e pode ser usado para Aguardar se o personagem preferir.
 
-- *Favor*: 
 
-- *Suprimentos*: 
+- *Obstruir ($2$)*: Ofensivo. Somente com Teste. O personagem faz com que o adversário sofra um contratempo de algum tipo. O adversário perde o seu próximo turno tentando se recuperar do contratempo ou da situação em que foi colocado, podendo realizar somente Ações Livres.
 
-- *Conexões*:
 
+- *Renovar Fôlego ($2$)*: Ofensivo. Somente com Teste. O personagem renova as suas forças com a reação do adversário. O personagem recupera $1$ nível de Fadiga e ignora penalidades por Fadiga ou Ferimento por $5$ rodadas.
 
-== Entrada Tática e Progressão
 
-Brecha.
+- *Retrucar (1+)*: Defensivo. Somente com Teste. O personagem percebe uma falha na tentativa de desmoralizá-lo e retruca com muita sagacidade, dando novo ânimo ao seu lado. O personagem pode remover um efeito de Distraído ou Vulnerável de si ou de algum aliado dentro de um raio de $5$" ($10$ metros) ou de seu Raio de Comando (o que for maior). Pode ser comprado múltiplas vezes, removendo múltiplos efeitos ou removendo em mais de um aliado.
 
 
-There are times when you need to make an entry with speed and violence of action. There are a variety of tools, such as breaching charges, shotgunning the hinges, or door kicking. No matter the method, this is best handled similar to a Quick Encounter. Roll Battle, modified by the GM based on the difficulty/danger of the entry. On a success, the breach works as intended and Action Cards can be dealt normally. On a raise, the OPFOR are effectively surprised and cannot be dealt into the initiative. If the roll is failed, all adjacent operators must roll Vigor or suffer a level of Fatigue. A Critical Failure deals a Wound instead.
-
-
-== Suporte de Artilharia
-
-Requires use of a Battle check, modified by IDF range to target, Short/Medium/Long (100/200/400). If you are closer than Short Range, you can call in for Danger Close at a +2 to the roll, but you suffer half the damage rolled from the concussive reach and heat of the blasts. A critical failure always strikes allies, friendlies, neutrals, or your own position, unless you spend a Benny to bingo out the asset; this means the attack fails because the asset was forced to return to base. But you don’t end up on the 6 o’clock news.
-
-
-== Testes em Grupo
-
-When the situation allows (GM's call), a hero may Test multiple targets by taking a −2 penalty on the roll. All the targets must be inside a Medium Blast Template, and the trappings of the Test have to make sense. For example, a Fighting Test could target all adjacent enemies as the hero swings his blade around himself, or an attempt at Intimidation could be aimed at an entire group, rather than a single individual. Extras with the same Trait should oppose with a single group roll. Wild Card enemies each oppose the roll individually.
-
-
-== Nível de Segurança (NS)<def:seguranca>
-
-EM DESENVOLVIMENTO. Os níveis de segurança fazem X.
-
-Nível de Segurança (NS) é uma escala de 0 até 4 que mostra a densidade de vigilância, qualidade de equipamento e capacidade de pronta-resposta em uma determinada área.
-
-
-== Patrulhas<def:patrulha>
-
-Combatentes usualmente estão destacados em *Patrulhas*, grupos pequenos entre 4 a 8 integrantes, treinados e equipados para o cumprimento de missões com objetivos previamente definidos em determinada área. Mesmo em casos menos usuais, como Górgonas ou indivíduos isolados, os adversários podem ser considerados patrulhas _lato sensu_ no tocante aos seus comportamentos e objetivos.
-
-As missões mais comuns de uma patrulha são:
-
-+ *Contenção*. A contenção procura conter o avanço de adversários, fazendo-os recuar.
-+ *Emboscada*. A emboscada é o ataque de surpresa, partindo de posições desconhecidas contra um alvo específico.
-+ *Envolvimento*. O envolvimento é realizado por várias patrulhas, visando encurralar ou cercar adversários por meio de uma pressão por todos os lados.
-+ *Incursão*. A incursão envolve uma penetração de surpresa em área sob controle de adversários, com uma finalidade específica, terminando com uma retirada planejada ou ocupação do local.
-+ *Observação*. A observação é a vigilância contínua de um local ou de uma atividade permanente contra a ação de adversários, dissuadindo-os.
-+ *Ocupação*. A ocupação é o estabelecimento de controle sobre um local.
-+ *Reconhecimento*. O reconhecimento é a busca de informes no interior de determinada área ou a própria delimitação de uma área, tal qual os itinerários ou atividades locais.
-
-Rolagem de moral nos inimigos como uma rolagem de Medo quando metade dos seus aliados tiverem fora de combate ou quando um Carta Selvagem for derrotado. Falha incorre em tentativa de fugir ou barganhar.
-
-Rolagem de Reações com penalidade de $-2$ a $-4$ quando os personagens se depararem com monstros ou adversários inesperados (se fora de um conflito aberto). Caso os adversários estejam obviamente guardando um objeto ou local, incide uma penalidade adicional de $-2$.
-
-Integrantes de uma patrulha estão sempre em um estado de busca e algumas situações alteram esse estado.
-
-
-#heading(level: 3, outlined: false)[Busca Passiva]<def:busca_passiva>
-
-- Mantém contato periódico com o comando, com biomonitoramento passivo e reportando a situação a cada $1 div "NS"$ horas, com máximo de $1$.
-- 
-
-Caso um integrante identifique algo suspeito, ele irá comunicar aos demais integrantes e iniciar uma investigação.
-
-
-#heading(level: 3, outlined: false)[Busca Ativa]<def:busca_ativa>
-
-- Mantém contato contínuo com o comando, com biomonitoramento ativo e compartilhamento de dados em tempo real
-- 
-
-
-
-== Condição de Preparo (CONPREP)<def:preparo>
-
-A *Condição de Preparo* (CONPREP) é uma escala de 4 níveis de preparo de um indivíduo para responder ou engajar em uma situação de conflito. O efeito da CONPREP depende do tipo do indivíduo, combatente ou não-combatente, e do *Procedimento Operacional Padrão* (POP) associado. O POP é um conjunto de normas que descrevem como indivíduos devem executar certas atividades em um determinado ambiente. Para fins de jogo, as atividades de interesse são as de segurança que regem o comportamento dos NPCs.
-
-Além disso, a CONPREP é um modificador que afeta as rolagens de _Stealth_, _Hacking_ ou outras _skills_ que sejam usadas para dissimular ou ocultar a presença de adversários na área. Esse modificador é limitado pelo NS do local. Ou seja, um lugar com NS2 só oferece $-2$ de penalidade mesmo se estiver em CONPREP-$1$.
-
-#figure(
-  table(
-    columns: 2,
-    [Nível], [Modificador],
-    [CONPREP-$4$], [$+0$],
-    [CONPREP-$3$], [$-1$],
-    [CONPREP-$2$], [$-2$],
-    [CONPREP-$1$], [$-4$],
-  ),
-  caption: [Modificador pela Condição de Preparo],
-)<table:conprep>
-
-
-#heading(level: 3, outlined: false)[CONPREP-4 (Alerta Mínimo)]<def:conprep_4>
-
-O indivíduo está em um ambiente designado como seguro.
-
-- POP de Combatentes:
-  + Faz uma rolagem ativa de _Notice_ assim que entra em uma nova área;
-  + Preferência pelo uso de armamento curto;
-  + Armamento coldreado ou mochilado/semimochilado verticalmente pela bandoleira na lateral ou nas costas.
-
-- POP de não-combatentes:
-  + Faz uma rolagem ativa de _Notice_ sempre que entra em uma nova área.
-
-
-#heading(level: 3, outlined: false)[CONPREP-3 (Alerta Reduzido)]<def:conprep_3>
-
-O indivíduo está em um ambiente designado como de potencial conflito.
-
-- POP de Combatentes:
-  + Faz uma rolagem ativa de _Notice_ antes de sair de uma área prévia e assim que entra em uma nova área;
-  + Busca Passiva;
-  + Preferência de uso de armamento longo;
-  + Armamento em posição de retenção.
-   
-- POP de não-combatentes:
-  + Faz um rolagem ativa de _Notice_ sempre que entra em uma nova área.
-
-
-#heading(level: 3, outlined: false)[CONPREP-2 (Alerta Total)]<def:conprep_2>
-
-O indivíduo está em um ambiente designado como de conflito iminente.
-
-- POP de Combatentes:
-  + Faz uma rolagem ativa de _Notice_ antes de sair de uma área prévia e assim que entra em uma nova área;
-  + Busca Passiva;
-  + Preferência de uso de armamento longo;
-  + Armamento em posição de pronto baixo.
-
-- POP de não-combatentes:
-  + Faz um rolagem ativa de _Notice_ sempre que entra em uma nova área.
-
-
-#heading(level: 3, outlined: false)[CONPREP-1 (Alerta Vermelho)]<def:conprep_1>
-O indivíduo está em um ambiente designado como de conflito deflagrado.
-
-- POP de Combatentes:
-  + Faz uma rolagem ativa de _Notice_ antes de sair de uma área prévia e assim que entra em uma nova área;
-  + Busca Ativa;
-  + Preferência de uso de armamento longo;
-  + Armamento em posição de pronto emprego.
-
-- POP de não-combatentes:
-  + Faz um rolagem ativa de _Notice_ sempre que entra em uma nova área.
-  
-
-== Alarme e Time de Resposta Rápida<def:alarme>
-
-+ Alarme que usa um _timer_ no mundo real para colocar pressão nos jogadores. O tempo do _timer_ depende do Nível de Segurança do local.
-
-
-== Infiltração e Furtividade<def:furtividade>
-
-Um *Risco* é uma situação envolvendo pessoas ou objetos que podem potencialmente causar perigo, perda ou dano. As forças de segurança de um determinado local fazem a gestão do território com respeito aos riscos de segurança, objetivando a detecção precoce de riscos potenciais e neutralização de riscos efetivos. Em todo ambiente, há uma série de situações que são consideradas como de risco pelas forças de segurança locais. Normalmente, essas situações são delimitadas pela expectativa de normalidade e de respeito às regras. Assim, uma situação não-usual ou fora do padrão é considerada um risco potencial pela incerteza associada. Toda e qualquer situação que seja entendida como um risco é dita uma *Ocorrência*. A gestão das ocorrências utiliza um modelo hierárquico de escalada de risco em $3$ níveis:
-
-  - *Detecção*. A detecção é uma suspeita ou reação a alguma ocorrência percebida e tomada como um risco potencial que leva o detector, seja um indivíduo ou sensor, a comunicar o ocorrido ao comando e iniciar uma investigação.
- 
-  - *Identificação*. A identificação é uma forma de confirmação e detalhamento do risco, que pode ser feita pelo próprio detector, por outros sensores, ou por outros indivíduos que recebem a ordem de investigar a ocorrência.
-
-  - *Contato*. O contato é o anúncio de engajamento ativo para a neutralização dos riscos identificados de uma ocorrênncia.
-
-A *Infiltração* é a ação de uma pessoa ou objeto de entrar, permanecer ou agir em uma localidade sem ser detectado por meio de furtividade. A furtividade é resultado de um conjunto de ações físicas ou sociais de subterfúgio e dissimulação para diminuir a capacidade de detecção de adversários e velar certos atos cuja prática não se quer fazer notar em determinado ambiente.
-
-
-
-+  Caso seja percebido ou tenha o rastro capturado por algum adversário ou sensor, então é considerado *Detectado*. Caso contrário, é considerado *Não-Detectado*. O adversário ou sensor que o detectou é dito *Detector*.
-
- Em todo caso, um ou mais *Investigadores* formarão uma Patrulha e irão até o local para varrer a área em um estado de busca determinado pelo CONPREP. Caso encontrem uma confirmação ou negação do risco por meio de um ou mais motivos plausíveis no contexto da ocorrência, então o risco potencial é dito *Identificado* e as ações apropriadas são realizadas de acordo com o POP. Caso contrário, o risco potencial é dito *Não-identificado*.
-
-+ Quando o risco potencial é identificado como risco verdadeiro, a Patrulha aumenta o nível do CONPREP (se possível) e comunica ao comando. Geralmente, a Patrulha faz uma varredura final antes de ser designada para uma missão, como de Contenção ou Ocupação. Um infiltrado cuja ocorrência associada seja corretamente identificada como um risco verdadeiro é considerado Identificado.
-
-+ Quando o risco potencial é identificado como risco falso, a Patrulha diminui o nível do CONPREP (se possível) e comunica ao comando. Geralmente, a Patrulha faz uma varredura final antes de encerrar a ocorrência. Um infiltrado cuja ocorrência associada seja erroneamente identificada como um risco falso é considerado Não-Detectado se não tiver nenhuma outra ocorrência com investigação em aberto.
-
-+ Quando o risco potencial não é identificado, a Patrulha comunica ao comando. Geralmente, a Patrulha faz uma varredura final antes de ser designada para uma missão, como de Observação ou Reconhecimento, para ampliar o raio de busca. Em caso de qualquer nova detecção pela Patrulha, o risco potencial é assumido como risco verdadeiro, incorrendo nos efeitos associados acima. Por outro lado, se encontrarem bons motivos para concluir pelo risco falso ou anulação do risco prévio, então também se seguem os efeitos associados.
-
- Todo contato coloca o CONPREP no nível máximo. Um indivíduo é dito *Contactado* quando satisfaz alguns critérios:
-  - No primeiro turno de um integrante da Patrulha em caso de conflito contra o adversário;
-  - Na nova detecção de um infiltrado previamente Identificado.
-
-+ Furtividade requer cobertura, camuflagem ou encobrimento para ocultar a sua silhueta. Um infiltrado sem qualquer cobertura, camuflagem ou encobrimento que entre no campo de visão de um adversário ou sensor visual é automaticamente Detectado.
-
-+ Furtividade requer adequação ou ajuste aos ruídos de fundo do mundo para ocultar a sua pegada de ruído. Um infiltrado desajustado ao ruído de fundo no campo de audição de um adversário ou sensor auditivo é automaticamente Detectado. Isso ocorre quando o infiltrado realiza alguma ação que resulta em um ruído de $3$ ou mais níveis maior que o ruído de fundo da área, como na tabela de ruído.
-
-+ O posicionamento específico de um infiltrado é abstraído e considera-se que está usando cobertura, camuflagem ou encobrimento sem necessitar de controle fino sempre que estiver em um ambiente onde estas estão disponíveis. Pequenos movimentos e ajustes de posição para se evadir de adversários estão inclusos na ação de furtividade de indivíduos.
-
-+ Um indivíduo infiltrado pode fazer uma rolagem de _Notice_ para acompanhar o movimento de um ou mais investigadores. Caso falhe, o infiltrado não possui noção situacional e só pode se esconder. Se a distância entre ambos ficar suficientemente pequena, o Diretor deve fazer uma rolagem oposta do _Stealth_ do infiltrado contra o _Notice_ do investigador mais próximo, onde cada investigador adicional na área causa uma penalidade de $-1$ (até o máximo de $-4$) no _Stealth_. Outros infiltrados podem dar Suporte em ambas as rolagens desde que narrativamente adequado. Caso o infiltrado seja bem-sucedido em ambas, ele pode escolher entre permanecer escondido ou iniciar uma Surpresa; já se falhar, então o investigador inicia uma Surpresa.
-
-+ A Surpresa opera como usual com as seguintes diferenças:
-  - Um infiltrado que obteve Ampliação no _Notice_ ou iniciou a Surpresa é colocado automaticamente em Aguardar;
-  - Um infiltrado que falhou no _Notice_ não recebe uma carta de ação e está Surpreso;
-  - Um investigador que esteja em CONPREP-$1$ ou iniciou a Surpresa é colocado automaticamente em Aguardar.
-
-Colocar o Reaction como uma forma de buffer para suspeita antes de iniciar um conflito social. Nos casos de Social, rola Reações; no caso de _Stealth_, parte de Uncooperative. Chegando em $2$, considera-se Contactado.
-
-
-Um grupo não precisa fazer cada um a rolagem de _Stealth_. Pode selecionar um Ponta que faz a rolagem. Para cada personagem adicional, penalidade de $-1$. Os demais podem fazer rolagem de Suporte usando _Stealth_ ou outra _skill_ relevante para a situação. \<- Opção 1.
-
-Sistema com Dramatic Task, adaptando o sem deixar vestígio, em que os personagens vão ganhando Tokens que expressam o quanto do caminho até o objetivo realizaram. Paus/Clubs indicam um problema como algum guarda suspeitando. A Dramatic Task falha quando os personagens são identificados ou quando expira o tempo em rodadas. O número de rodadas pode ser o número de áreas até o objetivo, cada um com uma quantidade de Tokens mínima que deve ser obtida em um número de skills. Importante integrar isso no REDCON. \<- Opção 2.
-
-
-FAZER TAMBÉM A FURTIVIDADE SOCIAL! (Sistema para infiltrar usando dissimulação e engenharia social)
-
-
-O modificador do _Notice_ dá o bônus na rolagem para qualquer um na mesma área de identificar o som, assumindo que o ruído ambiente é nulo. Caso obtenha um sucesso, o indivíduo está alerta e tem noção da direção geral de onde veio o som, mas não está certo de qual a sua natureza. Caso obtenha uma Ampliação, o personagem identifica a natureza do som e tem uma boa idéia de onde veio. Em todos os casos, exceto CONPREP-$4$, isso enseja uma comunicação e investigação sobre o ocorrido, com a Ampliação implicando também que a ação do infiltrador foi Detectada.
-
-O decaimento é uma penalidade no modificador de _Notice_ decorrente do número de áreas entre a origem do ruído e um indivíduo, assumindo que o ruído ambiente é nulo. Essa penalidade é multiplicada pelo número de áreas que separam ambos e arredondada para baixo. No que consiste uma área depende de se a origem do ruído está em um ambinete interno, externo e a suas propriedades de propagação de ruído. Além disso, toda área possui um nível de ruído ambiente. Em áreas externas e pouco densas, a área pode ser um quarteirão; já em áreas internas, a área pode ser um cômodo com paredes grossas. O ruído propaga em todas as direções e pode atravessar qualquer combinação de ambientes internos e externos, optando pelo caminho de menor resistência. Caso a penalidade de decaimento diminua o modificar para menos de $0$, então isso implicará em uma penalidade equivalente na rolagem de _Notice_, arredondado para baixo, e o ruído não irá mais propagar além dali.
-
-Quando o ruído ambiente não for nulo, calculamos o modificador efetivo subtraíndo o modificador do ruído produzido pela ação do infiltrador pelo modificador do ruído ambiente no local onde foi gerado. O decaimento efeitvo é igual ao associado ao modificador mais próximo do modificador efetivo.
-
-#figure(
-  table(
-    columns: 5,
-    [Ruído], [Nível], [Modificador], [Decaimento], [Exemplo],
-    [Extremo], [$175+$ dB], [$+20$], [$-1$], [Explosão ou estrondo sônico],
-    [Muito Alto], [$140-170$ dB], [$+10$], [$-1$], [Armamento R5 ou decolagem de avião],
-    [Alto], [$105-135$ dB], [$+8$], [$-2$], [Armamento R4 ou sirene de emergência],
-    [Médio], [$80-100$ dB], [$+6$], [$-3$], [Armamento R3 ou liquidificador],
-    [Baixo], [$55-75$ dB], [$+4$], [$-4$], [Armamento R2 ou aspirador de pó],
-    [Muito Baixo], [$30-50$ dB], [$+2$], [$-4$], [Armamento R1 ou refrigerador],
-    [Nenhum], [$25-$ dB], [$+0$], [$-4$], [Agulha caindo no chão ou folhas farfalhando],
-  ),
-  caption: [Descrição e efeito de Ruídos],
-)<table:ruido>
-
-Ruído de arma:
-
-- Munição longa normal - R5
-- Munição longa subsônica com silenciador - R4
-- Munição longa subsônica com silenciador avançado - R3
-
-- Munição curta normal - R4
-- Munição curta subsônica com silenciador - R3
-- Munição curta subsônica com silenciador avançado - R2
-
-== Locais e Instâncias<def:local>
-
-Locais possuem características e uma espécie de "personalidade" que lhes são distintas, podendo significar tanto diferenças físicas de geografia, arquitetura e desenho urbano, como também diferenças culturais, econômicas e de atitudes da população local. Cada operação pode envolver um ou mais Locais, sendo este a macro-unidade mais elementar dos cenários envolvidos na sessão, usualmente na forma de um bairro ou vizinhança da cidade.
-
-Da mesma forma que Manifestações alteram narrativamente e mecanicamente os Poderes, eles também podem ser usados para diferenciar Locais. Assim, uma *Instância* tenta traduzir algumas características comuns de localidades para efeitos narrativos e mecânicos, adicionando regras situacionais e modulando o efeito do Nível de Segurança.
-
-Cada Local é definido mecanicamente a partir de 3 atributos:
-
-- *Instância*: Um Local possui ao menos $1$ Instância selecionado dentre as opções abaixo. Quando há múltiplas Instâncias, eles podem ou não cobrir a integralidade do Local. Também é possível que se apliquem somente a sub-áreas do Local, desde que respeite o tamanho mínimo de cada Instância como descrito na @table:tamanho[Tabela].
-
-- *Segurança*: Um Local possui um NS entre 0 e 4 [@def:seguranca].
-
-- *Micro-clima*: Um Local possui um micro-clima definido no início da sessão [@def:microclima] ou um micro-clima padrão.
-
-#figure(
-  table(
-    columns: 2,
-    [Tamanho], [Descrição],
-    [*P*], [Cobre ao menos um quarteirão (\~10.000 m#super[2])],
-    [*M*], [Cobre ao menos 25% do território],
-    [*G*], [Cobre ao menos 50% do território],
-    [*E*], [Cobra ao menos 75% do território],
-  ),
-  caption: [Tamanho mínimo de Instâncias],
-)<table:tamanho>
-
-
-#heading(level: 3, outlined: false)[Zona Agrícola]<def:local_agricola>
-- Tamanho mínimo: M
-
-Zonas Agrícolas são regiões dentro do perímetro urbano com áreas dedicadas ao cultivo e distribuição logística de alimentos. Caso a cultura predominante seja extensiva, então a zona é marcada por amplas plantações monoculturais e espaços "naturais", com estruturas esparsas e bem espaçadas. Por outro lado, caso a cultura seja majoritariamente intensiva, temos uma zona densa em estruturas como fazendas verticais com um alto nível de automação. Independente disso, as zonas agrícolas apresentam as menores densidades demográficas dentre todas as regiões urbanas. A maioria das populações locais são compostas de trabalhadores de baixa renda ou imigrantes, com fortes tendências à formação de comunidades (sociais, étnicas ou familiares) que apresentam desconfiança em relação aos "estrangeiros" ou autoridades. O período de funcionamento dessas zonas é majoritariamente diurno e a segurança pública é usualmente feita por _drones_ e algumas poucas patrulhas. Em geral, os _drones_ ficam vasculhando toda a área não só por segurança policial, mas principalmente como parte do monitoramento agrícola e controle de pragas ou desastres.
-
-A zona agrícola oferece uma vasta quantidade de bens alimentícios e transporte logístico para todos os cantos do espaço urbano. Essa vocação geográfica para o transporte facilita operações de tráfico ou contrabando. Além disso, a baixa concentração de pessoas faz com que a zona seja um ponto favorito para negociações ou encontros ilícitos, assim como o descarte de objetos ou pessoas, durante a noite.
-
-A quantidade de _drones_ e câmeras torna quase impossível que se passe pelo Local *Sem Deixar Vestígios* [@def:situacional_vestigio]. Caso falhem na _Dramatic Task_, então um _drone_ ou câmera avistou os personagens e a visita será catalogada no sistema de informação policial. Se isso ocorrer durante o período noturno, então uma equipe de segurança será enviada para questioná-los sobre os seus propósitos ali. A equipe de segurança demorará aproximadamente $25 - ("NS" times 5)$ minutos, com mínimo de $1$ minuto, para chegar no local e procurará ativamente pelo grupo. Caso não achem os personagens ou entrem em conflito com eles, o Nível de Segurança do Local será aumentado em $1$ pelas próximas $24$ horas.
-
-- Diurno
-  - +1 em /Survival/ e /Persuasion/ (/Networking/).
-  - -1 em /Driving/ e /Intimidation/ (/Networking/).
-- Noturno
-  - +1 em /Survival/ e /Stealth/ (/Opposed/).
-  - -1 em /Notice/ e /Persuasion/.
-
-
-#heading(level: 3, outlined: false)[Zona Comercial]<def:local_comercial>
-- Tamanho mínimo: M
-
-EM DESENVOLVIMENTO.
-Zona Comercial são regiões com alta presença de comércio varejista.
-
-
-#heading(level: 3, outlined: false)[Zona Corporativa]<def:local_corporacao>
-- Tamanho mínimo: P
-
-EM DESENVOLVIMENTO.
-Zonas Corporativas são áreas geográficas inteiramente controladas por uma corporação. Todos os residentes da zona são empregados da corporação ou contratantes.
-
-
-#heading(level: 3, outlined: false)[Zona de Crime Organizado]<def:local_crime>
-- Tamanho mínimo: P
-
-EM DESENVOLVIMENTO.
-Zona de Crime Organizado são áreas geográficas onde atividades criminosas são realizadas de forma sistemática e coordenada por grupos organizados. Esses grupos, muitas vezes conhecidos como facções ou organizações criminosas, operam com o objetivo de obter lucro por meio de atividades ilícitas.
-
-
-#heading(level: 3, outlined: false)[Zona de Entretenimento]<def:local_entretenimento>
-- Tamanho mínimo: P
-
-EM DESENVOLVIMENTO.
-Zona de Entretenimento são áreas com alta presença de locais voltados para lazer e diversão.
-
-
-#heading(level: 3, outlined: false)[Zona de Favela]<def:local_favela>
-- Tamanho mínimo: G
-
-EM DESENVOLVIMENTO.
-Zona de Favela são regiões com áreas onde há territórios com direitos não-atendidos ou situação de desassistência da população local.
-
-
-#heading(level: 3, outlined: false)[Zona Industrial]<def:local_industrial>
-- Tamanho mínimo: G
-
-EM DESENVOLVIMENTO.
-Zona Industrial são regiões com alta presença de manufatura.
-    
-
-#heading(level: 3, outlined: false)[Zona Livre]<def:local_livre>
-- Tamanho mínimo: E
-
-EM DESENVOLVIMENTO.
-Zonas Livres são regiões abandonadas por qualquer governo institucional e auto-geridas pela população local. Também são chamadas de Zonas de Anarquia.
-
-
-#heading(level: 3, outlined: false)[Zona Residencial]<def:local_residencial>
-- Tamanho mínimo: G
-
-EM DESENVOLVIMENTO.
-Zona Residencial são regiões residenciais dentro dos centros urbanos, marcadas pela verticalização extrema e alta densidade demográfica.
-
-
-#heading(level: 3, outlined: false)[Zona de Subúrbio]<def:local_suburbio>
-- Tamanho mínimo: G
-
-EM DESENVOLVIMENTO.
-Zona de Subúrbio são regiões residenciais separadas a uma certa distância de deslocamento dos centros urbanos, marcadas principalmente por uma menor densidade demográfica em comparação aos centros.
-
-
-#heading(level: 3, outlined: false)[Zona de Turismo]<def:local_turismo>
-- Tamanho mínimo: M
-
-EM DESENVOLVIMENTO.
-Zona de Turismo são áreas com foco em atividade turística.
-
-
-#heading(level: 3, outlined: false)[Zona Verde]<def:local_verde>
-- Tamanho mínimo: P
-
-Zonas Verdes são áreas geográficas dedicadas à preservação ambiental, aclimatização regional e uso recreativo pela população local. O seu tipo mais comum é o parque, uma área de espaço aberto com tanto espaços de grama curta e arborização esparsa para atividades sociais e esportivas, quanto espaços mais adensados de árvores para a redução do efeito de ilha de calor urbana. Diferentes parques apresentam proporções distintas entre os espaços sociais e os de preservação, dando enfoque em um ou outro a depender da sua função na ecologia urbana. Apesar das Zonas Verdes não serem destinadas para habitação, muitas vezes estão postas na margem ou dentro de outras zonas com finalidade habitacional. A população local depende dessas zonas habitacionais associadas. O período de funcionamento dessas zonas é majoritariamente integral e a segurança pública usualmente depende se está na margem ou dentro de outra zona. Caso a zona esteja na margem, então é usualmente feita por _drones_ na sua fronteira. Caso a zona esteja dentro de outra zona, então é feita pela segurança desta outra zona.
-
-A zona não oferece muitos produtos ou serviços, fora barraquinhas de comidas e pequenos comércios de entretenimento no espaço social. No entanto, no período noturno, não é incomum encontrar tráfico de drogas ou de itens pequenos. Além disso, tanto na realidade quanto na imaginação popular, estes espaços estão relacionados com encontros secretos e trocas de mensagens de espionagem. Para o caso dos espaços de conservação, os usos lícitos são ainda mais limitados, mas os ilícitos afloram: de rotas de fuga ou refúgios até o descarte de objetos ou pessoas.
-
-Frequentadores assíduos agem como *Cidadãos Preocupados* [@def:situacional_preocupado], sempre de olho em pessoas que considerem suspeitas. Caso um grupo de pessoas chamem negativamente a atenção dos frequentadores, então uma denúncia anônima ativará uma equipe de segurança para revistá-los e questioná-los sobre o seu propósito ali. A equipe de segurança demorará aproximadamente $15 - ("NS" times 5)$ minutos, com mínimo de $1$ minuto, para chegar no Local e procurará ativamente pelo grupo. Caso entrem em conflito com eles, o Nível de Segurança do Local será aumentado em $1$ pelas próximas $24$ horas.
-
-- Diurno (Preservação)
-  - +1 em /Survival/ e /Stealth/.
-  - -1 em /Hacking/ (WLAN) e /Notice/.
-- Noturno (Preservação)
-  - +1 em /Survival/ e /Stealth/.
-  - -1 em /Hacking/ (WLAN) e /Notice/.
-
-- Diurno (Social)
-  - +1 em /Notice/ e /Performance/.
-  - -1 em /Stealth/ e /Thievery/.
-- Noturno (Social)
-  - +1 em /Performance/ e /Thievery/.
-
-
-== Regras Situacionais<def:situacional>
-
-EM DESENVOLVIMENTO. As regras situacionais fazem X.
-
-Algumas Instâncias também adicionam complicações quando os personagens fazem algum tipo de ação dentro do Local. Essas complicações estão descritas abaixo.
-
-
-#heading(level: 3, outlined: false)[Sem Deixar Vestígios]<def:situacional_vestigio>
-
-O Local é intensamente monitorado, mas usualmente de modo passivo com câmeras de vigilância e _drones_. Há vários entrepostos até chegar no Local e os acessos são registrados e catalogados. Entrar ou sair deste Local sem deixar vestígios é uma Tarefa Dramática, com dificuldade determinada pelo seu Nível de Segurança. O tipo de Tarefa Dramática depende do número de personagens que estiverem juntos. Se há somente uma personagem ou cada personagem fará o seu próprio caminho, então é uma Tarefa Individual. Por outro lado, se as personagens forem em grupo, então é uma Tarefa em Grupo.
-
-A Tarefa Dramática exigirá múltiplas Perícias, sendo, no mínimo, $1$ Perícia por rodada de duração subtraída de $1$. Essas Perícias dependem do plano empregado pelas personagens e a natureza da vigilância no Local. Todas as Perícias envolvidas devem produzir, no mínimo, $1$ Marcador e podem produzir, no máximo, o número de Marcadores igual ao de rodadas de duração subtraída de $1$. Qualquer excesso é descartado. O número de Marcadores e a duração em rodadas de acordo com o NS é:
-
-- *NS$0$*: Não aplicável.
-- *NS$1$*: $2$ Perícias e $1 + ("nº de personagens" times 3)$ Marcadores em 3 rodadas.
-- *NS$2$*: $3$ Perícias e $2 + ("nº de personagens" times 4)$ Marcadores em 4 rodadas.
-- *NS$3$*: $4$ Perícias e $3 + ("nº de personagens" times 5)$ Marcadores em 5 rodadas.
-- *NS$4$*: $5$ Perícias e $4 + ("nº de personagens" times 6)$ Marcadores em 6 rodadas.
-
-Todas as rolagens de Perícias sofrem a penalidade relacionada ao CONPREP do Local.
-
-Caso a Tarefa Dramática seja bem-sucedida, os participantes conseguiram entrar ou sair do Local sem deixar qualquer vestígio. Naturalmente, essa regra situacional exige que o NS do Local seja no mínimo $1$. Caso contrário, não é aplicável ou está suprimida até que o NS mínimo seja reestabelecido.
-
-
-#heading(level: 3, outlined: false)[Cidadãos Preocupados]<def:situacional_preocupado>
-
-O Local é usualmente frequentado por _habitués_ que se reconhecem mutuamente por uma varidade de sinalizações sociais e que criaram uma sensação de propriedade sobre esse lugar. Assim, os _habitués_ tomam zelosamente para si o papel de cidadãos preocupados em proteger a localidade contra essa "gente estranha e perigosa", agindo cooperativamente com as equipes de segurança locais. Conhecer os códigos de vestimento e comportamento dos _habitués_ depende da rolagem de uma Perícia Associada ao ambiente social, com penalidade de $-2$ se a personagem não tiver um vínculo relevante com o Local no seu Mapa de Relacionamentos [@def:relacionamento]. Por padrão, a Perícia Associada para locais públicos é a Conhecimentos Gerais, mas ambientes sociais específicos podem tornar viável o uso de outras Perícias como Conhecimento Acadêmico em uma Universidade ou Curar em um Hospital. A rolagem pode ser feita previamente, quando as personagens se prepararem para entrar no Local, ou imediatamente ao entrarem no Local, de acordo com a seguinte regra:
-
-+ Personagens que possuem vínculo relevante com o Local formam o Grupo $1$;
-+ Personagens que não possuem vínculo relevante com o Local formam o Grupo $2$;
-+ Personagens do Grupo $1$ podem dar Suporte na rolagem da Perícia Associada;
-+ Personagens do Grupo $1$ podem gastar $1$ Ponto de Logística para dar $+2$ de Suporte;
-+ Personagens do Grupo $2$ só podem receber Suporte na rolagem da Perícia Associada;
-+ Personagens de ambos Grupos rolam a Perícia Associada na ordem que preferirem.
-
-Em caso de Sucesso, a personagem consegue se passar como um _habitué_ e não levanta qualquer suspeitas dos outros frequentadores. Com Ampliação, ainda adiciona $+1$ na Tabela de Reações de qualquer reação inicial aos _habitués_ no Local. Esse bônus acumula até o máximo de $+4$.
-
-Em caso de Falha, então a aparência ou o comportamento da personagem estão distoantes do esperado pelos _habitués_. Para cada personagem que falhou, o Diretor irá rolar $3 d 6$ e somar os dois menores resultado. Não há Áses nessa rolagem. A menor soma é a reação do _habitué_ mais reativo, seguindo a Tabela de Reações. Com Falha Crítica, automaticamente o resultado da reação é fixado como $2$ (_Hostile_).
-
-Enquanto as personagens permanecerem no Local, se o valor da Reação com um _habitué_ for $2$ (_Hostile_) ou $3$ (_Unfriendly_), algum dos _habitués_ agirá como um bom cidadão preocupado e chamará uma equipe de segurança, alegando que as personagens estão agindo de modo suspeito ou perturbando a paz pública. Esses encontros são resolvidos como um Conflito Social, com os _habitués_ arguindo contra as personagens perante a segurança local. Neste Conflito Social, o equivalente à pena mínima é a designação das personagens como pessoas de interesse e manutenção de vigilância, causando penalidade igual ao NS em ações de natureza ilícita ou dissimulada; o equivalente à pena média é adicionalmente a expulsão das personagens do Local; e a pena máxima é eclosão de um conflito físico para prender as personagens.
-
-
-#heading(level: 3, outlined: false)[Oculto na Multidão]<def:situacional_multidao>
-
-O Local está sempre lotado de pessoas indo e vindo de todas as direções em grande densidade, em um movimento caótico que torna o monitoramento ou localização de um alvo específico em um desafio. Devido à concentração de pessoas, todo ataque à distância sofre $-6$ de penalidade de Cobertura contra qualquer adversário que não esteja adjacente e até $10$ metros, ou $-8$ se acima de $10$ metros e até o limite de distância da arma empregada. A Falha faz com que o ataque atinja ao menos uma vítima aleatória na linha de tiro, como em Espectadores Inocentes.
-
-Atividades hostis ostensivas são severamente punidas nesse Local e qualquer conflito com as forças de segurança locais torna impossível o monitoramento ou localização de um alvo por mais do que alguns segundos. Rapidamente, a massa de pessoas correndo desesperadas para todos os lados faz sumir qualquer objeto ou pessoa de interesse. Após o início de um conflito físico, o máximo de tempo antes do alvo desaparecer na confusão é de $5$ rodadas. Dependendo do Local, esse tempo também diz o quanto as personagens têm de vida antes do BOPE aparecer.
-
-No Local, a melhor forma de se esconder é misturando-se com a multidão e aproveitando da quantidade de pequenos crimes e confusões que ocorrem a todo instante. A melhor forma de achar algo ou alguém é fazendo o mesmo. Se as personagens estiverem atrás de alguém no Local, então a situação é dividida em duas Fases:
-
-
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Identificação*]<def:situacional_multidao_identificacao>
-
-Caso as personagens desejem identificar e manter a vigilância sobre o alvo, então temos a Fase de Identificação em uma grade. Para isso, empregamos a regra de _Quick Grid_ da _Veiled Fury_ com algumas modificações. Para maior customização e ajuste, use a referência como base.
-
-Para montar a grade, o Diretor deve primeiro determinar uma Carta Especial do baralho para representar o alvo, como uma sobressalente ou uma carta numerada de determinado naipe, como #deckz.render("7S", format: "inline"). Separando a Carta Especial, sorteia-se uma grade $n times 4$ de cartas com as faces viradas para baixo. Feito isso, o Diretor junta a Carta Especial com mais $n - 1$ cartas sorteadas do baralho, embaralha da forma que considerar conveniente (podendo até escolher a posição de cada uma se assim desejar), e monta a quinta coluna da grade, também com as faces viradas para baixo.
-
-A distância entre cada coluna é baseada na Tabela de Incremento de Distância do Livro Básico, sendo $10$ metros para o caso em que o monitoramento é feito à pé. Por outro lado, a distância entre as linhas depende da topologia do Local e do $n$ escolhido, sendo $n = 5$ o padrão. Por exemplo, em uma avenida em que há dois calçadões nas pontas e um canteiro central, podemos tomar $n = 5$, com cada calçadão sendo representado por duas linhas e o canteiro central por uma única linha entre elas. Recomenda-se que $1 < n <= 10$ para qualquer situação em que não seja um túnel apertado, ou é preferível usar diretamente a Perseguição, mas com Furtividade como Perícia de Manobra até que o alvo tente a Fuga.
-
- Ao término da montagem da grade, cada jogador coloca um Marcador que representa a sua personagem ao lado da grade, em um espaço que é considerado uma Carta Resolvida adjacente a todas as linhas da primeira coluna, e procede na seguinte ordem em cada rodada:
-
-+ Cada personagem pode realizar sua única #link(<def:situacional_multidao_acao_mover>)[Ação Opcional (Mover)] na ordem que preferir;
-+ Caso esteja em uma #link(<def:situacional_multidao_carta_oculta>)[Carta Oculta], então torna-a uma #link(<def:situacional_multidao_carta_oculta>)[Carta Revelada]\;
-+ Caso esteja em uma #link(<def:situacional_multidao_carta_pendente>)[Carta Pendente], então está #link(<def:situacional_multidao_personagem_bloqueado>)[Bloqueada]\;
-+ Caso esteja em uma #link(<def:situacional_multidao_carta_pendente>)[Carta Resolvida], então está #link(<def:situacional_multidao_personagem_bloqueado>)[Livre]\;
-+ Caso esteja em uma Carta Especial, então Surpresa e/ou #link(<def:situacional_multidao_personagem_suspeita>)[Fuga]\;
-+ Cada Carta Revelada indica um Obstáculo associado por meio das Tabelas @table:situacional_multidao_naipe e @table:situacional_multidao_tipo\;
-+ Cada personagem deve realizar sua única #link(<def:situacional_multidao_acao>)[Ação Principal] na ordem que preferir;
-+ Cada Carta Pendente é passível da #link(<def:situacional_multidao_acao_resolver>)[Ação Principal (Resolver)] uma única vez por rodada; 
-+ Caso exite na Ação Principal (Resolver), então torna a Carta Pendente em Carta Resolvida;
-+ Toda Ação Principal (Resolver) pode aumentar a #link(<def:situacional_multidao_personagem_suspeita>)[Suspeita], a menos de Ampliação;
-+ Após todas personagens terem realizado sua Ação Principal, termina a rodada;
-+ A Fase termina quando o alvo entra em Fuga.
-
-As regras específicas são detalhas nas entradas abaixo.
-
-#heading(level: 5, outlined: false, numbering: none, supplement: [Subitem])[*#sym.hexa.stroked Ação*]<def:situacional_multidao_acao>
-
-Cada personagem deve realizar somente uma Ação Principal e, se desejar, uma única Ação Opcional por rodada. A Ação Opcional é feita sempre antes da Ação Principal e deve ser feita em bloco pelas personagens. Somente após todas personagens terem concluído as suas Ações Opcionais é que resolvem as Ações Principais também em bloco. Em ambos os blocos, as Ações associadas são realizadas na ordem em que as personagens preferirem.
-
-
-#heading(level: 6, outlined: false, numbering: none, supplement: [Subitem])[*#sym.triangle.filled.r Ação Opcional (Mover)*]<def:situacional_multidao_acao_mover>
-
-A personagem pode usar a Ação Opcional (Mover) uma vez por rodada, obrigatoriamente como sua primeira Ação se optar por usá-la. Quando uma personagem se mover para uma Carta Oculta, torna-a Carta Revelada e descreve-se o Obstáculo associado. Adicionalmente, quando uma personagem se mover para uma Carta Pendente, fica Bloqueada.
-
-
-#heading(level: 6, outlined: false, numbering: none, supplement: [Subitem])[*#sym.triangle.filled.r Ação Principal (Pericia)*]<def:situacional_multidao_acao_pericia>
-
-A personagem pode usar alguma de suas Perícias que seja aplicável à situação para obter informações adicionais sobre o alvo ou sobre a situação no Local. Usualmente, Hackear, Sobrevivência e Persuadir (Rede de Contatos) são opções que sempre estão disponíveis para as personagens. Não há limites de quantas vezes cada personagem pode tentar usar Ação Principal (Perícia), no entanto cada Perícia só pode obter Sucesso (ou Ampliação) uma única vez em cada Carta Revelada. Após o Sucesso (ou Ampliação), a Perícia usada não é mais válida para a Ação Principal (Perícia) naquela carta.
-
-No caso geral, o Sucesso dá informação sobre algum Obstáculo na grade, com a Ampliação dando uma informação adicional que pode ser na mesma posição ou em posição distinta (à escolha do jogador após o sorteio da posição). Para selecionar aleatoriamente uma posição na grade, role duas vezes $ceil.l d 10 div 2 ceil.r$ se $n = 5$, sendo o primeiro para determinar a linha e o segundo para determinar a coluna. Alternativamente, ou para demais $n != 5$, sorteie uma carta do baralho até obter uma carta numérica para determina a linha ou coluna, considerando Ás como $1$ e descartando Valete, Rainha e Rei. Em caso de Curinga, o jogador pode escolher a linha ou coluna. Caso a posição sorteada seja uma Carta Oculta, então torna-a Carta Revelada. Caso seja Carta Pendente, então a personagem ganha uma informação valiosa que dá um bônus de $+2$ para a Ação Principal (Resolver) naquela carta. Essa informação pode ser compartilhada com quaisquer outras personagens que consigam se comunicar. Caso seja Carta Resolvida, então a personagem pode escolher qualquer Carta Oculta ou Pendente adjacente.
-
-Alguns casos especiais possuem mecânica própria:
-
-  - *Hackear*: Caso a personagem use Minerar Dados para obter a localização em tempo real do alvo. EM DESENVOLVIMENTO.
-  
-  - *Psiônico*: Caso a personagem use o Poder Localizar ou Vidência. EM DESENVOLVIMENTO.
-  
-  
-
-#heading(level: 6, outlined: false, numbering: none, supplement: [Subitem])[*#sym.triangle.filled.r Ação Principal (Resolver)*]<def:situacional_multidao_acao_resolver>
-
-A personagem pode tentar Ação Principal (Resolver) em uma Carta Pendente. No entanto, independente do número de Marcadores em uma Carta Pendente, somente uma única tentativa de Ação Principal (Resolver) pode ser feita por rodada em cada carta. Caso obtenha Sucesso, torna-a Carta Resolvida, mas o alvo pode ganhar Suspeita. Com Ampliação, o alvo não ganha Suspeita. A Falha implica em $1$ nível de Fadiga para todas as personagens na carta e o alvo pode ganhar Suspeita. Em caso de Falha Crítica, todas as personagens na carta recebem $1$ Ferimento e o alvo ganha $1$ de Suspeita.
-
-
-#heading(level: 6, outlined: false, numbering: none, supplement: [Subitem])[*#sym.triangle.filled.r Ação Principal (Suporte)*]<def:situacional_multidao_acao_suporte>
-
-As personagens com seus Marcadores em uma mesma carta podem dar Suporte nas umas para as outras. A rolagem de Suporte sofre a Penalidade de Bloqueio, se aplicável.
-
-
-
-#heading(level: 5, outlined: false, numbering: none, supplement: [Subitem])[*#sym.hexa.stroked Carta*]<def:situacional_multidao_carta>
-
-
-#heading(level: 6, outlined: false, numbering: none, supplement: [Subitem])[*#sym.triangle.filled.r Carta Oculta/Revelada*]<def:situacional_multidao_carta_oculta>
-
-Cada carta na grade é uma Carta Revelada, se de face virada para cima, ou uma Carta Oculta, se de face virada para baixo. Uma Carta Revelada indica que as personagens sabem sobre o caminho escolhido e qualquer Obstáculo associado a ele. Por outro lado, uma Carta Oculta indica que as personagens não tem noção do que pode estar acontecendo à frente.
-
-
-#heading(level: 6, outlined: false, numbering: none, supplement: [Subitem])[*#sym.triangle.filled.r Carta Pendentes/Resolvida*]<def:situacional_multidao_carta_pendente>
-
-Cada Carta Revelada que não o Curinga se traduz em um Obstáculo conhecido que deve ser resolvido para que as personagens possam prosseguir para a próxima coluna por aquele caminho. Uma carta na grade é dita Carta Pendente se o Obstáculo associado não foi resolvido, ou Carta Resolvida se não há Obstáculo associado ou se ele foi resolvido.
-
-A Perícia escolhida para o Obstáculo deve levar em conta o contexto do Local. Uma convenção de barcos na Marina da Glória pode envolver um Obstáculo com a Perícia Navegação, no entanto o mesmo não faria sentido em um bloco de Carnaval em Santa Teresa.
-
-#figure(
-  table(
-    columns: (auto, 1fr),
-    align: (center, left),
-    [Naipe], [Descrição],
-    [♡], [Obstáculos associados ao Espírito e suas Perícias, como Intimidar ou Persuadir.],
-    [♠], [Obstáculos associados à Agilidade e suas Perícias, como Atletismo ou Ladinagem.],
-    [♢], [Obstáculos associados à Astúcia e suas Perícias, como Jogar ou Provocar.],
-    [♣], [Obstáculo com Complicação associado a qualquer Característica. Rolagens sofrem penalidade adicional de $-2$.],
-  ),
-  caption: [Obstáculos por Naipe da Carta],
-)<table:situacional_multidao_naipe>
-
-
-#figure(
-  table(
-    columns: (auto, 1fr),
-    align: left,
-    [Carta], [Descrição],
-    [Numerada], [Obstáculo é resolvido com uma rolagem simples de Perícia.],
-    [Valete], [Obstáculo é resolvido com uma rolagem resistida de Perícia contra um grupo de Extras.],
-    [Rainha], [Obstáculo é resolvido com uma rolagem resistida de Atributo contra um grupo de Extras.],
-    [Rei], [Obstáculo é resolvido com uma rolagem resistida de Perícia contra uma Carta Selvagem (se possível, Inimigo).],
-    [Curinga], [Resolvida automaticamente com Ampliação. Todas as personagens ganham $1$ _Benny_ e podem Revelar uma carta.],
-  ),
-  caption: [Obstáculos por Tipo da Carta],
-)<table:situacional_multidao_tipo>
-
-
-#heading(level: 5, outlined: false, numbering: none, supplement: [Subitem])[*#sym.hexa.stroked Personagem*]<def:situacional_multidao_personagem>
-
-
-#heading(level: 6, outlined: false, numbering: none, supplement: [Subitem])[*#sym.triangle.filled.r Bloqueado/Livre*]<def:situacional_multidao_personagem_bloqueado>
-
-Se a personagem está Livre, então a sua Ação Opcional (Mover) pode movê-la para qualquer carta adjacente à sua posição atual na grade. Por outro lado, se está Bloqueada, então sua Ação Opcional (Mover) só pode movê-la para uma carta adjacente da coluna anterior ou uma Carta Resolvida. Toda personagem fica Livre se estiver em uma Carta Resolvida. A personagem que está Bloqueada sofre uma penalidade em todas as suas rolagens de acordo com a Tabela @table:situacional_multidao_penalidade, de modo cumulativo, indo entre $-1$ até $-4$. Isso é em adicional a quaisquer outras penalidades devidas, como por Ferimento ou Fadiga.
-
-#figure(
-  table(
-    columns: (auto, 1fr),
-    align: (center, left),
-    [Penalidade], [Descrição],
-    [$-1$], [Local com alta densidade de transeuntes, movimentações erráticas e excesso de estímulos audiovisuais.],
-    [$-1$], [Local ambientalmente ou arquiteturalmente hostil, com desenho confuso, imprevisível ou perigoso.],
-    [$-1$], [Local com disposição para conflitos interpessoais, como pequena criminalidade ou brigas.],
-    [$-1$], [Local com disposição para conflitos com grupos organizados, como áreas do tráfico ou de alta segurança.],
-  ),
-  caption: [Penalidades da Condição de Bloqueado],
-)<table:situacional_multidao_penalidade>
-
-
-#heading(level: 6, outlined: false, numbering: none, supplement: [Subitem])[*#sym.triangle.filled.r Suspeita*]<def:situacional_multidao_personagem_suspeita>
-
-A Suspeita mede o quanto o alvo está ciente ou temeroso de estar sendo seguido. Em cada Falha de uma Ação Principal (Resolver) por parte das personagens ou outra situação que chame a atenção do alvo, ele faz uma rolagem de Perceber (ou outra Perícia adequada) com penalidade de $-1$ para cada coluna de diferença entre a sua posição e a do Obstáculo ou evento que ensejou a rolagem. Não se aplica a penalidade da Tabela @table:situacional_multidao_penalidade nessa rolagem. Caso obtenha um Sucesso, ela ganha $1$ de Suspeita. Com Ampliação, ganha adicionalmente um bônus de $+1$ nas rolagens de Perceber (ou outra Perícia adequada) posteriores até o fim da Fase de Identificação, até o máximo de $+4$. A Falha implica em nenhum ganho ou perda de Suspeita. Em caso de Falha Crítica, o alvo perde $1$ de Suspeita, até o mínimo de $0$.
-
-Se o alvo tiver Suspeita $1$ ou $2$, então o Diretor pode fazer uma permutação cíclica da última coluna no começo de toda rodada, antes das Ações das personagens. Assim: primeira carta vira a segunda, segunda vira a terceira, ..., $n$-ésima vira a primeira; ou primeira vira a $n$-ésima, segunda vira a primeira, ..., $n$-ésima vira $(n-1)$-ésima.
-
-Se o alvo alcançar Suspeita $3$, ele inicia uma Fuga, finalizando a Fase de Identificação e passando para a Fase de Perseguição.
-
-Se alguma das personagens se mover para a Carta Especial, o efeito ocorre após todas as personagens terem feito ou abdicado de sua Ação Opcional e depende da quantidade de Suspeita do alvo.
-
-- Se estiver com Suspeita $0$, o alvo não percebe a aproximação. As personagens na Carta Especial não precisam mais fazer Ações, mas o alvo ainda pode ganhar Suspeita em decorrência de Ações de outras personagens. Uma vez na Carta Especial, as personagens acompanham-na mesmo se o alvo utilizar a permutação cíclica. Durante o bloco de Ações Principais, as personagens podem optar por abordar o alvo.
-
-- Se estiver com Suspeita $1$ ou $2$, o alvo sabe que algo estranho está acontecendo. As personagens na Carta Especial não precisam mais fazer Ações, mas o alvo ainda pode ganhar Suspeita em decorrência de Ações de outras personagens. Uma vez na Carta Especial, as personagens acompanham-na mesmo se o alvo utilizar a permutação cíclica. Durante o bloco de Ações Principais, as personagens podem optar por abordar o alvo. No entanto, ao final de cada rodada em que optem por não abordar o alvo, ele ganha uma rolagem de Suspeita. 
-
-- Caso as personagens na Carta Especial optem por abordar o alvo com Suspeita $0$, então ganham automaticamente uma rodada de Surpresa e, se quiserem, estão adjacentes ao alvo para fins de combate.
-
-- Caso as personagens na Carta Especial optem por abordar o alvo com Suspeita $1$ ou $2$, então ele deve rolar para a Surpresa, com eventuais bônus de Ampliação nas rolagens de Suspeita. Caso obtenha Sucesso, ele recebe uma Carta de Ação para a primeira rodada. Se não for impedido de alguma forma, o alvo iniciará a Fase de Perseguição no seu turno. Caso obtenha Falha, então está Surpreso.
-
-- Se em algum momento o alvo ficar com Suspeita $3$, não há mais Surpresa. Inicia-se um conflito físico entre as personagens na Carta Especial e o alvo, todos recebendo Carta de Ação para a primeira rodada. Se não for impedido de alguma forma, o alvo iniciará a Fase de Perseguição no seu turno.
-
-
-
-//#pagebreak()
-
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Exemplo da Fase de Identificação*]
-
-#exemplo-box("Exemplo de Fase de Identificação (Rodada 1)")[
-  #columns(2, gutter: 6pt)[
-    #block(
-      fill: yellow.darken(10%),
-      //breakable: false,
-      radius: 10pt,
-      inset: 5pt,
-      grid(
-        columns: 5,
-        gutter: 5pt,
-        align: center + horizon,
-        ..(deckz.render("back", format: "small"),) * 5,
-        grid.cell(deckz.render("AH", format: "small"), stroke: 3pt + red),
-        ..(deckz.render("back", format: "small"),) * 4,
-        grid.cell(deckz.render("9D", format: "small"), stroke: 3pt + blue),
-        ..(deckz.render("back", format: "small"),) * 14
-      )
-    )
-  
-    #colbreak()
-
-   #exemplo[EM DESENVOLVIMENTO]
-  ]
-]
-
-#exemplo-box("Exemplo de Fase de Identificação (Rodada 2)")[
-  #columns(2, gutter: 6pt)[
-    #block(
-      fill: yellow.darken(10%),
-      //breakable: false,
-      radius: 10pt,    
-      inset: 5pt,
-      grid(
-        columns: 5,
-      gutter: 5pt,
-        align: center + horizon,
-        deckz.render("back", format: "small"),
-        grid.cell(deckz.render("6C", format: "small"), stroke: 3pt + red),
-        ..(deckz.render("back", format: "small"),) * 3,
-        deckz.render("AH", format: "small"),
-        ..(deckz.render("back", format: "small"),) * 4,
-        deckz.render("9D", format: "small"),
-        grid.cell(deckz.render("8S", format: "small"), stroke: 3pt + blue),
-        ..(deckz.render("back", format: "small"),) * 13
-      )
-    )
-
-    #colbreak()
-
-    #exemplo[EM DESENVOLVIMENTO]
-  ]
-]
-
-
-#pagebreak()
-
-#exemplo-box("Exemplo de Fase de Identificação (Rodada 3)")[
-  #columns(2, gutter: 6pt)[
-    #block(
-      fill: yellow.darken(10%),
-      //breakable: false,
-      radius: 10pt,    
-      inset: 5pt, 
-      grid(
-        columns: 5,
-        gutter: 5pt,
-        align: center + horizon,
-        deckz.render("back", format: "small"),
-        deckz.render("6C", format: "small"),
-        ..(deckz.render("back", format: "small"),) * 3,
-        deckz.render("AH", format: "small"),
-        deckz.render("back", format: "small"),
-        grid.cell(deckz.render("5D", format: "small"), stroke: 3pt + gradient.linear(red, blue, angle: 0deg)),
-        ..(deckz.render("back", format: "small"),) * 2,
-        deckz.render("9D", format: "small"),
-        deckz.render("8S", format: "small"),
-        ..(deckz.render("back", format: "small"),) * 13
-      )
-    )
-
-    #colbreak()
-
-    #exemplo[EM DESENVOLVIMENTO]
-  ]
-]
-
-#exemplo-box("Exemplo de Fase de Identificação (Rodada 4)")[
-  #columns(2, gutter: 6pt)[
-    #block(
-      fill: yellow.darken(10%),
-      //breakable: false,
-      radius: 10pt,    
-      inset: 5pt, 
-      grid(
-        columns: 5,
-        gutter: 5pt,
-        align: center + horizon,
-        deckz.render("back", format: "small"),
-        deckz.render("6C", format: "small"),
-        ..(deckz.render("back", format: "small"),) * 3,
-        deckz.render("AH", format: "small"),
-        deckz.render("back", format: "small"),
-        deckz.render("5D", format: "small"),
-        grid.cell(image("../cards/card-black_joker.pdf", width: 2.5em), stroke: 3pt + gradient.linear(red, blue, angle: 0deg)),
-        //grid.cell(deckz.render("J", format: "small"), stroke: 3pt + gradient.linear(red, blue, angle: 0deg)),
-        deckz.render("back", format: "small"),
-        deckz.render("9D", format: "small"),
-        deckz.render("8S", format: "small"),
-        ..(deckz.render("back", format: "small"),) * 13
-      )
-    )
-
-    #colbreak()
-
-    #exemplo[EM DESENVOLVIMENTO]
-  ]
-]
-
-#exemplo-box("Exemplo de Fase de Identificação (Rodada 5)")[
-  #columns(2, gutter: 6pt)[
-    #block(
-      fill: yellow.darken(10%),
-      //breakable: false,
-      radius: 10pt,    
-      inset: 5pt, 
-      grid(
-        columns: 5,
-        gutter: 5pt,
-        align: center + horizon,
-        deckz.render("back", format: "small"),
-        deckz.render("6C", format: "small"),
-        ..(deckz.render("back", format: "small"),) * 3,
-        deckz.render("AH", format: "small"),
-        deckz.render("back", format: "small"),
-        deckz.render("5D", format: "small"),
-        grid.cell(image("../cards/card-black_joker.pdf", width: 2.5em)),
-        grid.cell(deckz.render("7S", format: "small"), stroke: 3pt + gradient.linear(red, blue, angle: 0deg)),
-        deckz.render("9D", format: "small"),
-        deckz.render("8S", format: "small"),
-        ..(deckz.render("back", format: "small"),) * 13
-      )
-    )
-
-    #colbreak()
-
-    #exemplo[EM DESENVOLVIMENTO]
-  ]
-]
-
-
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Perseguição*]
-<def:situacional_multidao_perseguicao>
-
-Caso as personagens desejem abordar ou interagir de alguma forma com o alvo que está alerta da tentativa, então temos a Fase de Perseguição. Para isso, empregamos a regra de Perseguição do Livro Básico com algumas modificações. Para maior customização e ajuste, use a referência como base.
-
-Como descrito, o Diretor deve sortear e enfileirar $10$ Cartas de Perseguição com as faces viradas para cima. Tanto o alvo quanto as personagens começam nas cartas com a mesma posição das colunas que estavam durante a Fase de Identificação. No caso de Perseguição à pé, a Perícia de Manobra é Atletismo e a distância em metros entre o alvo e uma personagem é $10$ vezes o valor absoluto da diferença entre a posição de suas cartas, por padrão. Em caso de outros veículos, consultar o Livro Básico. Caso seja necessário, o Diretor pode aumentar o número de cartas enfileiradas durante a Perseguição.
-
-A Perseguição termina quando o alvo tem êxito na manobra de Fuga ou quando as personagens desistirem. Todas as ações que exijam rolagem sofrem a mesma penalidade associada ao Local da Tabela @table:situacional_multidao_penalidade, exceto pela Ação Fugir e por ataques à distância (que continua com a penalidade de Cobertura). A Ação Fugir recebe um bônus igual à metade do inverso aditivo da penalidade associada ao Local (arredondado para cima) multiplicado pelo valor absoluto da diferença entre a posição da carta do alvo e da personagem mais próxima.
-
-No início de cada rodada, todos os envolvidos sorteiam uma Carta de Ação de Iniciativa. Se o naipe da Carta de Ação for Paus, então ocorre um Contratempo para o seu detentor, seja alvo ou personagens. Para resolver o Contratempo, deve-se fazer uma Ação Livre da Perícia de Manobra. O naipe da Carta de Perseguição em que se encontra define o modificador e o resultado da Falha, de acordo com a Tabela de Contratempos do Livro Básico.
-
-
-
-//#pagebreak()
-
-#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Exemplo da Fase de Perseguição*]
-
-EM DESENVOLVIMENTO
-
-== Ambientes Extremos<def:ambiente_extremo>
-
-=== Atmosfera<def:atmosfera>
-
-Atmosfera descreve a composição química
-do gás ou líquido de um planeta. A maio-
-ria das principais formas de vida respira
-nitrogênio, oxigênio ou uma mistura dos
-dois. Saber que tipo de atmosfera um pla-
-neta contém e se o ar é respirável ou não é
-literalmente uma questão de vida ou morte.
-R ESPIRÁVEL
-Atmosferas semelhantes à da Terra são con-
-sideradas “normais” ou Respiráveis e não
-apresentam efeitos especiais. Personagens
-podem sobreviver sem equipamento espe-
-cial.
-R AREFEITA
-O ar tem os elementos necessários para a
-vida, mas não em quantidade suficiente.
-Personagens devem fazer uma rolagem de
-Vigor a cada quatro horas passadas no ar.
-Subtraia 2 da rolagem para oxigênio escas-
-so, até um máximo de 4 para uma mistura
-extremamente rarefeita. Além disso, é im-
-possível respirar. É possível prender a res-
-piração por um número de rodadas igual a
-2 + Vigor, então fazer uma rolagem de Vi-
-gor a cada rodada ou receber Fadiga, que
-pode levar à Incapacitação e inconsciência
-por 2d6 horas. Vítimas recuperam um nível
-de Fadiga após uma hora de descanso, ou
-após apenas 10 minutos de descanso com
-um aparelho de respiração.
-Atmosfera Respirável torna-se rarefeita a
-cerca de 1.500 metros acima do nível do mar.
-As rolagens são feitas em -2 a 3.000 metros
-de altitude e -4 acima de 4.500 metros.
-P ERIGOSA
-O conteúdo gasoso dessas atmosferas não
-suporta vida humana, independentemente
-da pressão. Elas podem ser ricas em dióxido
-de carbono ou compostas de gases mais pri-
-mitivos, como metano, hidrogênio e amô-
-nia, como as de Júpiter e outros gigantes
-gasosos.
-Aqueles sem equipamento de respiração
-devem testar Vigor a cada rodada (ou mi-
-Fausto Marques Pinheiro JuniorRegras De Ambientação
-nuto ou hora para ambientes menos tóxi-
-cos, conforme determinado pelo Mestre) ou
-receberão Fadiga que pode levar à morte.
-A recuperação só é possível quando a per-
-sonagem receber ar respirável, e um nível
-de Fadiga é recuperado a cada 10 minutos.
-TÓXICA
-As atmosferas mais nocivas são compostas
-de monóxido de carbono, enxofre ou com-
-postos ativamente venenosos. Qualquer
-pessoa que não esteja em um traje espacial
-selado deve fazer uma rolagem de Vigor a
-cada rodada ou fica Atordoada e sofre um
-Ferimento até morrer ou conseguir sair do
-ambiente de alguma forma.
-
-=== Gravidade<def:gravidade>
-
-As personagens jogadoras podem visitar
-tudo, desde mundos de alta gravidade até
-naves espaciais à deriva. Abaixo estão os
-efeitos do jogo para esses ambientes.
-Todos os indivíduos sofrem alguma de-
-sorientação física em gravidades diferentes
-das quais estão acostumados. Isso inflige
-uma penalidade de -2 em Agilidade e rola-
-gens de perícias baseadas em Agilidade até
-que se adaptem (veja acima). Aqueles com
-a Vantagem Adaptação Gravitacional (. 30)
-sempre ignoram essa penalidade.
-Personagens também recebem um bônus
-de Força, Movimentação e habilidade de
-salto em planetas com gravidade mais baixa,
-e o inverso naqueles com gravidade mais
-alta, conforme mostrado na tabela Efeitos
-Gravitacionais.
-
-EFEITOS GRAVITACIONAIS
-GRAVIDADE
- SALTO
- FOR
- MOV.
-Superpesada
- ×0,5
- -2
- -4
-Pesada
- ×0,5
- -1
- -2
-Normal
- —
- —
- —
-Baixa
- ×2
- +1
- +2
-Zero-G
-Veja a seguir
- +2
- +4
-
-Movimento e combate em gravidade zero
-são especialmente complicados devido ao
-impulso e à desorientação. Personagens que
-rolarem uma Falha Crítica em uma rolagem
-de Característica física enquanto operam
-em Gravidade Zero perdem o controle e
-caem. É possível se recuperar fazendo uma
-rolagem de Agilidade como uma ação livre
-em qualquer turno subsequente, supondo
-que tenham alguma maneira de se estabi-
-lizar. Uma personagem caindo fica em Es-
-tado Distraído e não pode se recuperar até
-parar de cair.
-Personagens que saltarem de uma plata-
-forma estável impulsionam-se a uma Movi-
-mentação igual à sua Força em quadros (no
-mapa de combate) por rodada até entrarem
-em contato com um objeto maior ou aplica-
-rem impulso de outra fonte. Ataques físi-
-cos e tiros de armas de fogo (exceto lasers
-e girofoguetes) empurram o atirador para
-trás 1 quadro (dois metros) de distância da
-explosão, e 2 quadros (quatro metros) com
-armas de grande calibre ou altas rolagens
-de dano corpo a corpo, a critério do Mestre.
-
-
-=== Pressão<def:pressao>
-
-VÁCUO
-Vácuo contém pouco ou nenhum ar ou at-
-mosfera, o que significa que a maioria dos
-seres orgânicos precisa respirar por meios
-artificiais (como trajes espaciais). A falta de
-atmosfera também significa que a pressão
-é extremamente baixa ou inexistente. Isso
-faz com que os vasos sanguíneos explodam
-e os pulmões se rompam. Se uma persona-
-gem não tiver um traje selado (ou se estiver
-violado), é necessário fazer uma rolagem de
-Vigor a cada rodada ou sofrerá um Ferimen-
-to por descompressão.
-
-BAIXA
-A Pressão Baixa pode causar trauma físico à
-medida que os vasos sanguíneos se expan-
-dem e se rompem. Seres vivos precisam de
-trajes espaciais pressurizados para operar
-com segurança em tal ambiente. Qualquer
-violação do traje força o indivíduo a fazer
-uma rolagem de Vigor a cada minuto para
-evitar receber um nível de Fadiga. Isso pode
-levar a morte. A vítima recupera um nível
-de fadiga a cada 10 minutos se retornar à
-pressão padrão.
-
-ALTA
-Atmosferas densas são quase tão difíceis de
-respirar quanto atmosferas rarefeitas. Seres
-vivos devem usar algum tipo de aparelho
-de respiração ou fazer uma rolagem de Vi-
-gor a cada hora. Falha resulta em Fadiga
-que pode levar à Incapacitação, mas não
-morte. A vítima recupera um nível de Fa-
-diga a cada 10 minutos se retornar à pressão
-padrão.
-
-ESMAGAMENTO
-Sob esta pressão, veículos e pessoas devem
-resistir à força exercida pela atmosfera ou
-implodem. Qualquer coisa com um bônus
-de Resistência de +4 ou +4 de Armadura Pe-
-sada pode sobreviver; qualquer outra coisa
-sofre um Ferimento a cada rodada enquan-
-to estiver exposta à pressão.
-
-
-=== Adaptação<def:ambiente_extremo_adaptacao>
-
-As personagens podem se adaptar a dife-
-rentes atmosferas, gravidades e condições
-de pressão ao longo do tempo. A adaptação
-leva uma semana de exposição constante a
-esse ambiente, ou menos (apenas um dia)
-com treinamento intenso, exposição prévia
-ou atividade especial (a critério do Mestre).
-Uma vez adaptadas, reduza a penalida-
-de associada à condição em 2. Assim, para
-gravidade, o -2 em Agilidade e rolagens de
-perícias baseadas em Agilidade cai para 0.
-Para uma Atmosfera Rarefeita, uma penali-
-dade de -4 na rolagem de Vigor cai para -2,
-e assim por diante.
-Após a adaptação, a condição se torna o
-novo “normal” da personagem, não impor-
-tando o ambiente nativo, até que se adapte
-ao seu antigo normal (ou a outro tipo). As-
-sim, personagens que se adaptam à nova
-gravidade sofrem uma penalidade de -2
-quando retornam à gravidade normal, um
-ser acostumado à baixa pressão trata a Pres-
-são Padrão como Alta, e assim por diante.
-
-== Micro-climas<def:microclima>
-
-Os *Micro-climas* são as condições meteorológicas que afetam uma dada região geográfica. No começo de cada sessão, o Diretor rola um d6 para determinar o clima geral da cidade durante o período da operação. A partir desse resultado, cada região terá seus Micro-climas determinados por rolagens de d6 de acordo com subtabelas do clima geral, uma para cada dia e região que seja relevante para o planejamento [@def:operacao]. As rolagens e resultados são abertos, e personagens podem gastar _Bennies_ para forçar a rerolagem de qualquer dos Micro-climas (mas não para o clima geral).
-
-#figure(
-  table(
-    columns: 5,
-    [Resultado], [Geral], [Ensolarado], [Nublado], [Chuvoso],
-    [1-3], [Ensolarado], [UV Extremo], [Mormaço], [Chuva Intensa],
-    [4-5], [Nublado], [Onda de Calor], [Névoa Cáustica], [Tempestade Elétrica],
-    [6], [Chuvoso], [Tempestade de Areia], [Tornado], [Chuva Ácida],
-  ),
-  caption: [Clima geral e Micro-clima],
-)<table:microclima>
-
-Alguns Micro-climas representam eventos climáticos extremos que incorrem em condições adversas adicionais dentro da região.
-
-
-
-
-#heading(level: 3, outlined: false)[Chuva Ácida]<def:microclima_acida>
-
-EM DESENVOLVIMENTO. A chuva ácida X.
-
-Esse Micro-clima é possível quando o clima geral é Chuvoso.
-
-Qualquer alvo afetado pela chuva ácida deve fazer uma rolagem de Vigor para cada hora (Menor) ou minuto (Maior) que ficar desprotegido. Em caso de sucesso, o alvo não sofre qualquer efeito adverso, fora o incômodo. Com Ampliação, o alvo não precisará fazer a rolagem na próxima hora (Menor) ou minuto (Maior). Em caso de falha, o alvo está Abalado e Distraído. Caso já esteja Abalado, o efeito é considerado físico e causa 1 Ferimento. Com falha crítica, o alvo ganha 1 Ferimento.
-
-Se o alvo ficar incapacitado em decorrência da chuva ou exposto posteriormente à chuva, ele não sofre Sangrando caso obtenha falha crítica na rolagem de Vigor, mas ganha a Complicação Feio (Menor) em adição a uma Lesão da Tabela de Lesões. Essa Complicação dura até que a Lesão seja curada. 
-
-
-#heading(level: 3, outlined: false)[Chuva Intensa]<def:microclima_chuva>
-
-EM DESENVOLVIMENTO.
-
-Esse Micro-clima é possível quando o clima geral é Chuvoso.
-
-
-#heading(level: 3, outlined: false)[Mormaço]<def:microclima_mormaco>
-
-EM DESENVOLVIMENTO.
-
-Esse Micro-clima é possível quando o clima geral é Nublado. Fazer com base na HAZARD:THRIST e presença de neblina.
-
-
-#heading(level: 3, outlined: false)[Névoa Cáustica]<def:microclima_nevoa>
-
-EM DESENVOLVIMENTO.
-
-Esse Micro-clima é possível quando o clima geral é Nublado.
-
-
-#heading(level: 3, outlined: false)[Onda de Calor]<def:microclima_calor>
-
-EM DESENVOLVIMENTO.
-
-Esse Micro-clima é possível quando o clima geral é Ensolarado.
-
-
-#heading(level: 3, outlined: false)[Tempestade de Areia]<def:microclima_areia>
-
-EM DESENVOLVIMENTO.
-
-Esse Micro-clima é possível quando o clima geral é Ensolarado.
-
-
-#heading(level: 3, outlined: false)[Tempestade Elétrica]<def:microclima_raio>
-
-EM DESENVOLVIMENTO.
-
-Esse Micro-clima é possível quando o clima geral é Chuvoso.
-
-
-#heading(level: 3, outlined: false)[Tornado]<def:microclima_tornado>
-
-EM DESENVOLVIMENTO.
-
-Esse Micro-clima é possível quando o clima geral é Nublado.
-
-
-#heading(level: 3, outlined: false)[UV Extremo]<def:microclima_uv>
-
-EM DESENVOLVIMENTO.
-
-Esse Micro-clima é possível quando o clima geral é Ensolarado. Fazer com base na HAZARD:HEAT e THRIST.
-
-
-
+- *Revelar Truque ($2$)*: Defensivo. Somente com Teste. O personagem percebe o padrão dos truques do adversário e se torna imune a eles. Qualquer Teste feito pelo adversário contra o personagem é automaticamente uma falha, mesmo que de outra Perícia, por $5$ rodadas.
 
 

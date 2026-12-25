@@ -44,5 +44,6 @@
 
 #include "/src/ch_08.typ"
 
+#include "/src/ch_09.typ"
 
 #include "/src/ch_10.typ"
