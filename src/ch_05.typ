@@ -1,300 +1,479 @@
 #import "@preview/bookly:5.3.1": *
+#import "@preview/deckz:0.3.1"
 #import "variables.typ": *
 
-= Ambientação
+= Equipamentos
 
-== Terra
+== Implantes Cibernéticos
 
-Embora a humanidade tenha presença ao longo do sistema solar, a Terra permanece como o único planeta habitável e com presença permanente.
+Importante frisar que implantes não servem para produzir super-soldados. Não faz sentido um super-soldado custando uma quantidade enorme de recursos que pode ser destruído por um drone _kamikaze_.
 
-#heading(level: 3, outlined: false, numbering: none)[*#sym.penta.filled Clima*]
+Implantes são difundidos na sociedade. Muitas empresas oferecem implantes como parte da remuneração após um tempo de serviço, ou exigem certos implantes para os candidatos a determinado trabalho. Implantes são parte do desenvolvimento material das forças produtivas e alguém que se recuse a receber implantes não consegue sequer exercer os seus direitos civis. A identificação é manejada pelo implante de interface cérebro-máquina, por exemplo.
 
-A crise ambiental e as profundas alterações climáticas levaram o mundo a um grande processo migratório e abandono de uma parcela significativa dos espaços anteriormente ocupados. Apesar do forte desenvolvimento da horte vertical e métodos mais intensivos de cultivo, as alterações climáticas ainda impactam no custo energético e no risco de eventos extremos que afetem a infraestrutura.
+Implantes e sua estética fazem parte de diferentes formas de auto-expressão ou de identidade cultural.
 
-Em decorrência da degradação climática e proliferação de eventos climáticos extremos, a região entre o Trópico de Câncer e o Trópico de Capicórnio é chamada de Trópico Selvagem. Fenômenos cada vez mais fortes criaram nessa região uma situação de colapso de infra-estrutura. Secas metade do ano, chuvas torrenciais na outra metade. Desertificação, tempestades de areia tão gigantes que são facilmente vistas de órbita, mas que impedem qualquer outra coisa de ser vista. Ondas de calor que derretem equipamentos eletrônicos convencionais e matam na ausência de climatização. Todas as entidades políticas que antes detinham o território ou tinham alguma ambição imperial com respeito a ele tiveram que se adequar a nova realidade: esses territórios são efetivamente ingovernáveis, causando problemas para além de qualquer controle militar efetivo. Mesmo com toda a tecnologia, o ambiente se tornou tão hostil que a manutenção de infra-estrutura ou ocupação efetiva se tornou mais custosa do que qualquer benefício econômico ou político.
+A energia necessária pelos implantes precisa ser armazenada no corpo da pessoa em um outro implante de bateria interna ou baterias externas. Dentro de ambientes urbanos, essas baterias podem se conectar com a rede elétrica e recarregarem ou jogarem energia na rede por indução.
 
-Áreas devastadas de vegetação rasteira, áreas alagadas ou desertos parecem campos abertos, onde à primeira vista é difícil de se esconder qualquer coisa. Um tolo consideraria que um terreno assim ao menos é fácil de patrulhar. Esse erro foi cometido por incontáveis gerações e costuma a ser o cemitério dos Impérios. A variação climática rapidamente muda o cenário e qualquer plano para o terreno. Onde ontem havia uma estrada, já não há mais. Onde ontem havia um rio navegável, já não há mais. Ou pior, onde era uma estrada, agora está vários metros abaixo d'água.
 
-Guerras e ocupações não são vencidas pela proeza marcial, mas pela sua capacidade logística. E alta tecnologia demanda em troca uma larga rede logística. Dada a condição climática, então o planeta às vezes decide a política. Geografia é destino. E o novo desenho climático da Terra deixa uma mensagem bem clara: não há muito o que qualquer Estado possa fazer. Mesmo a maior força armada do planeta pareceria o exército romano de Calígula atacando as ondas do mar. Netuno não revidou contra Calígula, mas definitivamente revida no mundo pós-Cisão.
+=== Vantagens como Implantes
 
-Muitos dos territórios abandonados não são compostos só por um bioma ou habitados por uma cultura. Mesmo em territórios contíguos, a variedade de condições distintas é vasta. O que há de comum nesses territórios é que quanto mais profundamente se pretende ocupar, mais difícil e caro é o controle direto. Estados possuem fronteiras fixas, precisam de estruturas fixas para defender essa fronteira, mas esses territórios apresentam comportamentos climáticos que somente uma população esparsa e móvel conseguiria lidar, ainda que com um alto custo.
+Algumas Vantagens tem como Manifestação um implante cibernético sem custo de Humanidade.
 
-Por outro lado, as regiões entre os Trópicos e os Círculos Polares são as chamadas Zonas Habitávis. As suas características principais são a alta densidade populacional e capacidade de produção de alimentos.
 
+=== Ultrapassar o Limite<def:ultrapassar_limite>
 
-#heading(level: 3, outlined: false, numbering: none)[*#sym.penta.filled Demografia*]
+At times, a character may wish to push
+implanted Cybertech to the limits of its design
+parameters. This is both rewarding and
+potentially dangerous. When your hero needs to
+push the limits, the player chooses an installed
+cyber system and associated Trait. The character
+adds a d6 (which can Ace) to the Trait total for
+that action.
+Which skill is affected is open to GM approval,
+but most should be common sense. Cyber eyes
+might enhance any vision-based Skill, such
+as Notice or Shooting. A cyber arm may affect
+Athletics (Climbing, Throwing), Fighting or
+Shooting—or even a Strength roll for Breaking
+Things or a Push. The player can choose any
+combination of cybertech and skills, but the GM
+has final approval.
+Pushing cybertech in this fashion taxes the
+character mentally and physically and the cyber
+system used. At the end of the character’s turn,
+she makes a Vigor or Spirit roll (whichever is
+lower) with a penalty based on the grade of the
+cybertech.
+With a raise the character suffers no ill-effects;
+with a success, she is Shaken. If the result is a
+failure, the character suffers a level of Fatigue that
+lasts an hour. With a Critical Failure, the cyber
+system is damaged and inoperable until it can be
+repaired (typically requiring Repair (Cybertech)
+and d4 hours).
 
-EM DESENVOLVIMENTO. Sobre a população mundial, sua distribuição, características e os movimentos demográficos migratórios.
+#table(
+  columns: 2,
+  [Qualidade], [Modificador],
 
-Divisão entre Urbanos e Pagãos.
+  [Baixa], [-4],
+  [Normal], [-2],
+  [Alta], [0],
+  [Experimental], [+1],
+)<table:cyber_limit>
 
-Muitos Estados tentaram usar as estratégias do passado para manter seu controle sobre o território: encorajar colonos a estabelecerem ocupações permanentes nas regiões que foram anteriormente abandonadas e impedir que nativos dessa região tentem emigrar. Naturalmente, o problema é que poucas pessoas estão dispóstas a se estabelecer e permanecer em um local onde uma falha na climatização no dia anterior é seguido por uma onda de calor capaz de matar a sua família. Então, como Impérios de outrora, colônos foram organizados em colônias militaristas, esparsas e móveis, criando rotas de grupos populacionais quase que autossuficientes. Para incentivar que as pessoas aceitassem os termos, foram concedidas títulações de terras, privilégios e benefícios econômicos em troca de se tornarem uma força de ocupação do território, antes que outros Estados fizessem o mesmo. Com olhos no nível do solo, a esperança era que essas colônias se tornassem a linha de frente na fronteira selvagem. Para muitos, era a chance de viver fora do capitalismo de vigilância, longe da presença do Estado ou das Corporações, embora fosse justamente em nome delas. No entanto, só em nome. Uma vez constituída, as colônias militaristas se auto-organizavam e tinham efetivamente independência do seu Estado patrocinador original. Oficialmente parte de um Estado, mas, dado o tempo, separados destes por uma cultura própria, por seu ambiente próprio, por suas forma de governo própria. Afinal, o que o Estado faria? Se os colocou lá é justamente porque não consegue ocupar militarmente. No máximo, montaria uma outra colônia militarista para combater a anterior, e não mudaria em nada as condições materiais que levaram à rebelião da anterior.
 
-Colonos rapidamente perceberam que conseguiam operar conjuntamente nos territórios entre Estados, nas terra-de-ninguém que alguns faziam questão de colorir de cor ou outra em mapas. Após algumas gerações, os colonos enquanto grupo entendem os perigos da natureza, conhecem o terreno e treinam desde criança em como sobreviver nele. O terreno não é mais o inimigo, é o maior aliado. Todo o resto é transacional. Recebem suporte de armas e equipamentos dos Estados, mas agem como intermediadores e traficantes, a despeito de sua formação inicial. Todo e qualquer suporte dado por um Estado é meramente um pedido, uma sugestão. Negar não irá parar o fluxo de suporte, porque o Estado que teve o seu pedido negado tem interesse de que o próximo pedido seja ao menos considerado. Os colonos sabem que os Estados são forças terríveis, que não conseguiriam suportar um conflito direto prolongado. Porém, também sabem que nenhum Estado gastaria uma quantidade absurda de recursos para tentar ocupar o inocupável, pois tiraria recursos da defesa contra a única coisa que pode bater de frente com ele, outros Estados. Como o Estado precisa de ações e de algum nível de presença nos territórios, então continuam pagando por algo que, pela sua própria natureza, não podem controlar.
+== Armamentos
 
-O espírito anti-autoritário dos colonos não deve ser visto como uma virtude. Liberdade, pirataria, tráfico, escaramuças e o total desprezo pelas leis dos Estados convivem com escravidão, brutalidade e chauvinismo.
+=== Atributos Principais de Armamentos
 
+==== Alcance
 
-#heading(level: 3, outlined: false, numbering: none)[*#sym.penta.filled Economia*]
 
-EM DESENVOLVIMENTO. Sobre a nova industrialização, impressoras 3D, papel das corporações.
+==== Cadência de Tiro (RoF)
 
 
-=== Canadá
-- Capital: Ottawa
-- Hemisfério: Borda Ocidental
-- População: 
-- Idioma Oficial: Inglês e Francês
+==== Dano
 
-Composto pelo território do Canadá, Groelândia e Estados Unidos.
 
+==== Penetração de Armadura (AP)
 
-=== _Commonwealth_ da Australásia
-- Capital: Wellington
-- Hemisfério: Borda Oriental
-- População: 
-- Idioma Oficial: Inglês
 
-Composto pelo território de Austrália e Nova Zelândia até Tailândia, Laos e Vietnã, incluindo todas as ilhas do Sudeste Asiático.
+==== Força Mínima
 
 
-=== _Jamahiriya_ Africana do Sahel
-- Capital: Lagos
-- Hemisfério: Borda Oriental
-- População: 
-- Idioma Oficial: Yoruba
+==== Encaixe
 
-Composto pelo território da Guiné até o Sudão, passando pela parte norte de Camarões.
 
+==== Capacidade
 
-=== República _Hindutva_ de Kerala
-- Capital: Thiruvananthapuram
-- Hemisfério: Borda Oriental
-- População: 
-- Idioma Oficial: Hindu
 
-Composto pelo território de Paquistão, Índia, Bangladesh, Nepal e Burma.
+==== Ocultabilidade
 
 
-=== República Patagônica
-- Capital: Ushuaia
-- Hemisfério: Borda Oriental
-- População:
-- Idioma Oficial: Espanhol
+==== Custo
 
-Composto pelo território da Patagônica Argentina e Chilena.
 
+=== Atributos Adicionais de Armamentos
 
-=== República Popular da Eurásia
-- Capital: Leningrado
-- Hemisfério: Ambos
-- População:
-- Idioma Oficial: Mandarim e Russo
+==== Aparadora
 
-Composto pelo território da China, Mongólia, Coréia do Norte, Rússia, Casaquistão, Ucrânia, Finlândia, Moldova, Belarus, Lituânia, Estônia e Letônia.
+==== Arma Guiada
 
+==== Arma Montada
 
-=== Talassocracia Antártica
-- Capital: Nova Atenas
-- Hemisfério: Borda Oriental
-- População: 
-- Idioma Oficial: Grego e Mandarim
+==== Arma Pesada (HW)
 
-Composto pelo território da Antártica em confederação com algumas dezenas de Cidades Livres ao longo do planeta. Mais notadamente, Antiga Atenas, Constantinopla, Rio de Janeiro, Punta del Este, Cidade do Cabo, Suez, Alexandria, Siracusa, Luanda, Libreville, Maputo, Beira, Dar es Salaam, Mogadishu, Djibouti, Jeddah, Muscat, e Kuwait.
+==== Atordoamento
 
-    
-=== União Européia
-- Capital: Londres
-- Hemisfério: Borda Ocidental
-- População: 
-- Idioma Oficial: Francês
+==== Cauterização
 
-Composto pelo território dos países da Europa, onde as atuais Polônia, Eslováquia, Hungria, Romênia, Suíça e Noruega formam a fronteira com República Popular da Eurásia. Abaixo da Cisão (Albânia, Grécia, Bulgária e Macedônia do Norte) foram abandonados e vários dos seus territórios são vacantes.
+==== Colapsível
 
+==== Combate a Curta Distância (CQC)
 
-=== União Evangélica Latina
-- Capital: Santiago
-- Hemisfério: Borda Ocidental
-- População: 
-- Idioma Oficial: Português e Espanhol (Portunhol)
+==== Desorientação
 
-Composto pelo território de todos os países do México até a Argentina, excetuando pela estreita faixa territorial costeira em torno da Cisão, onde estão a Patagônia e as Cidades Livres do Rio de Janeiro e de Punta del Este.
+==== Disparo Indireto
 
+==== Disparo Lento
 
-=== US
-- Capital: USS Trump
-- Hemisfério: Aterritorial, mas majoritariamente Borda Ocidental
-- População: 
-- Idioma Oficial: Inglês e Espanhol (Spanglish)
+==== Empunhadura de Duas Mãos
 
-Não possui território. Composto por empresas e as frotas.
+==== Fixo
 
+==== Incendiária
 
-=== T-L₁ Lagrange
-- Estação Tipo: O'Neill Cylinder
-- População: 20.000.000
+==== Lâmina Molecular
 
+==== Lâmina Vibratória
 
-=== T-L₂ Galois
-- Estação Tipo: Stanford Torus
-- População: 10.000
+==== Lampejo
 
-=== T-L₃ Fermat
-- Estação Tipo: Stanford Torus
-- População: 10.000
+==== Não-ferroso
 
-_Black site_. 
+==== Pulso Eletromagnético (EMP)
 
-=== T-L₄ Euler
-- Estação Tipo: O'Neill Cylinder
-- População: 20.000.000
+==== Rajada Controlada (3RB)
 
-=== T-L₅ Gauss
-- Estação Tipo: O'Neill Cylinder
-- População: 20.000.000
+==== Rasgamento
 
+==== Recarga
 
-== Luna
+==== Repulsão
 
-=== L-L₄ Legendre
-     - Stanford Torus
-     - População: 10.000
+=== Armas Corpo-a-Corpo
 
+==== Bastão de Eletrochoque
 
-=== L-L₅ MacLaurin
-     - Stanford Torus
-     - População: 10.000
+==== Cassetete de Eletrochoque
 
+==== Chicote Molecular
 
-== Marte
+==== Espada Curta Molecular
 
-=== M-L₁ Newton
-     - McKendree Cylinder
-     - População: 500.000.000
+Xiphos.
+Jian.
 
+==== Espada Larga Molecular
 
-=== M-L₃ Huygens
-     - Stanford Torus
-     - População: 10.000
+Spáthē (σπάθη).
+Dao.
 
+==== Espada Longa Molecular
 
-=== M-L₅ Leibniz
-     - Stanford Torus
-     - População: 10.000
+Changdao.
 
+==== Faca de Combate Molecular
 
-== Cinturão de Asteróides
+Makhaira.
+Duandao.
 
-=== Ceres Oribtal
-     - Satélite de Janhunen (8 cilindros de 1 km de raio e 10 km de comprimento)
-     - População: 200.000
+==== Lança Molecular
 
+Dory.
+Qiang
 
-=== Vesta Orbital
-     - Satélite de Janhunen (6 cilindros de 1 km de raio e 10 km de comprimento)
-     - População: 150.000
+==== Machado Molecular
 
+==== Machado Longo Molecular
 
-=== Pallas Orbital
-     - Satélite de Janhunen (2 cilindros de 1 km de raio e 10 km de comprimento)
-     - População: 50.000
+==== Marreta Pulsar
 
+Maul + EMP + Repulse
 
-=== Hygea Orbital
-     - Satélite de Janhunen (2 cilindros de 1 km de raio e 10 km de comprimento)
-     - População: 50.000
+=== Acessórios de Arma de Corpo-a-Corpo
 
 
-== Júpiter
+=== Armas de Projétil
 
-=== Ganimedes Orbital
-     - Satélite de Janhunen (12 cilindros de 1 km de raio e 10 km de comprimento)
-     - População: 300.000
+==== Arma de Eletrochoque
 
+==== Carabina
 
-== Saturno
+==== Espingarda Caçadeira
 
-=== Titã Orbital
-     - Satélite de Janhunen (16 cilindros de 1 km de raio e 10 km de comprimento)
-     - População: 400.000
+==== Espingarda Automática
 
+==== Fuzil Antimaterial
 
-== Corporações
+==== Fuzil Automático
 
+==== Fuzil de Precisão
 
+==== Lança-Chamas Leve
 
-=== Disney-Prime
+==== Lança-Chamas Pesado
 
-EM DESENVOLVIMENTO.
+==== Lança-Granada
 
-=== US
+==== Lança-Míssil
 
-EM DESENVOLVIMENTO.
+==== Lança-Rojão
 
-=== Citi-Walmart
+==== Metralhadora Leve
 
-EM DESENVOLVIMENTO.
+==== Metralhadora Média
 
-=== Cosco BYD
+==== Metralhadora Pesada
 
-EM DESENVOLVIMENTO.
+==== Pistola Leve
 
-=== CITIC Group
+==== Pistola Média
 
-EM DESENVOLVIMENTO.
+==== Pistola Pesada
 
-=== Allianz-Bayer
+==== Submetralhadora Leve
 
-EM DESENVOLVIMENTO.
+==== Submetralhadora Pesada
 
-=== BNP Carrefour
+=== Munições Padrões
 
-EM DESENVOLVIMENTO.
+Tabela de munição com as propriedades do calibre.
 
-=== Samsung-Hon Hai
+=== Munições Especiais
 
-EM DESENVOLVIMENTO. Junção da Samsung com Foxconn.
+==== APDS
 
-=== Vale-Rio
+_Armor Piercing Discarded Sabot_. Add AP 3 (or +3 to existing AP) and HW. Cannot apply to small bullets.
 
-EM DESENVOLVIMENTO. Junção da Vale com a Rio Tinto PLC.
+==== Bafo de Dragão
 
-=== Tata Nova Bharat
+Somente para Espingardas. Spews a gout of sparks and weak flame out of the barrel, doing 1d6 fire damage in a Cone template. In a cinematic game, these rounds instead do 2d6 fire damage, turning a shotgun into a mini-flamethrower.
 
-EM DESENVOLVIMENTO.
+==== Balote
 
-== Estrela Vermelha
+Somente para Espingardas. Shotguns no longer grant +2 to hit, friendly fire becomes normal, and damage becomes 2d10 at any range.
 
-A Estrela Vermelha é uma pseudo-facção. Na verdade, é uma coalização descentralizada de diferentes coletivos e grupos  ao longo de toda a presença humana no sistema solar. Apesar de oferecerem resistência e operarem contra os regimes corporativos, não são exatamente os mocinhos e heróis. Dentro da Estrela Vermelha, há várias tendências teóricas e práticas, mas vamos focar nas ofensas mais comuns usadas entre seus membros:
+==== Borracha/Gel
 
-    - Palestra. Intelectuais e membros que se preocupam mais com a pureza teórica do que com os resultados políticos práticos. Covardia e Licenciosidade.
+Less-than-lethal rounds. Lose any AP, and Damage -2 for most guns or -3 for shotguns (for slugs, these are known as “beanbag rounds”). Using these on Extras lets them be defeated non-lethally. Against Wild Cards, the first Wound inflicted with each rubber ammo attack is actually Fatigue (Bumps & Bruises); e.g., if you inflict 3 Wounds, they would take 1 Fatigue and 2 Wounds. The Wounds are treated as Non-Lethal.
 
-    - _Vatnik_. Militantes e membros que anseiam pela Revolução menos por ser uma ruptura e mais por ser violenta. Audácia e Licenciosidade.
+==== Carga Manual
 
-    - Mártir. Militantes e membros que se definem pela sua postura digna e moral perante a derrota, de tal modo que sempre estão dispostos a perder só para mostrar o como se sacrificam. Audácia e Anestesia.
+Crafted to perfectly fit one particular gun. The combination gives +1 to Shooting when making aimed shots with RoF 1.
 
-    - Prometeu. Aceleracionistas e membros que estão sempre dispostos a sacrificar a vida dos outros, que defendem que quanto pior, melhor. Usualmente defendem uma posição determinista, em que não precisam fazer nada a não ser manter a crença na Revolução. Covardia e Anestesia.
+==== Explosiva
 
+The projectile explodes, dealing damage in a Small Blast Template.
 
-== Xenomorfos
+==== Frangível
 
-=== Aquilares
+Disintegrates on impact and cannot overpenetrate. Gives -1 to Damage and -1 to AP, but the target is at -1 on all Bleeding Out rolls. Rather gruesome; if you use these rounds to kill a foe, take +1 to Intimidation with any of their allied Extras who witnessed it. Innocent Bystander only hit on Critical Failure, or 1 for automatic fire and shotguns.
 
-EM DESENVOLVIMENTO. Identificados na seção norte da Cisão. Gelo, inverno, tempestade. Forma de vida baseadas em carbono com solvente de amônia líquida. "Aquático". Metabolismo lento. Planeta original possui temperatura significativamente menor e gravidade menor do que a da Terra.
+==== Incendiária
 
+Cauterize. Small flammable targets may catch fire (see Fire in Savage Worlds). For Size 4+ targets, bonus damage is +d8 instead of +d6.
 
-=== Favoniares
+==== Perfurante (AP)
 
-EM DESENVOLVIMENTO. Identificados na seção oeste da Cisão. Procriação, primavera, flores. Forma de vida baseada em alumínio com solvente de dióxido de silício. "Planta", mais próximo de um líquen. Profundamente pretos com metabolismo lento, apresentando um formato de colônia que se amolda ao local e se movimenta pelo lançamento de esporos por estruturas dedicadas similares a flores. Planeta original possui temperatura significativamente menor e gravidade maior do que a da Terra.
+Better penetration, but less of a wounding channel. Damage -2, but AP 4 (or +4 to existing AP).
 
+==== Ponta Oca (HP)
 
-=== Austeriares
+Expands drastically upon contact, which is good if it hits flesh directly, bad if anything else gets in the way. Damage +2 but lose any AP and increase the target’s Armor bonus by 50% (round down); e.g., Armor +3 is treated as Armor +4.
 
-EM DESENVOLVIMENTO. Identificados na seção sul da Cisão. Calor, verão e outono, chuva. Forma de vida baseada em silício com solvente de enxofre líquido. "Estrela-do-mar-coroa-de-espinhos", com exo-esqueleto denso e pés ambulacrários prêensíveis. Metabolismo rápido. Planeta original possui temperatura significativamente maior e gravidade significativamente maior do que a da Terra.
+==== Subsônica
 
+Subsonic ammunition for covert ops. Gives -1 to Damage but see Hearing Gunshots (p. 4) for benefits.
 
-=== Eurusiares
+==== Sobrepressão (+P)
 
-EM DESENVOLVIMENTO. Identificados na seção leste da Cisão. Turbulência, verão, sol. Forma de vida baseada em carbono com solvente de metano líquido. "Aéreo", com morfologia próxima de aracnóide que tece uma estrutura para flutuar. Metabolismo rápido. Planeta original é um Gigante Gasoso que possui temperatura maior e gravidade similar a da Terra. Desenvolvimento tecnológico por meio de capacidade biológica.
+Overloaded with gunpowder, for increased power, kick, and muzzle blast. Gives +1 to Damage but also adds +2 to Notice rolls for Hearing Gunshots and increases any Recoil penalty by -1.
+
+==== Traçante
+
+Some of the cartridges contain incendiary material on a brief delay, designed to flare up after being fired. This turns a stream of bullets into a bright streak. Gives +1 to Shooting when firing at RoF 2+, but adds your RoF to others’ Notice rolls to see where you’re shooting from. (TALVEZ SEJA MELHOR: Negate one point of MAP, Recoil, or Unstable Platform.)
+
+=== Explosivos
+
+==== Carga Explosiva
+
+
+==== Granada
+
+
+==== Ojivas
+
+
+=== Acessórios de Arma de Projétil
+
+Acessórios são equipamentos que são adicionados em um armamento para ampliar as suas capacidades ou sua utilidade. Acessórios podem ser internos ou externos.
+
+Os acessórios internos não aumentam o peso e nem a ocultabilidade da arma. No entanto, dependem da arma ter sido construída dessa forma e não podem ser adicionados posteriormente. Por outro lado, os acessórios externos possuem um local de instalação e podem aumentar o peso ou a ocultabilidade da arma. Assim, cada arma possui um número de *pontos de montagem*, ou seja, posições em que pode ter um acessório externo acoplado ou instalado. Somente um acessório pode ser colocado por ponto de montagem. Os pontos de montagem são:
+
++ Abaixo do Cano
++ Cano
++ Coronha
++ Empunhadura
++ Lateral (Direito e Esquerdo)
++ Municiador
++ Topo do Cano
+
+- Acessórios de mira óptica, mira laser e _Smartgun_ não acumulam os seus bônus. Use somente o maior bônus em cada situação em que 2 ou mais seriam aplicáveis.
+
+
+
+==== Segurança Biométrica
+- *Local*: Empunhadura
+- *Preço*: \$250
+- *Peso*: 0.5
+- *Ocultabilidade*: 0
+
+Não dispara a menos que o usuário cadastrado esteja segurando a arma. Pode ser hackeada.
+
+
+==== Luneta
+- *Local*: Topo
+- *Preço*: \$100
+- *Peso*: 1
+- *Ocultabilidade*: +1
+
+Ignora até 2 pontos adicionais de penalidades por Distância, Cobertura, _Called Shot_ ou Escala quando usando a ação de Mira (_Aiming_) ou quando usando _Notice_ para ver objetoss pela luneta.
+
+
+==== Luneta Avançada
+- *Local*: Topo
+- *Preço*: \$1000
+- *Peso*: 1
+- *Ocultabilidade*: +1
+
+Ignora penalidades de Iluminação e até 4 pontos adicionais de penalidades por Distância, Cobertura, _Called Shot_, Escala ou Velocidade quando usando a ação de Mira (_Aiming_) ou quando usando _Notice_ para ver objetos pela luneta.
+
+
+==== Municiador Expandido
+- *Local*: Municiador
+- *Preço*: \$100
+- *Peso*: 1
+- *Ocultabilidade*: +1
+
+Dobra o número de tiros antes de ter que recarregar. O aumento de peso é só com relação ao municiador, não cobrindo o aumento de peso devido à munição.
+
+      
+==== Supressor de Clarão
+- *Local*: Cano
+- *Preço*: \$150
+- *Peso*: 1
+- *Ocultabilidade*: 0
+
+Uma rolagem de _Notice_ é necessária para ver de onde veio o tiro.
+      
+
+==== Empunhadura Dianteira
+- *Local*: Abaixo do Cano
+- *Preço*: \$100
+- *Peso*: 0.5
+- *Ocultabilidade*: +1
+
+Ignora 1 ponto de penalidade por Recuo (_Recoil_) e faz com que a arma seja de duas mãos.
+
+
+==== Luz Tática
+- *Local*: Lateral, Topo, Abaixo do Cano
+- *Preço*: \$25
+- *Peso*: 0.5
+- *Ocultabilidade*: 0
+
+Feixe de luz com 10".
+
+
+==== Silenciador
+- *Local*: Cano
+- *Preço*: \$200
+- *Peso*: 2
+- *Ocultabilidade*: +1
+
+Diminui o nível de barulho causado pelo disparo. 
+
+
+==== Silenciador Avançado
+- *Local*: Cano
+- *Preço*: \$1000
+- *Peso*: 2
+- *Ocultabilidade*: +1
+       
+Diminui ainda mais o nível de barulho causado pelo disparo.
+
+
+==== Supressor de Clarão
+- *Local*: 
+- *Preço*: 
+- *Peso*: 
+- *Ocultabilidade*: 
+
+
+=== Marcas
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled S&W Dragoneer*]
+
+Subsidiária da US e a maior empresa de armamentos do planeta, a Smith & Wesson Dragoneer tem como foco a dominação do campo de batalha por meio do volume de fogo.
+
+- *Lema*: "_Shock and Awe_" ("Choque e Pavor").
+
+- *Benefício*:
+
+  - +1 ROF.
+  - _Biometric Safety_ (Interno). Não dispara a menos que o usuário cadastrado esteja segurando a arma.
+  - _Tactical Rails_. Sistema que permite adicionar ou remover acessórios (externos) com 1 ação.
+  - Suporte para _Smartgun_.
+
+- *Restrição*:
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Norinco Legend*]
+
+A segunda maior empresa de armamentos é parte da _CITIC Group_ e produz armas reconhecidas pela potência e na capacidade de sobrepujar as defesas dos adversários.
+
+- *Lema*: "_Shìshí shèngyú xióngbiàn_" ("Fato vence eloquência").
+
+- *Benefício*:
+  - +1 Dano.
+  - +2 AP.
+  - _Biometric Safety_ (Interno). Não dispara a menos que o usuário cadastrado esteja segurando a arma.
+  - _Tactical Rails_. Sistema que permite adicionar ou remover acessórios (externos) com 1 ação.
+  - Suporte para _Smartgun_.
+
+- *Restrição*:
+
+  - Incompatível com silenciadores ou munição subsônica.
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Rheinmetall*]
+
+A Rheinmetall é parte do conglomerado Allianz-Bayer, alcançando a posição de terceira maior produtora de armas por meio de suas armas dissimuladas que servem perfeitamente bem tanto o mercado de auto-defesa como o de assassinatos.
+
+- *Lema*: "_Aus den Augen, aus dem Sinn_" ("Fora da visão, fora da mente").
+
+- *Benefício*:
+  - -1 _Conceal_.
+  - _Collapsible_. Causa -2 de penalidade em testes de _Notice_ para perceber a arma quando está colapsada. Expandir ou colapsar a arma requer 1 ação.
+  - _Silencer_ (Interno). Reduz o barulho do disparo. Acima de 4", subtrai 2 de tentativas de escutar o tiro.
+  - _Flash Supressor_ (Interno). Reduz o clarão de disparo. Uma rolagem de _Notice_ é necessária para saber de onde veio o tiro.
+  - _Non-Ferrous Construction_. Causa −4 de penalidade em testes de _Notice_ (ou similares) para detectar a arma com detectores magnéticos ou similares.
+  - _Biometric Safety_ (Interno). Não dispara a menos que o usuário cadastrado esteja segurando a arma.
+  - Suporte para _Smartgun_.
+
+- *Restrição*:
+
+  - Incompatível com miras ópticas (lunetas, reflexivas etc.).
+
+
+#heading(level: 4, outlined: false, numbering: none)[*#sym.hexa.filled Taurus-Costco*]
+
+A Taurus-Costco é a quarta maior produtora de armas pessoais e a maior varejista de armamentos civis, focando em acessibilidade e variabilidade de produtos.
+      
+- *Lema*: "Compromisso com a excelência".
+
+- *Benefício*:
+      - 
+      - _Tactical Rails_. Sistema que permite adicionar ou remover acessórios (externos) com 1 ação.
+
+- *Restrição*:
+
+  - Incompatível com _Smartgun_.
+
+
+
 
 
